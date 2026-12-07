@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 39. Combination Sum (Array)"
 created: '2021-07-12'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/combination-sum/](https://leetcode.com/problems/combination-sum/)

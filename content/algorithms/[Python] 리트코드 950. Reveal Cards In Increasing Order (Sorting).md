@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 950. Reveal Cards In Increasing Order (Sorting)"
 created: '2021-08-09'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/reveal-cards-in-increasing-order/submissions/](https://leetcode.com/problems/reveal-cards-in-increasing-order/submissions/)

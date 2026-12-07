@@ -1,6 +1,7 @@
 ---
 title: "[CSS] css로 마우스 클릭 이벤트 막기"
 created: '2023-01-27'
+updated: '2026-12-07'
 ---
 
 ```css title="CSS"

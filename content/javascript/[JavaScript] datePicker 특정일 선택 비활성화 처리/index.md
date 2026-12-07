@@ -1,6 +1,7 @@
 ---
 title: "[JavaScript] datePicker 특정일 선택 비활성화 처리"
 created: '2021-04-19'
+updated: '2026-12-07'
 ---
 
 일요일, 토요일을 선택 불가하도록 막을 것이다.

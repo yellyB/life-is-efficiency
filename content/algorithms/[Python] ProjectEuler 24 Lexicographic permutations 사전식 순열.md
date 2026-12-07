@@ -1,6 +1,7 @@
 ---
 title: "[Python] ProjectEuler 24:Lexicographic permutations 사전식 순열"
 created: '2021-04-21'
+updated: '2026-12-07'
 ---
 
 [projecteuler.net/problem=24](https://projecteuler.net/problem=24)

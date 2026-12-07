@@ -1,6 +1,7 @@
 ---
 title: "bebal 에러: \"loose\" warning for @babel/plugin-proposal-private-property-in-object"
 created: '2022-10-12'
+updated: '2026-12-07'
 ---
 
 ```javascript title="JavaScript"

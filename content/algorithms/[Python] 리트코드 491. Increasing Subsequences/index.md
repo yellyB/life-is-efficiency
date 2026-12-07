@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 491. Increasing Subsequences"
 created: '2022-01-03'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/increasing-subsequences/](https://leetcode.com/problems/increasing-subsequences/)

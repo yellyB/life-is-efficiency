@@ -1,6 +1,7 @@
 ---
 title: "[LeetCode] 딕셔너리 알파벳 빈도수: 1255. Maximum Score Words Formed by Letters"
 created: '2022-04-14'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/maximum-score-words-formed-by-letters/](https://leetcode.com/problems/maximum-score-words-formed-by-letters/)

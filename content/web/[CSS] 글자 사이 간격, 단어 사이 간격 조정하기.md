@@ -1,6 +1,7 @@
 ---
 title: "[CSS] 글자 사이 간격, 단어 사이 간격 조정하기"
 created: '2022-11-30'
+updated: '2026-12-07'
 ---
 
 ```css title="CSS"

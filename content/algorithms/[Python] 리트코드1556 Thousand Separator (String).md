@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드1556 : Thousand Separator (String)"
 created: '2021-07-01'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/thousand-separator/](https://leetcode.com/problems/thousand-separator/)

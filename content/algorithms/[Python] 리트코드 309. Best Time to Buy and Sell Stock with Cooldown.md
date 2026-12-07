@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 309. Best Time to Buy and Sell Stock with Cooldown"
 created: '2021-10-27'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/)

@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 313. Super Ugly Number(Hash)"
 created: '2021-12-31'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/super-ugly-number/](https://leetcode.com/problems/super-ugly-number/)

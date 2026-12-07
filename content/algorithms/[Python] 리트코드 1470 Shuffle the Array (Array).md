@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 1470 : Shuffle the Array (Array)"
 created: '2021-06-08'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/shuffle-the-array/](https://leetcode.com/problems/shuffle-the-array/)

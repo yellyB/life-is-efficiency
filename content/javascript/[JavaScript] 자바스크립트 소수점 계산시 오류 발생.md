@@ -1,6 +1,7 @@
 ---
 title: "[JavaScript] 자바스크립트 소수점 계산시 오류 발생????"
 created: '2021-12-10'
+updated: '2026-12-07'
 ---
 
 ```javascript title="JavaScript"

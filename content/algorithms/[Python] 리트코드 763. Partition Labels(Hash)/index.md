@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 763. Partition Labels(Hash)"
 created: '2021-12-31'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/partition-labels/](https://leetcode.com/problems/partition-labels/)

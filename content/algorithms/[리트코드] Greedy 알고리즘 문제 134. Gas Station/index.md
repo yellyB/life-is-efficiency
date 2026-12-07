@@ -1,6 +1,7 @@
 ---
 title: "[리트코드] Greedy 알고리즘 문제: 134. Gas Station"
 created: '2022-03-28'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/gas-station/](https://leetcode.com/problems/gas-station/)

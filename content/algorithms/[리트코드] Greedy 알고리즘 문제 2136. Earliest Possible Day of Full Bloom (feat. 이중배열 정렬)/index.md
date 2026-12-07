@@ -1,6 +1,7 @@
 ---
 title: "[리트코드] Greedy 알고리즘 문제: 2136. Earliest Possible Day of Full Bloom (feat. 이중배열 정렬)"
 created: '2022-03-28'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/earliest-possible-day-of-full-bloom/](https://leetcode.com/problems/earliest-possible-day-of-full-bloom/)

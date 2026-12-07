@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 463. Island Perimeter"
 created: '2021-10-19'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/island-perimeter/](https://leetcode.com/problems/island-perimeter/)

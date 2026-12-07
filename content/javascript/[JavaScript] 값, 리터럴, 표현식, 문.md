@@ -1,6 +1,7 @@
 ---
 title: "[JavaScript] 값, 리터럴, 표현식, 문"
 created: '2021-12-26'
+updated: '2026-12-07'
 ---
 
 **값(value)**

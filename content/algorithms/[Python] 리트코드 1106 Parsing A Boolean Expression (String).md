@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 1106 : Parsing A Boolean Expression (String)"
 created: '2021-07-10'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/parsing-a-boolean-expression/](https://leetcode.com/problems/parsing-a-boolean-expression/)

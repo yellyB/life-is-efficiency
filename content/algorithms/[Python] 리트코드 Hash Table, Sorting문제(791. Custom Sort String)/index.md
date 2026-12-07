@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 Hash Table, Sorting문제(791. Custom Sort String)"
 created: '2022-03-14'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/custom-sort-string/](https://leetcode.com/problems/custom-sort-string/)

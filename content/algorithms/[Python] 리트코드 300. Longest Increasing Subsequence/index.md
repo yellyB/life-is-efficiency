@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 300. Longest Increasing Subsequence"
 created: '2022-01-13'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/longest-increasing-subsequence/](https://leetcode.com/problems/longest-increasing-subsequence/)

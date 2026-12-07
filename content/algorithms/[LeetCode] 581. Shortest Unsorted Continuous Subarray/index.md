@@ -1,6 +1,7 @@
 ---
 title: "[LeetCode] 581. Shortest Unsorted Continuous Subarray"
 created: '2022-04-03'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/shortest-unsorted-continuous-subarray/](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/)

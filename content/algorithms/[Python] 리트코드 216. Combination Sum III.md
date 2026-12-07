@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 216. Combination Sum III"
 created: '2021-09-02'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/combination-sum-iii/](https://leetcode.com/problems/combination-sum-iii/)

@@ -1,6 +1,7 @@
 ---
 title: "[leetcode] 아스키코드를 이용한 알고리즘 풀이(389. Find the Difference)"
 created: '2022-03-09'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/find-the-difference/](https://leetcode.com/problems/find-the-difference/)

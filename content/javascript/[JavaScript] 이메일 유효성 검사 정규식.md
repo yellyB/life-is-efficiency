@@ -1,6 +1,7 @@
 ---
 title: "[JavaScript] 이메일 유효성 검사 정규식"
 created: '2021-10-14'
+updated: '2026-12-07'
 ---
 
 ```javascript title="JavaScript"

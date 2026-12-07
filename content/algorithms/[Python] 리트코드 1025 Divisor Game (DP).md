@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 1025 : Divisor Game (DP)"
 created: '2021-06-16'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/divisor-game/](https://leetcode.com/problems/divisor-game/)

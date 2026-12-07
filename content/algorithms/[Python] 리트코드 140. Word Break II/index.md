@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 140. Word Break II"
 created: '2022-01-10'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/word-break-ii/](https://leetcode.com/problems/word-break-ii/)

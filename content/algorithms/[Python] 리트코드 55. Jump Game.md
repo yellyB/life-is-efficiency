@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 55. Jump Game"
 created: '2021-09-02'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/jump-game/](https://leetcode.com/problems/jump-game/)

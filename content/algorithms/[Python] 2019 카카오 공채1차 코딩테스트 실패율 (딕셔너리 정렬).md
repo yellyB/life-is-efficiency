@@ -1,6 +1,7 @@
 ---
 title: "[Python] 2019 카카오 공채1차 코딩테스트 : 실패율 (딕셔너리 정렬)"
 created: '2021-04-29'
+updated: '2026-12-07'
 ---
 
 [programmers.co.kr/learn/courses/30/lessons/42889?language=python3](https://programmers.co.kr/learn/courses/30/lessons/42889?language=python3)

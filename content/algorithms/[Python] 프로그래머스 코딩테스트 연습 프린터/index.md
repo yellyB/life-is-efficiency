@@ -1,6 +1,7 @@
 ---
 title: "[Python] 프로그래머스 코딩테스트 연습 : 프린터"
 created: '2021-04-30'
+updated: '2026-12-07'
 ---
 
 NWERC 2006 (Northwestern European Programming Contest)문제

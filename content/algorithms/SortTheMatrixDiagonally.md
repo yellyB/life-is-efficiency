@@ -1,5 +1,6 @@
 ---
 created: '2022-03-23'
+updated: '2026-12-07'
 ---
 
 ```javascript title="JavaScript"

@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 1014. Best Sightseeing Pair"
 created: '2021-10-26'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/best-sightseeing-pair/](https://leetcode.com/problems/best-sightseeing-pair/)

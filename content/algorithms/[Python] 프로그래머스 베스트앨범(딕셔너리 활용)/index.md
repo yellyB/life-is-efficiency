@@ -1,6 +1,7 @@
 ---
 title: "[Python] 프로그래머스: 베스트앨범(딕셔너리 활용)"
 created: '2021-11-09'
+updated: '2026-12-07'
 ---
 
 [https://programmers.co.kr/learn/courses/30/lessons/42579](https://programmers.co.kr/learn/courses/30/lessons/42579)

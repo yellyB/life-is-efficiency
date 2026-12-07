@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 1048. Longest String Chain (요소의 길이로 정렬)"
 created: '2021-07-19'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/longest-string-chain/](https://leetcode.com/problems/longest-string-chain/)

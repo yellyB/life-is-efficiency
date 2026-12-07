@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 403. Frog Jump (Array, DP)"
 created: '2021-09-10'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/frog-jump/](https://leetcode.com/problems/frog-jump/)

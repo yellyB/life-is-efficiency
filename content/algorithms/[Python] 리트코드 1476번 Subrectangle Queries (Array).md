@@ -1,6 +1,7 @@
 ---
 title: "[Python] 리트코드 1476번 : Subrectangle Queries (Array)"
 created: '2021-06-02'
+updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/subrectangle-queries/](https://leetcode.com/problems/subrectangle-queries/)
