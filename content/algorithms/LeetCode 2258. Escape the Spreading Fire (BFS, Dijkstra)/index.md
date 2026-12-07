@@ -1,7 +1,6 @@
 ---
 title: "LeetCode 2258. Escape the Spreading Fire (BFS, Dijkstra)"
 created: '2022-06-22'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/escape-the-spreading-fire/](https://leetcode.com/problems/escape-the-spreading-fire/)

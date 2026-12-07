@@ -1,7 +1,6 @@
 ---
 title: "[Two Pointer #2] 대표 문제 + 풀이"
 created: '2022-02-15'
-updated: '2026-12-07'
 ---
 
 \[문제 1\]

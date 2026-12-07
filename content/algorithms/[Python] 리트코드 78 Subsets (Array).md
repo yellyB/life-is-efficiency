@@ -1,7 +1,6 @@
 ---
 title: "[Python] 리트코드 78 : Subsets (Array)"
 created: '2021-06-10'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/subsets/](https://leetcode.com/problems/subsets/)

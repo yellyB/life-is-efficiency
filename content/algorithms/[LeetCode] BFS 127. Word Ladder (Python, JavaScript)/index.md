@@ -1,7 +1,6 @@
 ---
 title: "[LeetCode] BFS: 127. Word Ladder (Python, JavaScript)"
 created: '2022-04-04'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/word-ladder/](https://leetcode.com/problems/word-ladder/)

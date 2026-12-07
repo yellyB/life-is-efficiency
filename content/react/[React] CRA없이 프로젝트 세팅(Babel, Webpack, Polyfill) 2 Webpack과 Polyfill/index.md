@@ -1,7 +1,6 @@
 ---
 title: "[React] CRA없이 프로젝트 세팅(Babel, Webpack, Polyfill) #2: Webpack과 Polyfill"
 created: '2022-04-29'
-updated: '2026-12-07'
 ---
 
 [2022.04.29 - \[React\] - \[React\] CRA없이 프로젝트 세팅(Babel, Webpack, Polyfill) #1](https://bomoto.tistory.com/157)

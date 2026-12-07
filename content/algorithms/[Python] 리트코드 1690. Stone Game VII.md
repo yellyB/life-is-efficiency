@@ -1,7 +1,6 @@
 ---
 title: "[Python] 리트코드 1690. Stone Game VII"
 created: '2021-10-18'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/stone-game-vii/](https://leetcode.com/problems/stone-game-vii/)

@@ -1,7 +1,6 @@
 ---
 title: "[sliding window 알고리즘] 리트코드 713. Subarray Product Less Than K"
 created: '2022-03-16'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/subarray-product-less-than-k/](https://leetcode.com/problems/subarray-product-less-than-k/)

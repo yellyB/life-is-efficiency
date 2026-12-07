@@ -1,6 +1,5 @@
 ---
 created: '2022-01-08'
-updated: '2026-12-07'
 ---
 
 ```typescript title="TypeScript"

@@ -1,7 +1,6 @@
 ---
 title: "[LeetCode] 114. Flatten Binary Tree to Linked List 2가지 방법으로 풀기(Recursion, Morris Traversal)"
 created: '2022-04-06'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/flatten-binary-tree-to-linked-list/](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/)

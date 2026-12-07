@@ -1,7 +1,6 @@
 ---
 title: "LeetCode BFS문제: 909. Snakes and Ladders"
 created: '2022-05-31'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/snakes-and-ladders/](https://leetcode.com/problems/snakes-and-ladders/)

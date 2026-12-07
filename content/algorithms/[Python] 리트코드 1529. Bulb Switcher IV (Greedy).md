@@ -1,7 +1,6 @@
 ---
 title: "[Python] 리트코드 1529. Bulb Switcher IV (Greedy)"
 created: '2021-08-25'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/bulb-switcher-iv/](https://leetcode.com/problems/bulb-switcher-iv/)

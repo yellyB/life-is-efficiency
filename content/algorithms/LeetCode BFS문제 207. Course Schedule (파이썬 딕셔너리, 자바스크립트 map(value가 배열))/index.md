@@ -1,7 +1,6 @@
 ---
 title: "LeetCode BFS문제: 207. Course Schedule (파이썬 딕셔너리, 자바스크립트 map(value가 배열))"
 created: '2022-05-24'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/course-schedule/](https://leetcode.com/problems/course-schedule/)

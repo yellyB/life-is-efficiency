@@ -1,6 +1,5 @@
 ---
 created: '2021-11-08'
-updated: '2026-12-07'
 ---
 
 ```tsx title="TSX"

@@ -1,7 +1,6 @@
 ---
 title: "[Python] 리트코드 1402 : Reducing Dishes (DP)"
 created: '2021-06-18'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/reducing-dishes/](https://leetcode.com/problems/reducing-dishes/)

@@ -1,7 +1,6 @@
 ---
 title: "[JavaScript] 자바스크립트의 자료구조 Set과 Map"
 created: '2022-06-02'
-updated: '2026-12-07'
 ---
 
 ### Set

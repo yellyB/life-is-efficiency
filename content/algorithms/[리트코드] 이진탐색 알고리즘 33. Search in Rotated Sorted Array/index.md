@@ -1,7 +1,6 @@
 ---
 title: "[리트코드] 이진탐색 알고리즘: 33. Search in Rotated Sorted Array"
 created: '2022-04-02'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/search-in-rotated-sorted-array/](https://leetcode.com/problems/search-in-rotated-sorted-array/)

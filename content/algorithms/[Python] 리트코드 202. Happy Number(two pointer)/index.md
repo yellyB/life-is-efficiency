@@ -1,7 +1,6 @@
 ---
 title: "[Python] 리트코드 202. Happy Number(two pointer)"
 created: '2022-01-05'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/happy-number/](https://leetcode.com/problems/happy-number/)

@@ -1,7 +1,6 @@
 ---
 title: "[Python] 리트코드 807:Max Increase to Keep City Skyline (Greedy)"
 created: '2021-08-27'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/max-increase-to-keep-city-skyline/](https://leetcode.com/problems/max-increase-to-keep-city-skyline/)

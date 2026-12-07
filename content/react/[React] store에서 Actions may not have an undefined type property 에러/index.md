@@ -1,7 +1,6 @@
 ---
 title: "[React] store에서 Actions may not have an undefined \"type\" property 에러"
 created: '2022-04-20'
-updated: '2026-12-07'
 ---
 
 ![](./1.png)

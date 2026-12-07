@@ -1,7 +1,6 @@
 ---
 title: "[JavaScript] 객체 리터럴"
 created: '2021-12-26'
-updated: '2026-12-07'
 ---
 
 **객체 생성 방법**

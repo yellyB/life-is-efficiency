@@ -1,6 +1,5 @@
 ---
 created: '2022-06-15'
-updated: '2026-12-07'
 ---
 
 ```python title="Python"

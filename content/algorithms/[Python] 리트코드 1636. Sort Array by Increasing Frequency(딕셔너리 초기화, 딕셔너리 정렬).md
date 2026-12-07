@@ -1,7 +1,6 @@
 ---
 title: "[Python] 리트코드 1636. Sort Array by Increasing Frequency(딕셔너리 초기화, 딕셔너리 정렬)"
 created: '2021-10-19'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/sort-array-by-increasing-frequency/](https://leetcode.com/problems/sort-array-by-increasing-frequency/)

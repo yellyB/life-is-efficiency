@@ -1,7 +1,6 @@
 ---
 title: "[HTML] HTML canvas로 Flow Field 구현하기"
 created: '2024-02-20'
-updated: '2026-12-07'
 ---
 
 ## Flow Field

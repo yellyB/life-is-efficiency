@@ -1,7 +1,6 @@
 ---
 title: "LeetCode 다익스트라 알고리즘, DFS 문제: 778. Swim in Rising Water"
 created: '2022-05-26'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/swim-in-rising-water/](https://leetcode.com/problems/swim-in-rising-water/)

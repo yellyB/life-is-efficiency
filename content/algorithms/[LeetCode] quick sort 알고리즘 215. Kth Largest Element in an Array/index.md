@@ -1,7 +1,6 @@
 ---
 title: "[LeetCode] quick sort 알고리즘: 215. Kth Largest Element in an Array"
 created: '2022-04-05'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/kth-largest-element-in-an-array/](https://leetcode.com/problems/kth-largest-element-in-an-array/)

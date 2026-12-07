@@ -1,7 +1,6 @@
 ---
 title: "[리트코드] 238. Product of Array Except Self"
 created: '2022-04-03'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/product-of-array-except-self/](https://leetcode.com/problems/product-of-array-except-self/)

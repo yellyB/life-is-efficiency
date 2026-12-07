@@ -1,7 +1,6 @@
 ---
 title: "[JavaScript] 함수"
 created: '2021-12-26'
-updated: '2026-12-07'
 ---
 
 **함수란**

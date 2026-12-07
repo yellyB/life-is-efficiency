@@ -1,7 +1,6 @@
 ---
 title: "[Python] 리트코드 43 : Multiply Strings (String)"
 created: '2021-06-22'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/multiply-strings/](https://leetcode.com/problems/multiply-strings/)

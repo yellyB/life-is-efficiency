@@ -1,7 +1,6 @@
 ---
 title: "[Python] 프로그래머스 문제 : 전화번호 목록"
 created: '2021-05-15'
-updated: '2026-12-07'
 ---
 
 NCPC(Nordic Collegiate Programming Contest)문제

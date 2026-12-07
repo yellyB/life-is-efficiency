@@ -1,7 +1,6 @@
 ---
 title: "[Python] 리트코드 1002 : Find Common Characters (String)"
 created: '2021-07-11'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/find-common-characters/](https://leetcode.com/problems/find-common-characters/)

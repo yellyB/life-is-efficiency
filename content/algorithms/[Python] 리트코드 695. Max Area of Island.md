@@ -1,7 +1,6 @@
 ---
 title: "[Python] 리트코드 695. Max Area of Island"
 created: '2021-10-18'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/max-area-of-island/](https://leetcode.com/problems/max-area-of-island/)

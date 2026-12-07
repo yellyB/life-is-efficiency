@@ -1,7 +1,6 @@
 ---
 title: "Gemini 함수 호출(Function Calling) 이해하기"
 created: '2025-08-20'
-updated: '2026-12-07'
 ---
 
 ## **개요**

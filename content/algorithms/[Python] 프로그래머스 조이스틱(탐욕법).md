@@ -1,7 +1,6 @@
 ---
 title: "[Python] 프로그래머스 : 조이스틱(탐욕법)"
 created: '2021-05-11'
-updated: '2026-12-07'
 ---
 
 프로그래머스에 올라온 NWERC 2010 (Northwestern Europe Programming Contest)의 문제

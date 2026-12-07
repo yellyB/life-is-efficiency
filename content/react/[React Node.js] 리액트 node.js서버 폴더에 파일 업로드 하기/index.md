@@ -1,7 +1,6 @@
 ---
 title: "[React/Node.js] 리액트 node.js서버 폴더에 파일 업로드 하기"
 created: '2021-09-30'
-updated: '2026-12-07'
 ---
 
 ## \[React\]

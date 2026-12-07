@@ -1,7 +1,6 @@
 ---
 title: "[Flutter] Mac에서 Flutter 설치하기"
 created: '2023-10-13'
-updated: '2026-12-07'
 ---
 
 ### 1\. Flutter 공식 문서에서 SDK 를 설치한다.

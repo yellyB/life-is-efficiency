@@ -1,7 +1,6 @@
 ---
 title: "[LeetCode] matrix 90도 회전 알고리즘: 48. Rotate Image"
 created: '2022-04-04'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/rotate-image/submissions/](https://leetcode.com/problems/rotate-image/submissions/)

@@ -1,7 +1,6 @@
 ---
 title: "[Python] 리트코드 877 : Stone Game (DP)"
 created: '2021-06-16'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/stone-game/submissions/](https://leetcode.com/problems/stone-game/submissions/)

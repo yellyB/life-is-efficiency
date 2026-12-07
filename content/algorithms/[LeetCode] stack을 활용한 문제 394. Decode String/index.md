@@ -1,7 +1,6 @@
 ---
 title: "[LeetCode] stack을 활용한 문제: 394. Decode String"
 created: '2022-04-08'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/decode-string/](https://leetcode.com/problems/decode-string/)

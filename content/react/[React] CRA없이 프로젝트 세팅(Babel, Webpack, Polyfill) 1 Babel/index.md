@@ -1,7 +1,6 @@
 ---
 title: "[React] CRA없이 프로젝트 세팅(Babel, Webpack, Polyfill) #1: Babel"
 created: '2022-04-29'
-updated: '2026-12-07'
 ---
 
 먼저 Babel, Webpack, Polyfill이 무엇인지 간략하게 알아보자.

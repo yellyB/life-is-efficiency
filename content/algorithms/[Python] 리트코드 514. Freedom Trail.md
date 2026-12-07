@@ -1,7 +1,6 @@
 ---
 title: "[Python] 리트코드 514. Freedom Trail"
 created: '2021-09-15'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/freedom-trail/](https://leetcode.com/problems/freedom-trail/)

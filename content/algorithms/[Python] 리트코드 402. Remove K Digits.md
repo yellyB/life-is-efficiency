@@ -1,7 +1,6 @@
 ---
 title: "[Python] 리트코드 : 402. Remove K Digits"
 created: '2021-08-27'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/remove-k-digits/submissions/](https://leetcode.com/problems/remove-k-digits/submissions/)

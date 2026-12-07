@@ -1,7 +1,6 @@
 ---
 title: "[Python] Project Euler 112 : Bouncy numbers"
 created: '2021-04-23'
-updated: '2026-12-07'
 ---
 
 [projecteuler.net/problem=112](https://projecteuler.net/problem=112)

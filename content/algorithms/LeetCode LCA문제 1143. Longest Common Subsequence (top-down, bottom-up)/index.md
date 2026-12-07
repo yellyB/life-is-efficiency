@@ -1,7 +1,6 @@
 ---
 title: "LeetCode LCA문제: 1143. Longest Common Subsequence (top-down, bottom-up)"
 created: '2022-06-01'
-updated: '2026-12-07'
 ---
 
 [https://leetcode.com/problems/longest-common-subsequence/](https://leetcode.com/problems/longest-common-subsequence/)
