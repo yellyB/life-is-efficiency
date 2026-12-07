@@ -23,3 +23,25 @@ class Solution:
             return False
         return True
 ```
+
+```javascript title="JavaScript"
+/**
+ * @param {string} s
+ * @return {boolean}
+ */
+var isValid = function(s) {
+    const stack = [];
+    const pair = {'(':')', '{':'}', '[':']'};
+    for (const ss of s) {
+        if (ss in pair) {
+            stack.push(ss);
+        } else {
+            const popped = stack.pop();
+            if (!popped || ss !== pair[popped]) {
+                return false;
+            }
+        }
+    }
+    return stack.length === 0;  // 끝까지 검사한후에 스택에 남아있는게 있으면 여는 괄호만 남아있단것.
+};
+```
