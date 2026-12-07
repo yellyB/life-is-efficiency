@@ -33,7 +33,7 @@ while문 안에서 큐에서 꺼낸 값을
 
 &lt;Python>
 
-```python
+```python title="Python"
 class Solution:
     def ladderLength(self, beginWord: str, endWord: str, wordList: List[str]) -> int:
         L = len(beginWord)
@@ -61,7 +61,7 @@ class Solution:
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {string} beginWord
  * @param {string} endWord

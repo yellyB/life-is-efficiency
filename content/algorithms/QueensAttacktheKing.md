@@ -2,7 +2,7 @@
 created: '2022-05-14'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def queensAttacktheKing(self, queens: List[List[int]], king: List[int]) -> List[List[int]]:
         res = []
@@ -26,7 +26,7 @@ class Solution:
         return res
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[][]} queens
  * @param {number[]} king

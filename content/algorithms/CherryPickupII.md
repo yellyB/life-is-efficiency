@@ -2,7 +2,7 @@
 created: '2022-04-13'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def cherryPickup(self, grid: List[List[int]]) -> int:
         m = len(grid)

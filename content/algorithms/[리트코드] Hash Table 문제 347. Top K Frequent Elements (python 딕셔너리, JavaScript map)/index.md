@@ -19,7 +19,7 @@ created: '2022-03-30'
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 var topKFrequent = function(nums, k) {
     const map = new Map();
     for(let i=0; i<nums.length; i++){
@@ -34,7 +34,7 @@ var topKFrequent = function(nums, k) {
 
 &lt;Python>
 
-```python
+```python title="Python"
 class Solution:
     def topKFrequent(self, nums: List[int], k: int) -> List[int]:
         freq = {}

@@ -2,7 +2,7 @@
 created: '2022-06-13'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def groupThePeople(self, groupSizes: List[int]) -> List[List[int]]:
         # 1. 딕셔너리에 들어가야 하는 개수를 키로 인덱스를 모으고

@@ -2,7 +2,7 @@
 created: '2022-05-15'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minSubsequence(self, nums: List[int]) -> List[int]:
         total = sum(nums) // 2  # 전체 요소 합%2. 얘보다는 큰 부분배열 알아내야함

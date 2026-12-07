@@ -2,7 +2,7 @@
 created: '2022-04-16'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxPerformance(self, n: int, speed: List[int], efficiency: List[int], k: int) -> int:
         worker = []

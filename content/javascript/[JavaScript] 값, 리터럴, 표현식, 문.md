@@ -7,7 +7,7 @@ created: '2021-12-26'
 
 표현식이 평가되어 생성된 결과
 
-```javascript
+```javascript title="JavaScript"
 // 10 + 20은 평가되어 값 30을 생성함
 10 + 20;  // 30
 
@@ -23,7 +23,7 @@ var sum = 10 + 20;
 
 값으로 평가될 수 있는 문. 표현식이 평가되면 새로운 값을 생성하거나 기존 값을 참조함
 
-```javascript
+```javascript title="JavaScript"
 var score = 100;
 // 100은 리터럴. 100은 자바스크립트 엔진에 의해 평가되어 값을 생성하므로
 // 그 자체로 표현식
@@ -39,7 +39,7 @@ score;
 
 프로그램을 구성하는 기본 단위이자 최소 실행 단위. 명령문이라고도 함
 
-```javascript
+```javascript title="JavaScript"
 var x;  // 변수 선언'문'
 
 x = 5;  // 할당'문'
@@ -51,7 +51,7 @@ if (x > 1) { console.log(x); }  // 조건'문'
 
 \* 표현식은 문의 일부일 수도 있고 그 자체로 문이 될 수도 있다.
 
-```javascript
+```javascript title="JavaScript"
 var x;  // 변수 선언문 -> 값으로 평가될 수 없으므로 표현식 아님
 
 x = 1 + 2;  // 표현식이자 문
@@ -59,7 +59,7 @@ x = 1 + 2;  // 표현식이자 문
 
 표현식인 문과 표현식이 아닌 문은 변수에 할당해보면 쉽게 구분할 수 있다.
 
-```javascript
+```javascript title="JavaScript"
 var foo = var x;  // 표현식이 아닌 문(변수 선언문)은 변수에 할당할 수 없음
 
 var foo = x = 1 + 2;  // 표현식인 문은 할당 가능

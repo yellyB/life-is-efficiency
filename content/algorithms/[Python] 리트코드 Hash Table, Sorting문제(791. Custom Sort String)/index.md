@@ -15,7 +15,7 @@ created: '2022-03-14'
 
 order = "kqep", s  = "pekeq" 라면 결과는 "kqeep"가 되어야 한다.
 
-```python
+```python title="Python"
 class Solution:
     def customSortString(self, order: str, s: str) -> str:
         ordered = []

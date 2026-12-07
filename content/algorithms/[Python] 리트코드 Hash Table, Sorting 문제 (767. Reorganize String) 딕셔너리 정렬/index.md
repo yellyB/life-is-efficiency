@@ -17,7 +17,7 @@ created: '2022-03-14'
 -   answer에 \[0\]부터 2씩 건너뛰며 단어 입력. 끝까지 돌았다면 이번엔 \[1\]부터 단어 입력
 -   \* 만약 최대 빈도수 값이 s의 총개수보다 크다면 한 바퀴를 돌고 맨 앞 문자랑 만난단 뜻이므로 실패
 
-```python
+```python title="Python"
 class Solution:
     def reorganizeString(self, s: str) -> str:
         answer = [''] * len(s)

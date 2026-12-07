@@ -2,7 +2,7 @@
 created: '2021-11-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minPathSum(self, grid: List[List[int]]) -> int:
         sum = 0
@@ -22,7 +22,7 @@ class Solution:
     # 맨 아래,오른 선택하면 끝
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[][]} grid
  * @return {number}

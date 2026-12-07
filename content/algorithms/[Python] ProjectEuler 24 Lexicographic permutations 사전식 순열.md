@@ -24,7 +24,7 @@ created: '2021-04-21'
 
 그 다음자리를 구하려면 위의 방법을 반복하면 된다.
 
-```python
+```python title="Python"
 def factorial(n):
     result = 1
     for i in range(n,0,-1):

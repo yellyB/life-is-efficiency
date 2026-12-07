@@ -26,7 +26,7 @@ created: '2021-12-10'
 
 그 후 스택이라는 이름에서 알 수 있듯이 나중에 쌓인 작업 먼저 실행되게 된다.
 
-```javascript
+```javascript title="JavaScript"
     function first() {
       second();
       console.log('first');
@@ -51,7 +51,7 @@ first
 
 그렇다면 설정된 시간 이후에 코드를 실행하는 setTimeout을 사용하면 어떻게 될까?
 
-```javascript
+```javascript title="JavaScript"
      function run() {
       console.log('run 3 second later');
     }
@@ -70,7 +70,7 @@ run 3 second later
 
 그렇다면 이번엔 3초 딜레이가 아닌 0초 딜레이를 설정하면 어떻게 될까?
 
-```javascript
+```javascript title="JavaScript"
      function run() {
       console.log('run 0 second later');
     }

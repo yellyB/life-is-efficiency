@@ -2,7 +2,7 @@
 created: '2022-09-16'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def isMatch(self, s: str, p: str) -> bool:
         @cache

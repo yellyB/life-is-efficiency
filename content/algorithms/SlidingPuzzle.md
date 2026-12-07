@@ -2,7 +2,7 @@
 created: '2022-11-18'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def slidingPuzzle(self, board: List[List[int]]) -> int:
         # 12345만 들어옴

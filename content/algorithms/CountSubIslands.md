@@ -2,7 +2,7 @@
 created: '2022-11-29'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countSubIslands(self, grid1: List[List[int]], grid2: List[List[int]]) -> int:
         m, n = len(grid2), len(grid2[0])

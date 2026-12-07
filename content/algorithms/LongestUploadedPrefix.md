@@ -2,7 +2,7 @@
 created: '2023-02-02'
 ---
 
-```python
+```python title="Python"
 class LUPrefix:
 
     def find(self, x):

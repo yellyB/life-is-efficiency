@@ -2,7 +2,7 @@
 created: '2022-07-06'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minInsertions(self, s: str) -> int:
         n = len(s)

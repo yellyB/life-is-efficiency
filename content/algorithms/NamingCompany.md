@@ -2,7 +2,7 @@
 created: '2022-07-08'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def distinctNames(self, ideas: List[str]) -> int:
         # 1. 각각 prefix랑 나머지를 딕셔너리로 저장

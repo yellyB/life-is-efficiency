@@ -2,13 +2,13 @@
 created: '2022-01-15'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def average(self, salary: List[int]) -> float:
         return (sum(salary) - max(salary) - min(salary)) / (len(salary)-2)
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} salary
  * @return {number}

@@ -2,7 +2,7 @@
 created: '2021-10-18'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def numJewelsInStones(self, jewels: str, stones: str) -> int:
         cnt = 0

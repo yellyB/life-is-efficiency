@@ -2,7 +2,7 @@
 created: '2023-02-04'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minPartitions(self, n: str) -> int:
         '''

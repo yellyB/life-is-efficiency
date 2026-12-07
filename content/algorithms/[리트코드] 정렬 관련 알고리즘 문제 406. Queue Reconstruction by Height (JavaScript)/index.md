@@ -29,7 +29,7 @@ created: '2022-03-25'
 
 이런 식으로 내 앞에 키 큰 사람이 몇 명 존재하는지의 값이 곧 정답에 추가될 인덱스와 일치하게 된다.
 
-```javascript
+```javascript title="JavaScript"
 var reconstructQueue = function(people) {
     const sorting=(a, b)=>{
         if(a[0]==b[0]) return a[1]-b[1];  // 첫 값이 같으면 두번째로 정렬

@@ -7,7 +7,7 @@ created: '2021-04-19'
 
 ![](./1.png)
 
-```javascript
+```javascript title="JavaScript"
 $("#datePicker").datepicker({
         beforeShowDay: function(date) {
             var day = date.getDay();
@@ -26,7 +26,7 @@ beforeShowDay옵션을 이용해 특정일 비활성화 처리를 해줄 수 있
 
 ![](./2.png)
 
-```javascript
+```javascript title="JavaScript"
 //선택불가능 날짜
 var cantPickDates = ["-01-01", "-03-01", "-05-05", "-05-19", "-06-06", "-08-15", "-10-03", "-10-09", "-12-25"];
 

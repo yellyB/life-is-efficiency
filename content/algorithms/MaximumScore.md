@@ -2,7 +2,7 @@
 created: '2022-10-06'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maximumScore(self, a: int, b: int, c: int) -> int:
         # 계속해서 가장 큰 두개 빼내면 됨

@@ -2,7 +2,7 @@
 created: '2022-03-26'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def twoCitySchedCost(self, costs: List[List[int]]) -> int:
         total = 0

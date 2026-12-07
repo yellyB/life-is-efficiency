@@ -2,7 +2,7 @@
 created: '2021-10-18'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def tribonacci(self, n: int) -> int:
         memoization = [0] * (n+1)

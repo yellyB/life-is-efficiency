@@ -2,7 +2,7 @@
 created: '2021-07-07'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def canBeIncreasing(self, nums: List[int]) -> bool:
         def isIncrease(newList):

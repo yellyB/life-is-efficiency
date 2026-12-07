@@ -2,7 +2,7 @@
 created: '2021-11-21'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def combine(self, n: int, k: int) -> List[List[int]]:
         if k == 0:

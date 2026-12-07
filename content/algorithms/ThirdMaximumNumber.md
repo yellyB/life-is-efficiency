@@ -2,7 +2,7 @@
 created: '2021-07-07'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def thirdMax(self, nums: List[int]) -> int:
         # nums -> 반복문ㄱㄱ

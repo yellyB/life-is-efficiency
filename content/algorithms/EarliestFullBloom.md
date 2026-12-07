@@ -2,7 +2,7 @@
 created: '2022-03-28'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def earliestFullBloom(self, plantTime: List[int], growTime: List[int]) -> int:
         pair = []

@@ -17,7 +17,7 @@ created: '2023-10-13'
 
 ### 3\. 터미널에서 bash\_profile을 연다.
 
-```bash
+```bash title="Bash"
 nano .bash_profile
 ```
 
@@ -25,13 +25,13 @@ nano .bash_profile
 
 ### 4\. bash\_profile에 다음 내용을 추가하여 PATH 를 갱신한다.
 
-```bash
+```bash title="Bash"
 export PATH=$HOME/flutter/bin:$PATH
 ```
 
 혹은
 
-```bash
+```bash title="Bash"
 export PATH=$PATH:Downloads/flutter/bin
 ```
 
@@ -39,13 +39,13 @@ export PATH=$PATH:Downloads/flutter/bin
 
 ### 5\. 파일을 새로고침한다.
 
-```shell
+```shell title="Shell"
 source ~/.bash_profile
 ```
 
 ### 6\. 터미널에서 flutter doctor 를 실행해서 설치가 잘 되었는지 확인한다.
 
-```shell
+```shell title="Shell"
 flutter doctor
 ```
 
@@ -71,7 +71,7 @@ flutter doctor
 
 #### **2\. 환경 변수를 설정한다.**
 
-```bash
+```bash title="Bash"
 export PATH="$PATH:플러터SDK폴더경로/bin"
 ```
 

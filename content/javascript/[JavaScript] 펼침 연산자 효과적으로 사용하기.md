@@ -5,7 +5,7 @@ created: '2021-11-30'
 
 지금까지 펼침 연산자를 일부 데이터를 수정하는 데에만 사용하고 있었다.
 
-```javascript
+```javascript title="JavaScript"
   const emp = { name: 'kim', age: 20, nick: 'bom' };
   const setPerson(emp) {
     return [{ ...emp, age: 30 }];
@@ -20,7 +20,7 @@ created: '2021-11-30'
 
 첫 번째로 코드를 알아보기 쉽게 만들어준다는 것이 있다.
 
-```javascript
+```javascript title="JavaScript"
   const fruits = ['apple', 'banana', 'cherry'];
 
   const removeFruite = (fruits, willRemove) => {
@@ -34,7 +34,7 @@ created: '2021-11-30'
 
 혹은
 
-```javascript
+```javascript title="JavaScript"
   const fruits = ['apple', 'banana', 'cherry'];
 
   const copied = fruits.slice(); // 리스트 복사 됨. slice를 모르면 해석 어려움
@@ -53,7 +53,7 @@ created: '2021-11-30'
 
 과일가게의 모든 고객에게 10% 할인을 해줄 것이고 과일을 3개 이상 산 고객에게는 덤으로 오렌지를 하나씩 줄 것이다.
 
-```javascript
+```javascript title="JavaScript"
   const fruits = [
     { kind: 'apple', price: 200 },
     { kind: 'banana', price: 400 },
@@ -97,7 +97,7 @@ created: '2021-11-30'
 
 이럴 때 펼침 연산자를 사용하여 원본 변경을 피할 수 있다.
 
-```javascript
+```javascript title="JavaScript"
   const fruits = [
     { kind: 'apple', price: 200 },
     { kind: 'banana', price: 400 },
@@ -144,7 +144,7 @@ created: '2021-11-30'
 
 배열을 매개변수로 받아 그 length가 3이 넘는지를 판별하는 함수를 만든다고 해보자.
 
-```javascript
+```javascript title="JavaScript"
     const foods = ['pizza', 'chicken', 'burger'];
     const isValidLength = (foods) => {
       return foods.every(item => item.length > 3);
@@ -158,7 +158,7 @@ created: '2021-11-30'
 
 그래서 매개변수로 문자열을 전달하면 every는 배열 메서드이기 때문에 코드가 실행되지 않고 TypeError를 띄운다.
 
-```javascript
+```javascript title="JavaScript"
     const foods = 'pizza';
     const isValidLength = (foods) => {
       return foods.every(item => item.length > 3);
@@ -168,7 +168,7 @@ created: '2021-11-30'
 
 이때 매개변수에 펼침 연산자를 사용하여 깔끔하게 해결할 수 있다.
 
-```javascript
+```javascript title="JavaScript"
     const foods = 'pizza';
     const isValidLength = (...foods) => {
       return foods.every(item => item.length > 3);

@@ -2,7 +2,7 @@
 created: '2021-07-06'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def canPlaceFlowers(self, flowerbed: List[int], n: int) -> bool:
         i = 0

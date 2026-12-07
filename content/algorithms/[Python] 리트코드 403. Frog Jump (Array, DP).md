@@ -98,7 +98,7 @@ nextIdx + jump의 값이 현재 위치에서 다음 돌로 뛰었을 때 다음 
 
 \==코드==
 
-```python
+```python title="Python"
 class Solution:
     def canCross(self, stones: List[int]) -> bool:
         canJumpIdxs = {}  # n번째 돌에서 뛸 수 있는 인덱스들 저장

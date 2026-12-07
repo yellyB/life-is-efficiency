@@ -2,7 +2,7 @@
 created: '2021-11-15'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
         length = len(s)
@@ -29,7 +29,7 @@ class Solution:
     # 계속해서 left가 2이니까... 쓰기 귀찮
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {string} s
  * @return {number}

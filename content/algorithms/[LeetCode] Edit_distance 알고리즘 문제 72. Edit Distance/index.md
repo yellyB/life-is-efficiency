@@ -61,7 +61,7 @@ word1을 word2와 비교할 때 word2의 첫 알파벳부터 비교하는 게 �
 
 알파벳이 일치한다면 word1\[row-1\]과 word2\[col-1\]의 경우에 둘 다 같은 알파벳 하나씩을 추가시킨 것과 마찬가지이니 dp\[row-1\]\[col-1\]에 저장된 결과를 그대로 가져오면 된다.
 
-```python
+```python title="Python"
 class Solution:
     def minDistance(self, word1: str, word2: str) -> int:
         m, n = len(word1), len(word2)

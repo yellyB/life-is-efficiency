@@ -21,7 +21,7 @@ words배열 안에서 가장 길게 연결할 수 있는 word chain 개수를 �
 
 단어의 한 알파벳씩 제거하여 이 전의 단어와 같다면 cnt를 하나씩 증가시켰다.
 
-```python
+```python title="Python"
 class Solution:
     def longestStrChain(self, words):
         cnt = 1
@@ -61,7 +61,7 @@ class Solution:
 
 \==최종 코드==
 
-```python
+```python title="Python"
 class Solution:
     def longestStrChain(self, words: List[str]) -> int:
         strDict = {}  # str : wordChain몇개?

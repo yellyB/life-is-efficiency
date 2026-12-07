@@ -2,7 +2,7 @@
 created: '2022-03-09'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findTheDifference(self, s: str, t: str) -> str:
         # 아스키 코드 이용
@@ -14,7 +14,7 @@ class Solution:
         return chr(ascT - ascS)
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {string} s
  * @param {string} t

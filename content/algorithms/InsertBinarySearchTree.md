@@ -2,7 +2,7 @@
 created: '2021-11-08'
 ---
 
-```tsx
+```tsx title="TSX"
 /**
  * Definition for a binary tree node.
  * class TreeNode {

@@ -23,7 +23,7 @@ gap에는 window의 크기를 정해주고 이 gap 만큼씩 이동할 것이다
 -   s의 나머지 문자들을 검사해서 새로 문자의 빈도수를 추가하고 그만큼 이전에 추가한 문자를 빈도수에서 빼준다.
 -   체크하면서 s와 p의 빈도수가 같다면 인덱스를 정답에 추가해준다.
 
-```python
+```python title="Python"
 class Solution:
     def findAnagrams(self, s: str, p: str) -> List[int]:
         answer = []

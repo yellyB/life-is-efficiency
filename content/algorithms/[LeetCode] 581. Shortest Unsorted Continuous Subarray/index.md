@@ -23,7 +23,7 @@ start와 end 두 가지 변수를 사용해서 start에는 \[start\] > \[start+1
 
 최댓값도 마찬가지로 진행하면 원하는 값을 얻을 수 있다.
 
-```python
+```python title="Python"
 class Solution:
     def findUnsortedSubarray(self, nums: List[int]) -> int:
         start, end = 0, len(nums)

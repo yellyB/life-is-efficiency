@@ -2,7 +2,7 @@
 created: '2022-03-30'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def majorityElement(self, nums: List[int]) -> int:
         freq = {}
@@ -16,7 +16,7 @@ class Solution:
         return sort[0][0]
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} nums
  * @return {number}

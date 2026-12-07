@@ -18,7 +18,7 @@ created: '2021-04-15'
 
 하나는 소수를 판별할 함수, 하나는 10001까지 반복문을 돌릴 함수이다.
 
-```python
+```python title="Python"
 def isPrimeNumber(n):
     i = 1
     while i < n:
@@ -56,7 +56,7 @@ loop에서는 cnt가 입력받은 n(10001)이 될 때까지 반복문을 실행�
 
 역시 잘 실행된다.
 
-```python
+```python title="Python"
 list = []
 
 def isPrimeNumber(n):

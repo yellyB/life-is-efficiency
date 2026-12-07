@@ -13,7 +13,7 @@ created: '2022-04-04'
 
 &lt;Python>
 
-```python
+```python title="Python"
 class Solution:
     def rotate(self, matrix: List[List[int]]) -> None:
         matrix.reverse()
@@ -24,7 +24,7 @@ class Solution:
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 var rotate = function(matrix) {
     matrix.reverse();
     for(let i=0; i<matrix.length; i++){

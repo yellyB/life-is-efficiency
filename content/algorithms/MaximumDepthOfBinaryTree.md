@@ -2,7 +2,7 @@
 created: '2021-11-20'
 ---
 
-```python
+```python title="Python"
 # Definition for a binary tree node.
 # class TreeNode:
 #     def __init__(self, val=0, left=None, right=None):
@@ -17,7 +17,7 @@ class Solution:
         return getCnt(root)
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * Definition for a binary tree node.
  * function TreeNode(val, left, right) {

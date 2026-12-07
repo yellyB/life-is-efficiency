@@ -2,7 +2,7 @@
 created: '2021-10-29'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def numTrees(self, n: int) -> int:
         cnts = [1, 1]  # 경우의 수 저장(0은 인덱스 맞추기 위해, 1은 노드한개일때 경우 1가지)

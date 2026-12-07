@@ -13,7 +13,7 @@ data-\* 속성을 사용하여 비표준 속성이나 DOM의 추가 속성을 �
 
 HTML에서 아래와 같이 data- 속성을 사용하여 시각적으로 나타낼 필요가 없는 추가 정보를 저장할 수 있다.
 
-```html
+```html title="HTML"
 <article
   id="electric-cars"
   data-columns="3"
@@ -25,7 +25,7 @@ HTML에서 아래와 같이 data- 속성을 사용하여 시각적으로 나타�
 
 이를 자바스크립트에서 읽으려면 아래와 같이 작성한다.
 
-```javascript
+```javascript title="JavaScript"
 const article = document.querySelector('#electric-cars');
 // The following would also work:
 // const article = document.getElementById("electric-cars")
@@ -43,7 +43,7 @@ dataset뒤에 읽어들이려는 속성을 기재하여 값을 가져온다.
 
 만약 값을 수정하고 싶다면 아래와 같이 작성하면 된다.
 
-```javascript
+```javascript title="JavaScript"
 article.dataset.columns = 5
 ```
 
@@ -53,7 +53,7 @@ data attributes는 HTML이기 때문에 CSS에서도 접근 할 수 있다.
 
 atricle의 상위 데이터를 표시하려면 attr()을 이용해 아래와 같이 사용한다.
 
-```css
+```css title="CSS"
 article::before {
   content: attr(data-parent);
 }
@@ -61,7 +61,7 @@ article::before {
 
 또 CSS의 속성 셀렉터를 사용할 수도 있다.
 
-```css
+```css title="CSS"
 article[data-columns='3'] {
   width: 400px;
 }

@@ -2,7 +2,7 @@
 created: '2021-11-08'
 ---
 
-```python
+```python title="Python"
 # The isBadVersion API is already defined for you.
 # @param version, an integer
 # @return an integer
@@ -28,7 +28,7 @@ class Solution:
     # binary Search 이용. 절반 확인해서 걔보다 큰지 작은지. 그래서 절반을 다시 갱신. 이걸 찾을때까지
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * Definition for isBadVersion()
  *

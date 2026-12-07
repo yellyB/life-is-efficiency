@@ -2,7 +2,7 @@
 created: '2022-03-16'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findAnagrams(self, s: str, p: str) -> List[int]:
         answer = []

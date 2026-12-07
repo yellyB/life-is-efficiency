@@ -2,7 +2,7 @@
 created: '2021-08-03'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def getRow(self, rowIndex: int) -> List[int]:
         rows = [1] * (rowIndex + 1)  # 한 줄 생성

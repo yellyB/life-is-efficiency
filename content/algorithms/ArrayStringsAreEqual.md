@@ -2,7 +2,7 @@
 created: '2021-09-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def arrayStringsAreEqual(self, word1: List[str], word2: List[str]) -> bool:
         one=''

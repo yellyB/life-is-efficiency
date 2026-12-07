@@ -14,7 +14,7 @@ getValue는 2차원 배열에서 해당하는 좌표 값을 반환한다.
 updateSubrectangle은 현재 행렬에서 (row1, col1)가 왼쪽 위, (row2, col2) 위치를 오른쪽 아래인 사각형으로 설정하고
 그 사각형 안의 모든 값을 newValue로 바꾼다.
 
-```python
+```python title="Python"
 class SubrectangleQueries:
 
 	def __init__(self, rectangle: List[List[int]]):

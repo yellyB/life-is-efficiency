@@ -27,7 +27,7 @@ created: '2023-10-13'
 
 **c-1. 터미널에서 bash\_profile을 연다.**
 
-```shell
+```shell title="Shell"
 nano .bash_profile
 ```
 
@@ -35,7 +35,7 @@ nano .bash_profile
 
 **c-2. bash\_profile에 다음 내용을 추가하여 PATH를 갱신한다.**
 
-```shell
+```shell title="Shell"
 export PATH=/opt/homebrew/bin:$PATH
 ```
 
@@ -45,7 +45,7 @@ export PATH=/opt/homebrew/bin:$PATH
 
 터미널에 아래 명령어 두 줄을 차례로 입력해서 dart를 설치한다.
 
-```shell
+```shell title="Shell"
 brew tap dart-lang/dart
 brew install dart
 ```

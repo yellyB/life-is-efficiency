@@ -15,13 +15,13 @@ created: '2022-06-02'
 
 Set의 이런 특성을 이용해 배열에서 중복을 제거하고 싶을 때 유용하게 사용할 수 있다.
 
-```javascript
+```javascript title="JavaScript"
 const set = new Set();  // 빈 set 객체 생성
 
 const set = new Set([1,2,3]);  // 중복 제거된 {1,2,3} 생성
 ```
 
-```javascript
+```javascript title="JavaScript"
 console.log(set.size);  // 요소 개수
 
 set.add(1);  // 요소 추가
@@ -45,7 +45,7 @@ Map
 
 아래처럼 map을 생성할 수 있다.
 
-```javascript
+```javascript title="JavaScript"
 const map = new Map();  // 빈 map 생성
 
 const map = new Map([['k1', 'v1'], ['k2', 'v2']]);  // {"k1" => "v1", "k2" => "v2"}
@@ -53,7 +53,7 @@ const map = new Map([['k1', 'v1'], ['k2', 'v2']]);  // {"k1" => "v1", "k2" => "v
 
 Map 생성자 함수로 전달하는 인수는 키-값 쌍으로 이루어져 있어야 하며 그렇지 않은 경우는 에러가 난다.
 
-```javascript
+```javascript title="JavaScript"
 console.log(map.size);  // 요소 개수
 
 map.set('key', 'value');  // 요소 추가

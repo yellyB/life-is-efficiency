@@ -2,7 +2,7 @@
 created: '2022-03-03'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def pacificAtlantic(self, heights: List[List[int]]) -> List[List[int]]:
         rowLen = len(heights)

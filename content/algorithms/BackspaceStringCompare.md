@@ -2,7 +2,7 @@
 created: '2022-03-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def backspaceCompare(self, s: str, t: str) -> bool:
         sStack = []

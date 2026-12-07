@@ -20,7 +20,7 @@ created: '2021-04-01'
 
 useInput.tsx
 
-```javascript
+```javascript title="JavaScript"
 const useInput = (initValue: any) => {
   const [value, setValue] = React.useState(initValue);
   const onChange = (e: any) => {
@@ -34,7 +34,7 @@ export default useInput;
 
 useSelect.tsx
 
-```javascript
+```javascript title="JavaScript"
 const useSelect = (initValue: any) => {
   const [value, setValue] = React.useState(initValue);
   const onChange = (value: any) => {
@@ -48,7 +48,7 @@ export default useSelect;
 
 useRangePicker.tsx
 
-```javascript
+```javascript title="JavaScript"
 const useRangePicker = (initValues: any, formmat: string) => {
   const [value, setValue] = React.useState(initValues);
   const onChange = (values: any) => {
@@ -70,7 +70,7 @@ datePicker는 날짜 형식도 지정할 수 있게 했다.
 
 사용방법 :
 
-```javascript
+```javascript title="JavaScript"
 import useInput from 'customHook/useInput';
 
 const TestPage = () => {

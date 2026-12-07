@@ -2,7 +2,7 @@
 created: '2022-09-15'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findRelativeRanks(self, score: List[int]) -> List[str]:
         res = score[:]

@@ -2,7 +2,7 @@
 created: '2023-01-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countGoodSubstrings(self, s: str) -> int:
         cnt = 0

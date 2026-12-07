@@ -2,7 +2,7 @@
 created: '2023-01-15'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def differenceOfSum(self, nums: List[int]) -> int:
         # 이게 더 빠름

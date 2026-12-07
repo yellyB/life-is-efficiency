@@ -2,7 +2,7 @@
 created: '2021-12-21'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def subsets(self, nums: List[int]) -> List[List[int]]:
         answer = [[]]
@@ -12,7 +12,7 @@ class Solution:
         return answer
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} nums
  * @return {number[][]}

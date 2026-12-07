@@ -5,7 +5,7 @@ created: '2021-07-29'
 
 convert로 날짜 타입을 변환할 때 사용되는 코드이다.
 
-```sql
+```sql title="SQL"
 select CONVERT(varchar(20), getdate(), [코드입력])
 ```
 

@@ -2,7 +2,7 @@
 created: '2021-10-15'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def islandPerimeter(self, grid: List[List[int]]) -> int:
         square = 0  # 네모의 갯수

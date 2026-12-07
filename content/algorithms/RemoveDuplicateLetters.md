@@ -2,7 +2,7 @@
 created: '2023-04-04'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def removeDuplicateLetters(self, s: str) -> str:
         lastIdxs = collections.defaultdict(int)

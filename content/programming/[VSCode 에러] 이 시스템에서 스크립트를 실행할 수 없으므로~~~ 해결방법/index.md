@@ -27,7 +27,7 @@ yarn : 이 시스템에서 스크립트를 실행할 수 없으므로 C:\\Users\
 
 #### **2\. 현재 권한 상태 확인**
 
-```shell
+```shell title="Shell"
 get-ExecutionPolicy
 ```
 
@@ -53,7 +53,7 @@ get-ExecutionPolicy
 
 #### **3\. 권한 상태 변경**
 
-```shell
+```shell title="Shell"
 Set-ExecutionPolicy RemoteSigned
 ```
 
@@ -63,7 +63,7 @@ Set-ExecutionPolicy RemoteSigned
 
 이와 같은 화면이 나오는데
 
-```shell
+```shell title="Shell"
 Y
 ```
 
@@ -71,7 +71,7 @@ Y
 
 #### **4\. 권한이 정상적으로 변경되었는지 확인**
 
-```shell
+```shell title="Shell"
 get-ExecutionPolicy
 ```
 

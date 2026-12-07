@@ -2,7 +2,7 @@
 created: '2021-10-21'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def isSubsequence(self, str: str, t: str) -> bool:
         length = len(str)

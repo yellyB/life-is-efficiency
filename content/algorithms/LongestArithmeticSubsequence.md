@@ -2,7 +2,7 @@
 created: '2022-06-07'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def longestArithSeqLength(self, nums: List[int]) -> int:
         dp = {}  # diff를 key로 value엔 개수를 저장

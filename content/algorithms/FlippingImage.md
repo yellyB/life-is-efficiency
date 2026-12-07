@@ -2,7 +2,7 @@
 created: '2021-10-16'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def flipAndInvertImage(self, image: List[List[int]]) -> List[List[int]]:
         colLen = len(image[0])

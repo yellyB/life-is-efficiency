@@ -2,7 +2,7 @@
 created: '2021-12-18'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def numTilePossibilities(self, tiles: str) -> int:
         answer = set()

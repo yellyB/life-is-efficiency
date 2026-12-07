@@ -2,7 +2,7 @@
 created: '2021-08-09'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def sortArrayByParity(self, nums: List[int]) -> List[int]:
         answer = []

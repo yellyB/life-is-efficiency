@@ -2,7 +2,7 @@
 created: '2022-10-11'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minPairSum(self, nums: List[int]) -> int:
         # 둘은 짝지어 합한 것 중 가장 큰 값이 최소가 되도록: 맨앞-맨끝 짝. 한칸씩 앞으로

@@ -2,7 +2,7 @@
 created: '2022-07-04'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def isRobotBounded(self, instructions: str) -> bool:
         coor = [0, 0]  # 로봇의 좌표

@@ -2,7 +2,7 @@
 created: '2022-08-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def totalFruit(self, fruits: List[int]) -> int:
         l = 0

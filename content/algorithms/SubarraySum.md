@@ -2,7 +2,7 @@
 created: '2021-07-19'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def subarraySum(self, nums: List[int], k: int) -> int:
         cnt = 0

@@ -41,7 +41,7 @@ visited를 이용해서 방문한 곳은 겹쳐서 방문하지 않도록 해준
 
 &lt;Python>
 
-```python
+```python title="Python"
 class Solution:
     def snakesAndLadders(self, board: List[List[int]]) -> int:
         # 칸 번호 받아서 좌표를 리턴해주는 함수

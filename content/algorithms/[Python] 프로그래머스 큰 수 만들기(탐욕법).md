@@ -11,7 +11,7 @@ created: '2021-05-04'
 
 맨 처음에 생각한 방법은 index를 이용해서 푸는 방법이었다.
 
-```python
+```python title="Python"
 def solution(number, k):
     answer = ''
     numberList = []
@@ -45,7 +45,7 @@ print(solution(number, k))
 
 첫 번째 방법은 number를 리스트로 만들어줬다가 마지막에 다시 문자열로 합치는 과정을 거쳐야 하고 두 번째 방법은 슬라이싱 할 때 리스트를 계속 생성해야 돼서 효율성이 떨어진다는 단점이 있다.
 
-```python
+```python title="Python"
 def solution(number, k):
     answer = ''
     numberList = []
@@ -69,7 +69,7 @@ k = 2
 print(solution(number, k))
 ```
 
-```python
+```python title="Python"
 def solution(number, k):
     answer = ''
     abandonCnt = 0

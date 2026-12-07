@@ -2,7 +2,7 @@
 created: '2023-02-19'
 ---
 
-```python
+```python title="Python"
 class BrowserHistory:
 
     def __init__(self, homepage: str):

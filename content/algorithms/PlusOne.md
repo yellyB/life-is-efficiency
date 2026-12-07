@@ -2,7 +2,7 @@
 created: '2021-12-06'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def plusOne(self, digits: List[int]) -> List[int]:
         i = len(digits) - 1

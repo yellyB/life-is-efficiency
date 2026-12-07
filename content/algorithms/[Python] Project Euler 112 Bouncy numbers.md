@@ -16,7 +16,7 @@ created: '2021-04-23'
 
 왼쪽에서 오른쪽으로 읽었을 때 계속 증가하거나 계속 감소하지 않는 숫자를 bouncy number라고 하는데, 이 bouncy number의 비율이 99%가 되는 순간의 숫자를 찾는 문제이다.
 
-```python
+```python title="Python"
 def isBouncy(n):
     list = []
     asc = []

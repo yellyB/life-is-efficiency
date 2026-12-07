@@ -2,7 +2,7 @@
 created: '2021-07-12'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def searchInsert(self, nums: List[int], target: int) -> int:
         left = 0
@@ -19,7 +19,7 @@ class Solution:
         return left
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} nums
  * @param {number} target

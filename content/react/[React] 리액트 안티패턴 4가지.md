@@ -21,7 +21,7 @@ setState를 사용하지 않고 값을 변경하면 컴포넌트를 다시 렌�
 
 예를 들어 아래처럼 state를 변경하려는 방법은 뷰의 갱신을 일으키지 않는다.
 
-```javascript
+```javascript title="JavaScript"
 handleClick = () =>{
     this.state.count++;
 };
@@ -33,7 +33,7 @@ handleClick = () =>{
 
 아래처럼 배열에 직접 push를 할 경우 배열은 메모리 주소를 저장하기 때문에 state가 변경되었다고 인식하지 않아 리렌더링 되지 않는다.
 
-```javascript
+```javascript title="JavaScript"
 handleClick = () =>{
     this.state.items.push('temp');
 }
@@ -61,7 +61,7 @@ setState를 이용해 새 배열을 리턴해주어야 한다.
 
 이때 사용할 수 있는 방법이 유효한 DOM 프로퍼티가 들어 있음을 명시하는 domProps라는 프로퍼티를 만들어 컴포넌트로 전개하는 것이다.
 
-```javascript
+```javascript title="JavaScript"
 // Spread 컴포넌트
 const Spread = props => <div {...props.domProps} />
 

@@ -2,7 +2,7 @@
 created: '2021-06-02'
 ---
 
-```python
+```python title="Python"
 class SubrectangleQueries:
 
     def __init__(self, rectangle: List[List[int]]):

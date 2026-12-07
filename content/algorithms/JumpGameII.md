@@ -2,7 +2,7 @@
 created: '2021-10-21'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def jump(self, nums: List[int]) -> int:
         if len(nums) <= 1: return 0

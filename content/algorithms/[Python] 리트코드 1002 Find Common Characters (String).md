@@ -23,7 +23,7 @@ replace를 사용해서 해당 알파벳을 한 개만 없애주도록 하였다
 
 \==코드==
 
-```python
+```python title="Python"
 class Solution:
     def commonChars(self, words: List[str]) -> List[str]:
         first = words[0]  # 기준이 될 단어

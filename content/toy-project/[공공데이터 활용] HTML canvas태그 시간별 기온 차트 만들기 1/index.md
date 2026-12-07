@@ -21,7 +21,7 @@ created: '2022-01-31'
 
 먼저, 받아온 데이터가 있으면 차트를 그리는 함수를 실행시켜 줄 것이다.
 
-```javascript
+```javascript title="JavaScript"
   useEffect(() => {
     if (data.length > 0) {
       draw();
@@ -35,7 +35,7 @@ API 통신 에러로 데이터가 없을 경우는 차트를 그리지 않는다
 
 \[html부분\]
 
-```html
+```html title="HTML"
   <canvas
     id="chart"
     width="1000"
@@ -50,7 +50,7 @@ API 통신 에러로 데이터가 없을 경우는 차트를 그리지 않는다
 
 \[draw함수\]
 
-```javascript
+```javascript title="JavaScript"
   const draw = () => {
     const canvas = document.getElementById("chart");
     if (canvas.getContext) {
@@ -67,7 +67,7 @@ canvas를 지원하지 않는 환경에서 실행했을 경우를 대비하여 i
 
 \*여기서 x와 y는 왼쪽 상단 모서리부터의 거리라고 생각하면 된다.
 
-```javascript
+```javascript title="JavaScript"
   const draw = () => {
     const canvas = document.getElementById("chart");
     if (canvas.getContext) {
@@ -96,7 +96,7 @@ canvas를 지원하지 않는 환경에서 실행했을 경우를 대비하여 i
 
 텍스트는 fillText를 이용해서 표시할 수 있다.
 
-```javascript
+```javascript title="JavaScript"
   const draw = () => {
     const canvas = document.getElementById("chart");
     if (canvas.getContext) {
@@ -116,7 +116,7 @@ canvas를 지원하지 않는 환경에서 실행했을 경우를 대비하여 i
 
 원은 arc를 이용해 역시 간단하게 구현할 수 있다.
 
-```javascript
+```javascript title="JavaScript"
   const draw = () => {
     const canvas = document.getElementById("chart");
     if (canvas.getContext) {
@@ -144,7 +144,7 @@ canvas를 지원하지 않는 환경에서 실행했을 경우를 대비하여 i
 
 지금까지의 방법을 이용해서 시간별 기온 차트를 만들었다.
 
-```javascript
+```javascript title="JavaScript"
   const draw = () => {
     const canvas = document.getElementById("chart");
     if (canvas.getContext) {

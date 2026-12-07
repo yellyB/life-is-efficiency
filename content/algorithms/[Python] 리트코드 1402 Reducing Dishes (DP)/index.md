@@ -49,7 +49,7 @@ tempTotal에 새로 더해지는 값인 (이번에 새로 추가된 값)+(한 �
 
 \==최종 코드==
 
-```python
+```python title="Python"
 class Solution:
     def maxSatisfaction(self, satisfaction: List[int]) -> int:
         result = []  #합계 결과들 저장

@@ -2,7 +2,7 @@
 created: '2021-08-25'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxProfit(self, prices: List[int]) -> int:
         # 첫 가격을 최소가격으로 임시 저장

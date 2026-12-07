@@ -2,7 +2,7 @@
 created: '2021-07-13'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def hasGroupsSizeX(self, deck: List[int]) -> bool:
         if len(deck) == 1: return False

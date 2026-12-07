@@ -2,7 +2,7 @@
 created: '2021-09-14'
 ---
 
-```python
+```python title="Python"
 class Solution:
     # op1 - 두 문자 길이 같아야함, 종류 같아야함
     # op2 - 각 그룹으로 묶은 갯수가 같아야함

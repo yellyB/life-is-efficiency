@@ -33,7 +33,7 @@ NWERC 2006 (Northwestern European Programming Contest)문제
 
 \==코드==
 
-```python
+```python title="Python"
 def solution(priorities, location):
     answer = 0  # 출력된 문서의 수
     prioDict = {}  # [문서 인덱스:그 문서 우선순위]

@@ -2,7 +2,7 @@
 created: '2021-10-22'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxSubArray(self, nums: List[int]) -> int:
         for i in range(1, len(nums)):

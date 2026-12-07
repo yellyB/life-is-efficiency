@@ -2,7 +2,7 @@
 created: '2022-01-13'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countSquares(self, matrix: List[List[int]]) -> int:
         cnt = 0

@@ -2,7 +2,7 @@
 created: '2022-04-12'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxScoreWords(self, words: List[str], letters: List[str], score: List[int]) -> int:
         def dfs(idx, counter):

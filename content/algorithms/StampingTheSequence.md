@@ -2,7 +2,7 @@
 created: '2022-10-13'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def movesToStamp(self, stamp: str, targetStr: str) -> List[int]:
         res = []

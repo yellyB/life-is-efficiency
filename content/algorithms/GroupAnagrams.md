@@ -2,7 +2,7 @@
 created: '2022-03-13'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
         answer = []
@@ -16,7 +16,7 @@ class Solution:
         return answer
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {string[]} strs
  * @return {string[][]}

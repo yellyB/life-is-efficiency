@@ -21,7 +21,7 @@ created: '2022-02-11'
 
 **배열 nums에서 target숫자가 위치한 인덱스를 반환하라. (target이 nums에 존재하지 않으면 -1 반환)**
 
-```javascript
+```javascript title="JavaScript"
 // JavaScript
 const searchIndex = (nums, target) => {
   let start = 0;
@@ -41,7 +41,7 @@ const searchIndex = (nums, target) => {
 };
 ```
 
-```python
+```python title="Python"
 # Python
 def search(self, nums: List[int], target: int) -> int:
     left = 0
@@ -70,7 +70,7 @@ while문이 종료되었는데도 값을 찾지 못했다면 -1을 리턴한다.
 
 **불량품 찾기 문제. 특정 버전에 문제가 생겨 불량품이 나오게 되었는데 문제가 생긴 그 버전 이후로도 전부 불량품이기 때문에 제일 첫 불량품 버전을 찾아야 한다. (불량품 체크는 true/false를 리턴해주는 isBadVersion API 사용)**
 
-```javascript
+```javascript title="JavaScript"
 //JavaScript
 const solution = (isBadVersion) => {
   return function (n) {
@@ -87,7 +87,7 @@ const solution = (isBadVersion) => {
 };
 ```
 
-```python
+```python title="Python"
 # Python
 def firstBadVersion(self, n):
     left = 1
@@ -118,7 +118,7 @@ while문을 다 돌고 나면 시작 위치에는 가장 첫 불량품 위치가
 
 **오름차순 배열 nums에 주어진 target이 들어갈 위치를 반환하라.**
 
-```javascript
+```javascript title="JavaScript"
 // JavaScript
 const searchInsert = (nums, target) => {
   let start = 0;
@@ -138,7 +138,7 @@ const searchInsert = (nums, target) => {
 };
 ```
 
-```python
+```python title="Python"
 # Python
 def searchInsert(self, nums: List[int], target: int) -> int:
     left = 0

@@ -2,7 +2,7 @@
 created: '2021-06-17'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def stoneGame(self, piles: List[int]) -> bool:
         tempResult = {}

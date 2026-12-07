@@ -11,7 +11,7 @@ created: '2022-02-13'
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 var sortedSquares = function(nums) {
     let left = 0;
     let right = nums.length-1;
@@ -31,7 +31,7 @@ var sortedSquares = function(nums) {
 
 &lt;Python>
 
-```python
+```python title="Python"
 class Solution:
     def sortedSquares(self, nums: List[int]) -> List[int]:
         left, right = 0, len(nums)-1
@@ -68,7 +68,7 @@ ex. nums = \[1,2,3,4,5,6,7\], k = 3 일 때 정답은 \[5,6,7,1,2,3,4\] 이다.
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 var rotate = function(nums, k) {
     const reverse = (left, right, arr) => {
         while (left < right){
@@ -92,7 +92,7 @@ var rotate = function(nums, k) {
 
 &lt;Python>
 
-```python
+```python title="Python"
 class Solution:
     def rotate(self, nums: List[int], k: int) -> None:
         length = len(nums)
@@ -119,7 +119,7 @@ nums배열에서 모든 0을 배열의 뒷부분에 모아주자
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 var moveZeroes = function(nums) {
     let p = 0;  // 0 위치를 가리킬 포인터
     for (const i in nums){
@@ -136,7 +136,7 @@ var moveZeroes = function(nums) {
 
 &lt;Python>
 
-```python
+```python title="Python"
 class Solution:
     def moveZeroes(self, nums: List[int]) -> None:
         pointer = 0
@@ -163,7 +163,7 @@ ex. numbers = \[2,7,11,15\], target = 9 일 때
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 var twoSum = function(numbers, target) {
     let low = 0;
     let high = numbers.length - 1;
@@ -179,7 +179,7 @@ var twoSum = function(numbers, target) {
 
 &lt;Python>
 
-```python
+```python title="Python"
 class Solution:
     def twoSum(self, numbers: List[int], target: int) -> List[int]:
         restDict = {}

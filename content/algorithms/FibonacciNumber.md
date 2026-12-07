@@ -2,7 +2,7 @@
 created: '2021-10-18'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def fib(self, n: int) -> int:
         if n == 1:

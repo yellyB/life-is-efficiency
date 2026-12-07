@@ -2,7 +2,7 @@
 created: '2021-11-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minimumAbsDifference(self, arr: List[int]) -> List[List[int]]:
         arr.sort()

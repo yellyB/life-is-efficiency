@@ -27,7 +27,7 @@ lexical scope: var / block scope: let, const
 
 &lt;var>
 
-```javascript
+```javascript title="JavaScript"
     const lexicalScope = () => {
       var address = 'seoul';
       if (true) {
@@ -44,7 +44,7 @@ lexical scope: var / block scope: let, const
 
 &lt;let>
 
-```javascript
+```javascript title="JavaScript"
     const blockScope = () => {
       let address = 'seoul';
       if (true) {
@@ -63,7 +63,7 @@ lexical scope: var / block scope: let, const
 
 const는 변수를 선언한 후 이후에 값을 바꿀 수 없다.
 
-```javascript
+```javascript title="JavaScript"
 const address = 'seoul';
 address = 'busan';
 
@@ -86,7 +86,7 @@ let으로 선언된 변수는 다른 줄에서 언제 무슨 값으로 변할지
 
 대표적으로 주소 값을 저장하는 배열 타입을 살펴보자.
 
-```javascript
+```javascript title="JavaScript"
 const color = ['red','green'];
 const color = ['yellow', 'purple'];
 //불가
@@ -94,7 +94,7 @@ const color = ['yellow', 'purple'];
 
 이 처럼 color배열을 재할당하면 해당 배열의 주소 값이 바뀌어 버리기 때문에 불가능하다.
 
-```javascript
+```javascript title="JavaScript"
 const color = ['red','green'];
 color.push('yellow');
 //가능

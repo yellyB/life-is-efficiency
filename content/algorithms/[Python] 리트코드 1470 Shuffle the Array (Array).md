@@ -15,7 +15,7 @@ nums=\[0,1,2,3,4,5\], n=3이라면 nums\[0\]인 0이 새 배열의 첫 번째가
 
 위의 방법으로 짠 코드이다.
 
-```python
+```python title="Python"
 class Solution:
     def shuffle(self, nums: List[int], n: int) -> List[int]:
         answer = []
@@ -33,7 +33,7 @@ class Solution:
 
 풀고나서 nums.length가 n\*2라는게 문제의 조건이란걸 알게되어서 더 간결한 코드를 짤 수 있었다.
 
-```python
+```python title="Python"
 class Solution:
     def shuffle(self, nums: List[int], n: int) -> List[int]:
         answer = []
@@ -49,7 +49,7 @@ class Solution:
 
 위와 원리는 같다.
 
-```python
+```python title="Python"
 class Solution:
     def shuffle(self, nums: List[int], n: int) -> List[int]:
         answer = []

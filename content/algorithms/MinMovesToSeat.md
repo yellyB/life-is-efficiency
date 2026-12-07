@@ -2,7 +2,7 @@
 created: '2021-10-29'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minMovesToSeat(self, seats: List[int], students: List[int]) -> int:
         seats.sort()

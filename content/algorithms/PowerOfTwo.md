@@ -2,7 +2,7 @@
 created: '2021-11-20'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def isPowerOfTwo(self, n: int) -> bool:
         if n <= 0: return False
@@ -11,7 +11,7 @@ class Solution:
     # c++로 푼거에 설명 있음
 ```
 
-```cpp
+```cpp title="C++"
 class Solution {
 public:
     bool isPowerOfTwo(int n) {

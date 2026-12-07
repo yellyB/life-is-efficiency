@@ -47,7 +47,7 @@ mid가 로테이션이라고 이미 판단하였으니 mid의 뒤로는 전부 �
 
 \[mid ~ high\]에 포함되지 않으면 mid보다 앞부분에 target이 있다는 뜻이니 high를 mid - 1로 수정해준 뒤 다음 탐색을 한다.
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} nums
  * @param {number} target

@@ -35,7 +35,7 @@ Vim을 확장한 버전인 Neovim이란 것이 있는데, 겉으로는 Vim과 �
 
 **1\. 설치**
 
-```shell
+```shell title="Shell"
 # 터미널에 입력
 brew install neovim    # 설치
 nvim --version         # 설치 확인
@@ -46,7 +46,7 @@ nvim --version         # 설치 확인
 
 **2\. 설정 파일 열기**
 
-```shell
+```shell title="Shell"
 # 터미널에 입력
 vi ~/.zshrc
 ```
@@ -55,7 +55,7 @@ vi ~/.zshrc
 
 편집기로 .zshrc 파일을 열었다면 아래 내용을 추가한다.
 
-```shell
+```shell title="Shell"
 if command -v nvim &> /dev/null; then
   alias vi="nvim"
   export EDITOR='nvim'
@@ -66,14 +66,14 @@ nvim에 앨리어스를 만들고 기본 텍스트 편집기를 nvim으로 지�
 
 \+ 여기에 더해서, 기본적인 vim 설정도 추가하자.
 
-```shell
+```shell title="Shell"
 # 터미널에 입력
 vi ~/.vimrc
 ```
 
 .vimrc에 아래 내용 추가
 
-```shell
+```shell title="Shell"
 set hlsearch			" 검색된 단어에 하이라이팅 처리
 set number			" 라인 숫자 보여줌
 set clipboard+=unnamed		" 복사할 때 클립보드에도 복사
@@ -94,7 +94,7 @@ Vim이나 Neovim은 플러그인 설치와 관리를 수동으로 해야 하지�
 문서에 Installation 항목을 보면 설치 방법이 잘 나와 있다.
 우리는 Neovim을 사용 중이니 아래 명령어로 설치하자.
 
-```shell
+```shell title="Shell"
 # 터미널에 입력
 sh -c 'curl -fLo "${XDG_DATA_HOME:-$HOME/.local/share}"/nvim/site/autoload/plug.vim --create-dirs \
        https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim'
@@ -102,7 +102,7 @@ sh -c 'curl -fLo "${XDG_DATA_HOME:-$HOME/.local/share}"/nvim/site/autoload/plug.
 
 사용방법은 Usage에 나와 있듯이, 아래처럼 사용하면 된다. (.vimrc에 추가하자)
 
-```shell
+```shell title="Shell"
 call plug#begin()
 
 " List your plugins here

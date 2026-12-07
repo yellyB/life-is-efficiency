@@ -2,7 +2,7 @@
 created: '2022-07-27'
 ---
 
-```python
+```python title="Python"
 class UndergroundSystem:
 
     def __init__(self):

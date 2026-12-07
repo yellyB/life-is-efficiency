@@ -2,7 +2,7 @@
 created: '2022-03-06'
 ---
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} nums1
  * @param {number[]} nums2

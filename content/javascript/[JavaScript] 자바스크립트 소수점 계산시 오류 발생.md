@@ -3,7 +3,7 @@ title: "[JavaScript] 자바스크립트 소수점 계산시 오류 발생????"
 created: '2021-12-10'
 ---
 
-```javascript
+```javascript title="JavaScript"
 console.log(0.1 + 0.2);
 console.log(0.2 * 6);
 ```
@@ -36,7 +36,7 @@ console.log(0.2 * 6);
 
 가장 기초적인 방법으로 연산하려는 소수점을 정수로 변환한다음 다시 소수점으로 바꾸는 방법이 있다.
 
-```javascript
+```javascript title="JavaScript"
 console.log(((0.1 * 10) + (0.2 * 10)) / 10);
 console.log(((0.2 * 10) * 6) / 10);
 ```
@@ -51,7 +51,7 @@ console.log(((0.2 * 10) * 6) / 10);
 
 toFixed는 소수점을 표현하고 싶은 자리까지만 나타내준다.
 
-```javascript
+```javascript title="JavaScript"
 console.log((0.1+0.2).toFixed(1));  // 0.3
 console.log((0.2*6).toFixed(1));  // 1.2
 

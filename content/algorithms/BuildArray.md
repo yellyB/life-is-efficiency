@@ -2,7 +2,7 @@
 created: '2021-07-07'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def buildArray(self, nums: List[int]) -> List[int]:
         newList = []

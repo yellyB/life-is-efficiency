@@ -2,7 +2,7 @@
 created: '2021-10-16'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countGoodRectangles(self, rectangles: List[List[int]]) -> int:
         num = 0

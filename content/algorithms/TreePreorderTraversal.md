@@ -2,7 +2,7 @@
 created: '2022-03-05'
 ---
 
-```python
+```python title="Python"
 """
 # Definition for a Node.
 class Node:

@@ -9,7 +9,7 @@ node.js 서버에서 데이터를 등록하는 API를 만드는데 이 API는 �
 
 1\. 함수에서 프로미스 객체 리턴 X 5
 
-```javascript
+```javascript title="JavaScript"
 const insertProfit = async cateJson => {
   const query = `insert into [table]
                 ([col1], [col2], [col3], [col4]) values
@@ -33,7 +33,7 @@ const insertProfit = async cateJson => {
 
 2\. 체이닝으로 순서대로 처리
 
-```javascript
+```javascript title="JavaScript"
 insertProfit(params.category)
     .then(async result => {
         res.status(200).send(result);
@@ -71,7 +71,7 @@ Promise.all()은 프로미스 중 하나라도 거부당하면 즉시 Promise.al
 
 1, 프로미스 생성 X 5
 
-```javascript
+```javascript title="JavaScript"
 const setProfit = new Promise((resolve, reject) => {
   const query = `insert into [table]
                 ([col1], [col2], [col3], [col4]) values
@@ -91,7 +91,7 @@ const setProfit = new Promise((resolve, reject) => {
 
 2\. Promise.all()로 5개의 프로미스 실행
 
-```javascript
+```javascript title="JavaScript"
   Promise.all([setProfit, setCategoryAim, baseData, setDayAim, setDayCateAim]).then(result => {
     console.log(result); // [ 'success', 'success', 'success', 'error', 'success' ]
     res.status(200).send(result);

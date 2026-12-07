@@ -2,7 +2,7 @@
 created: '2022-01-03'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countTriplets(self, arr: List[int]) -> int:
         cnt = 0
@@ -15,7 +15,7 @@ class Solution:
         return cnt
 ```
 
-```cpp
+```cpp title="C++"
 class Solution {
 public:
     int countTriplets(vector<int>& arr) {

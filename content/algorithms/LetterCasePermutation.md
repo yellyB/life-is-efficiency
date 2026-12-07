@@ -2,7 +2,7 @@
 created: '2021-11-20'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def letterCasePermutation(self, s: str) -> List[str]:
         answer = [s]

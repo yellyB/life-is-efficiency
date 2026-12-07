@@ -2,7 +2,7 @@
 created: '2022-03-11'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def freqAlphabets(self, s: str) -> str:
         for i in range(26, 0, -1):

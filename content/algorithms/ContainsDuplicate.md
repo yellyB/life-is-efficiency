@@ -2,7 +2,7 @@
 created: '2021-11-08'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def containsDuplicate(self, nums: List[int]) -> bool:
         orinLen = len(nums)
@@ -12,7 +12,7 @@ class Solution:
     # 원래 len과 중복 제거후의 len 비교. 중복되는게 있다면 다르겠찌?
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} nums
  * @return {boolean}

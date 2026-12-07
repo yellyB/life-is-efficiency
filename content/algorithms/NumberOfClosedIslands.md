@@ -2,7 +2,7 @@
 created: '2021-11-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def closedIsland(self, grid: List[List[int]]) -> int:
         rowLen = len(grid)

@@ -44,7 +44,7 @@ grid 이중 반복문을 확인해서 값이 1이면 땅의 개수에 +1을 해�
 
 \==코드==
 
-```python
+```python title="Python"
 class Solution:
     def islandPerimeter(self, grid: List[List[int]]) -> int:
         square = 0  # 네모의 갯수

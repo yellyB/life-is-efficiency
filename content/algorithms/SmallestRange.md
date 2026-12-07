@@ -2,7 +2,7 @@
 created: '2022-09-09'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def smallestRange(self, nums: List[List[int]]) -> List[int]:
         # 슬라이딩 윈도우

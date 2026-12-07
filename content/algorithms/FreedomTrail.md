@@ -2,7 +2,7 @@
 created: '2021-09-14'
 ---
 
-```python
+```python title="Python"
 class Solution:
     # 다음 key로 넘어가는 구간마다의 최소값을 구해서 각 ring 저장
     # (어디서 시작했는지에따라, 왼or오에 따라 달라지겠지?)

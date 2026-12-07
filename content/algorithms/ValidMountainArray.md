@@ -2,7 +2,7 @@
 created: '2021-05-31'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def validMountainArray(self, arr: List[int]) -> bool:
         maxNum = max(arr)

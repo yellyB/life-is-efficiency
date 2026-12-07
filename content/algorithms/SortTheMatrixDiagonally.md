@@ -2,7 +2,7 @@
 created: '2022-03-23'
 ---
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[][]} mat
  * @return {number[][]}

@@ -2,7 +2,7 @@
 created: '2022-07-19'
 ---
 
-```python
+```python title="Python"
 class MyHashMap:
 
     def __init__(self):

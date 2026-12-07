@@ -22,7 +22,7 @@ created: '2025-08-06'
 
 **`1. .vimrc`의 플러그인 목록에 다음 코드 추가**
 
-```bash
+```bash title="Bash"
 Plug '플러그인명'
 ```
 
@@ -42,7 +42,7 @@ Vim에는 기본적인 파일 탐색 기능이 없다.
 
 **설치**
 
-```bash
+```bash title="Bash"
 Plug 'preservim/nerdtree'
 ```
 
@@ -56,7 +56,7 @@ Plug 'preservim/nerdtree'
 
 **NERDTree**는 기본적으로 키를 매핑하지 않기 때문에 수동으로 단축키를 지정해주어야 한다.
 
-```bash
+```bash title="Bash"
 nnoremap <leader>n :NERDTreeToggle<CR>
 ```
 
@@ -72,7 +72,7 @@ fzf는 fuzzy finder(퍼지 검색)로, 이름의 일부만 입력해도 관련 �
 
 **설치**
 
-```bash
+```bash title="Bash"
 Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
 Plug 'junegunn/fzf.vim'
 ```
@@ -92,7 +92,7 @@ Plug 'junegunn/fzf.vim'
 
 코드 자동완성, 오류 표시, Go to Definition 등 개발에 필요한 기능을 LSP 플러그인으로 구현할 수 있다.
 
-```bash
+```bash title="Bash"
 Plug 'neovim/nvim-lspconfig'       " LSP 클라이언트 설정 플러그인
 Plug 'hrsh7th/nvim-cmp'            " 자동완성 플러그인
 Plug 'hrsh7th/cmp-nvim-lsp'        " LSP 소스 연결
@@ -104,7 +104,7 @@ Plug 'hrsh7th/vim-vsnip'           " Snippet 엔진
 
 \[간단한 설정 예시\]
 
-```bash
+```bash title="Bash"
 lua << EOF
 local cmp = require'cmp'
 cmp.setup({
@@ -137,7 +137,7 @@ EOF
 
 Git 명령어 전체를 Vim 안에서 실행할 수 있게 해주는 Git 클라이언트
 
-```bash
+```bash title="Bash"
 Plug 'tpope/vim-fugitive'
 ```
 
@@ -153,7 +153,7 @@ Plug 'tpope/vim-fugitive'
 
 라인 옆에 변경사항을 변경된 줄에 +, ~, - 기호로 보여주는 플러그인이다.
 
-```bash
+```bash title="Bash"
 Plug 'lewis6991/gitsigns.nvim'
 ```
 
@@ -168,7 +168,7 @@ Plug 'lewis6991/gitsigns.nvim'
 
 [GitHub - folke/tokyonight.nvim: 🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.](https://github.com/folke/tokyonight.nvim)
 
-```bash
+```bash title="Bash"
 Plug 'folke/tokyonight.nvim'
 ```
 

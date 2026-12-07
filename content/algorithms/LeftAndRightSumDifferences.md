@@ -2,7 +2,7 @@
 created: '2023-04-06'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def leftRigthDifference(self, nums: List[int]) -> List[int]:
         leftSum = [0]

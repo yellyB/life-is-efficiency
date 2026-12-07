@@ -2,7 +2,7 @@
 created: '2022-03-09'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def mergeAlternately(self, word1: str, word2: str) -> str:
         newWord = ''

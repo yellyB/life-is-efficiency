@@ -2,7 +2,7 @@
 created: '2021-10-27'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxProfit(self, prices: List[int], fee: int) -> int:
         buy, buy1 = -prices[0], -prices[0]
@@ -20,7 +20,7 @@ class Solution:
     # sell :  어제의 sell, 어제 buy 하고난거에 오늘가격으로 sell
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} prices
  * @param {number} fee

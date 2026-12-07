@@ -41,7 +41,7 @@ tree shaking이라는 용어는 트리 구조에서 유래했는데, 나무로 �
 
 트리 쉐이킹은 정적 ES6 모듈의 특정 부분을 가져오는 import 구문을 사용해 이러한 문제를 해결한다.
 
-```javascript
+```javascript title="JavaScript"
 // 모든 배열 유틸리티들을 가져온다.
 import arrayUtils from "array-utils";
 
@@ -104,7 +104,7 @@ babel-preset-env를 사용하면 ES6 모듈을 CommonJS모듈로 변환해 준�
 
 사이드 이펙트의 단순한 예시로 함수가 스코프 밖의 무언가를 변경할 때를 들 수 있다.
 
-```javascript
+```javascript title="JavaScript"
 let fruits = ["apple", "orange", "pear"];
 
 const addFruit = function(fruit) {
@@ -122,7 +122,7 @@ fruits 배열은 addFruit 함수 스코프 밖에 위치하는데, addFruit 함�
 
 package.json 파일에서 아래와 같이 sideEffects: false 로 설정하면 패키지와 디펜던시들이 사이드 이펙트를 발생시키지 않는다는 것이다.
 
-```json
+```json title="JSON"
 {
   "name": "webpack-tree-shaking-example",
   "version": "1.0.0",
@@ -132,7 +132,7 @@ package.json 파일에서 아래와 같이 sideEffects: false 로 설정하면 �
 
 혹은 특정 파일만 사이드 이펙트의 영향을 받지 않는 모듈이라고 따로 선언할 수도 있다.
 
-```json
+```json title="JSON"
 {
   "name": "webpack-tree-shaking-example",
   "version": "1.0.0",

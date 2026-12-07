@@ -2,7 +2,7 @@
 created: '2021-08-08'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxJumps(self, arr: List[int], d: int) -> int:
         jumpCnt = {}  # 각 막대기별 딴 막대기로 이동 할 수 있는 최대 숫자

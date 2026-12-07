@@ -2,13 +2,13 @@
 created: '2022-05-12'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def canBeEqual(self, target: List[int], arr: List[int]) -> bool:
         return sorted(target) == sorted(arr)
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} target
  * @param {number[]} arr

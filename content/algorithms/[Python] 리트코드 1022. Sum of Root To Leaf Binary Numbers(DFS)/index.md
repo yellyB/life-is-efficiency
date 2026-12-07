@@ -51,7 +51,7 @@ created: '2021-08-03'
 
 \==코드==
 
-```python
+```python title="Python"
 class Solution:
     def sumRootToLeaf(self, root: TreeNode) -> int:
         def getSum(root:TreeNode, prev) -> int:

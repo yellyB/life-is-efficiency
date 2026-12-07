@@ -2,7 +2,7 @@
 created: '2023-01-11'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxConsecutiveAnswers(self, key: str, k: int) -> int:
         cnts = collections.Counter()

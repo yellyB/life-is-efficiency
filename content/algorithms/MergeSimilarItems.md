@@ -2,7 +2,7 @@
 created: '2023-04-01'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def mergeSimilarItems(self, items1: List[List[int]], items2: List[List[int]]) -> List[List[int]]:
         sums = collections.defaultdict(int)

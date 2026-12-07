@@ -2,7 +2,7 @@
 created: '2021-09-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def canVisitAllRooms(self, rooms: List[List[int]]) -> bool:
         isOpen = [False for i in range(len(rooms))]

@@ -35,7 +35,7 @@ nums=\[2,1,2,3\]이고 k=3이라고 했을 때, 정답은 \[2,1\], \[1,2\], \[3\
 
 \==코드==
 
-```python
+```python title="Python"
 class Solution:
     def subarraySum(self, nums: List[int], k: int) -> int:
         cnt = 0

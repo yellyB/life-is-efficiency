@@ -2,7 +2,7 @@
 created: '2021-10-20'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def rob(self, nums: List[int]) -> int:
         if len(nums) == 1:

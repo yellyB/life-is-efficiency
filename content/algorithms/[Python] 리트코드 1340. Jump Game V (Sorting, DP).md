@@ -42,7 +42,7 @@ dp함수에서는 제일 먼저 idx가 딕셔너리에 저장되어있는지 확
 
 \==코드==
 
-```python
+```python title="Python"
 class Solution:
     def maxJumps(self, arr: List[int], d: int) -> int:
         jumpCnt = {}  # 각 막대기별 딴 막대기로 이동 할 수 있는 최대 숫자

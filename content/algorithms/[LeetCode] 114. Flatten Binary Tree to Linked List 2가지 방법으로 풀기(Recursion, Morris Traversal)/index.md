@@ -25,7 +25,7 @@ root를 전위 순회하여 모든 노드를 오른쪽으로 배치하는 문제
 
 dp처럼 메모이제이션을 한다고 생각하면 된다.
 
-```javascript
+```javascript title="JavaScript"
 var flatten = function(root) {
     let head = null;  // 오른쪽에 붙는 노드를 저장할 포인터. 지금까지 모은 오른쪽노드들
     const recursion=(root)=>{
@@ -50,7 +50,7 @@ var flatten = function(root) {
 
 현재 노드 왼편의 가장 오른쪽에다 현재 오른편의 노드를 붙여준 뒤 이것을 현재의 오른편에 다시 이어 붙여준다.
 
-```javascript
+```javascript title="JavaScript"
 var flatten = function(root) {
     let curr = root;
     while(curr){

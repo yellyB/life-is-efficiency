@@ -2,7 +2,7 @@
 created: '2022-04-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def rotate(self, matrix: List[List[int]]) -> None:
         """
@@ -14,7 +14,7 @@ class Solution:
                 matrix[i][j], matrix[j][i] = matrix[j][i], matrix[i][j]
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[][]} matrix
  * @return {void} Do not return anything, modify matrix in-place instead.

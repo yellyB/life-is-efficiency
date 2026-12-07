@@ -2,7 +2,7 @@
 created: '2022-10-24'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def isBipartite(self, graph: List[List[int]]) -> bool:
         '''

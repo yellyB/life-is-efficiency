@@ -2,7 +2,7 @@
 created: '2021-10-22'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def uniqueOccurrences(self, arr: List[int]) -> bool:
         freq = collections.defaultdict(int)

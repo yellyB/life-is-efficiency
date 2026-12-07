@@ -2,7 +2,7 @@
 created: '2022-01-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minSetSize(self, arr: List[int]) -> int:
         freq = collections.defaultdict(int)

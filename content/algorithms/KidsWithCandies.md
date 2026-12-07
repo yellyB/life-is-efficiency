@@ -2,7 +2,7 @@
 created: '2021-07-04'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def kidsWithCandies(self, candies: List[int], extraCandies: int) -> List[bool]:
         maxValue = max(candies)

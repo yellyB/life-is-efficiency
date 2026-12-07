@@ -2,7 +2,7 @@
 created: '2022-10-12'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def restoreMatrix(self, rowSum: List[int], colSum: List[int]) -> List[List[int]]:
         # 그 칸의 행,열 비교해서 젤 작은 합계를 고르고 남은 행열에서 그 값만큼 빼줌

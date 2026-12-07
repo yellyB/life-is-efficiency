@@ -103,7 +103,7 @@ Git에서 Reference Log를 보여주고 이를 통해 브랜치나 HEAD가 어�
 
 `git reflog`를 실행하면 다음과 같은 형태의 로그를 볼 수 있다.
 
-```shell
+```shell title="Shell"
 $ git reflog
 a1b2c3d HEAD@{0}: commit: Update README
 f1e2d3c HEAD@{1}: commit: Add new feature
@@ -118,7 +118,7 @@ d7h8i9j HEAD@{3}: commit: Fix bug in login
 
 만약 HEAD@{2} 로 복구하고 싶다면 아래와 같이 명령어를 사용하면 된다.
 
-```shell
+```shell title="Shell"
 git reset --hard HEAD@{2}
 ```
 

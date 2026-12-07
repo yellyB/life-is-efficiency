@@ -2,7 +2,7 @@
 created: '2021-08-24'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def sumOddLengthSubarrays(self, arr: List[int]) -> int:
         # 0번부터 반복문.

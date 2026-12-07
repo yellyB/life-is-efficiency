@@ -15,7 +15,7 @@ created: '2025-02-08'
 
 프론트엔드 면접에서 자주 등장하는 문제 중 하나가 다음 코드의 실행 순서를 예상하는 것이다.
 
-```typescript
+```typescript title="TypeScript"
 console.log("1");
 
 setTimeout(() => {
@@ -48,7 +48,7 @@ console.log("4");
 
 이벤트 루프 순서를 맞히는 문제 코드에 `debugger`를 추가해 주자.
 
-```typescript
+```typescript title="TypeScript"
 console.log("1");
 debugger;
 

@@ -2,7 +2,7 @@
 created: '2021-11-03'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def finalPrices(self, prices: List[int]) -> List[int]:
         for i in range(len(prices) - 1):

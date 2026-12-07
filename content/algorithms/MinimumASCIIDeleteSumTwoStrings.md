@@ -2,7 +2,7 @@
 created: '2022-07-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minimumDeleteSum(self, s1: str, s2: str) -> int:
         # edit distance 알고리즘

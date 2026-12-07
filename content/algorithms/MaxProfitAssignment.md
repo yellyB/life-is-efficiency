@@ -2,7 +2,7 @@
 created: '2022-03-25'
 ---
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} difficulty
  * @param {number[]} profit

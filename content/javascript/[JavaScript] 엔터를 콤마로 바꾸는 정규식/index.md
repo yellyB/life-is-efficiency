@@ -11,7 +11,7 @@ created: '2021-10-15'
 
 위와 같이 입력해서 123의 검색 결과, 456의 검색 결과, 789의 검색 결과를 모두 한 번에 조회하려면 아래와 같이 사용한다.
 
-```javascript
+```javascript title="JavaScript"
 const toComma = value.replace(/(?:\r\n|\r|\n)/g, ',');  //엔터를 콤마(,)로 바꿈
 console.log(toComma);  // 123,456,789
 ```

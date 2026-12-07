@@ -11,7 +11,7 @@ created: '2021-12-10'
 
 쉽게 말하자면 자바스크립트가 어떻게든 둘을 같은 값으로 보기 위해 노력한다고 할 수 있다. (귀여운 js...)
 
-```javascript
+```javascript title="JavaScript"
 console.log('1' == 1);  //true
 console.log(true == '1');  //true
 console.log(true == 1);  //true
@@ -26,7 +26,7 @@ console.log([] == 0);  //true
 
 두 비교 대상 데이터를 타입을 변환시키지 않고 일치 여부를 엄격하게 검사한다.
 
-```javascript
+```javascript title="JavaScript"
 console.log('1' === 1);  //false
 console.log(true === '1');  //false
 console.log(true === 1);  //false

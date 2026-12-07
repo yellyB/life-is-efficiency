@@ -2,7 +2,7 @@
 created: '2021-07-12'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def nextPermutation(self, nums: List[int]) -> None:
         """

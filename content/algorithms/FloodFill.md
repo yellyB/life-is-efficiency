@@ -2,7 +2,7 @@
 created: '2021-08-03'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def floodFill(self, image: List[List[int]], sr: int, sc: int, newColor: int) -> List[List[int]]:
         def changeValue(sr, sc):
@@ -23,7 +23,7 @@ class Solution:
         return image
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[][]} image
  * @param {number} sr

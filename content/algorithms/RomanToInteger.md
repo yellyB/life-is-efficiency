@@ -2,7 +2,7 @@
 created: '2021-07-13'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def romanToInt(self, str) -> int:
         symbolValue = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}

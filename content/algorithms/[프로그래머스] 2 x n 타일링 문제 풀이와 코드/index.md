@@ -33,7 +33,7 @@ depth가 깊어지면 매번 나누어져야 해서 속도 이슈가 있는 것�
 
 &lt;top-down>
 
-```python
+```python title="Python"
 def solution(n):
     answer = 0
     mod = 10**9+7
@@ -59,7 +59,7 @@ top-down방식과 로직은 같은데, 역시 bottom-up 풀이는 코드 제출 
 
 &lt;bottom-up>
 
-```python
+```python title="Python"
 def solution(n):
     answer = 0
     mod = 10**9+7

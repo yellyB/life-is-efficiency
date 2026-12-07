@@ -2,7 +2,7 @@
 created: '2022-07-04'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def accountsMerge(self, accounts: List[List[str]]) -> List[List[str]]:
         

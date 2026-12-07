@@ -2,7 +2,7 @@
 created: '2022-04-05'
 ---
 
-```python
+```python title="Python"
 class Trie:
 
     def __init__(self):
@@ -31,7 +31,7 @@ class Trie:
 # param_3 = obj.startsWith(prefix)
 ```
 
-```javascript
+```javascript title="JavaScript"
 
 var Trie = function() {
     this.trie = [];

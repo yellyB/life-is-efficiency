@@ -2,7 +2,7 @@
 created: '2022-05-25'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def smallestStringWithSwaps(self, s: str, pairs: List[List[int]]) -> str:
         def dfs(curr):
@@ -38,7 +38,7 @@ class Solution:
         return ''.join(lists)
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {string} s
  * @param {number[][]} pairs

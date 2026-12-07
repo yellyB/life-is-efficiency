@@ -2,7 +2,7 @@
 created: '2022-02-15'
 ---
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {character[]} s
  * @return {void} Do not return anything, modify s in-place instead.

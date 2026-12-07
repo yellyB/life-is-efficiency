@@ -7,7 +7,7 @@ created: '2021-05-21'
 
 sql실행문을 string변수에 담아 실행하는 방법도 있지만 이미 짜 놓은 쿼리가 있어서 전부 string형으로 변경하려면 시간이 꽤 소요될 것 같았다.
 
-```sql
+```sql title="SQL"
 create table #temp_table ( fruit varchar(10), quantity int )
 
 insert into #temp_table values('apple',2)
@@ -43,7 +43,7 @@ select \* from #temp\_table where @param = quantity
 
 이걸 sql문으로는 아래처럼 짜면 된다.
 
-```sql
+```sql title="SQL"
 declare @pQuantity int = 0
 
 select * from #temp_table

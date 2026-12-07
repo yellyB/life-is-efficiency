@@ -2,7 +2,7 @@
 created: '2021-11-10'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def twoSum(self, numbers: List[int], target: int) -> List[int]:
         restDict = {}
@@ -14,7 +14,7 @@ class Solution:
                 restDict[num] = i + 1
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} numbers
  * @param {number} target

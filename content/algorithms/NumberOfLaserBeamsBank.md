@@ -2,7 +2,7 @@
 created: '2022-04-17'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def numberOfBeams(self, bank: List[str]) -> int:
         def count(strs):

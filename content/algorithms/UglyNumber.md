@@ -2,7 +2,7 @@
 created: '2021-10-28'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def isUgly(self, n: int) -> bool:
         def isUgly(n):

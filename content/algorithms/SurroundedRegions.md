@@ -2,7 +2,7 @@
 created: '2022-03-17'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def solve(self, board: List[List[str]]) -> None:
         """

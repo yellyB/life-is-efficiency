@@ -2,7 +2,7 @@
 created: '2022-10-22'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def numEnclaves(self, grid: List[List[int]]) -> int:
         def walk(i, j):

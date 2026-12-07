@@ -2,7 +2,7 @@
 created: '2021-11-09'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def rotate(self, nums: List[int], k: int) -> None:
         """
@@ -21,7 +21,7 @@ class Solution:
         # k가 len보다 클 때만 처리해주면 끝
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} nums
  * @param {number} k

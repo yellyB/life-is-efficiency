@@ -2,7 +2,7 @@
 created: '2022-01-15'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def relativeSortArray(self, arr1: List[int], arr2: List[int]) -> List[int]:
         cnts = collections.Counter(arr1)

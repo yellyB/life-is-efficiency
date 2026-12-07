@@ -2,7 +2,7 @@
 created: '2022-03-06'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findCircleNum(self, isConnected: List[List[int]]) -> int:
         cnt = 0

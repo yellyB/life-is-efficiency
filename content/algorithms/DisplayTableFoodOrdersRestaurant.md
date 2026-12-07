@@ -2,7 +2,7 @@
 created: '2023-04-08'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def displayTable(self, orders: List[List[str]]) -> List[List[str]]:
         desk = collections.defaultdict(collections.Counter)

@@ -2,7 +2,7 @@
 created: '2021-11-04'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findFarmland(self, land: List[List[int]]) -> List[List[int]]:
         rowLen = len(land)

@@ -13,7 +13,7 @@ created: '2021-12-10'
 
 &lt;기존의 방식>
 
-```javascript
+```javascript title="JavaScript"
     function getFirstLetter(str) {
       return str[0];
     }
@@ -23,7 +23,7 @@ created: '2021-12-10'
 
 혹은 아래와 같이 이름이 지정되지 않은 익명 함수를 선언하고 변수에 할당하는 방식도 있다.
 
-```javascript
+```javascript title="JavaScript"
     const getFirstLetter = function () {
       return str[0];
     };
@@ -31,7 +31,7 @@ created: '2021-12-10'
 
 여기서 화살표 함수를 만들기 위해 function키워드와 인수를 감싸던 괄호를 제거해보자.
 
-```javascript
+```javascript title="JavaScript"
     const getFirstLetter = str => {
       return str[0];
     };
@@ -39,7 +39,7 @@ created: '2021-12-10'
 
 하지만 아직 더 줄일 수 있을 것 같으니 return과 중괄호도 없애버리자.
 
-```javascript
+```javascript title="JavaScript"
     const firstLetter = str => str[0];
 
     console.log(firstLetter('bomoto'));  // b

@@ -2,7 +2,7 @@
 created: '2023-02-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def equationsPossible(self, equations: List[str]) -> bool:
         UF = {}

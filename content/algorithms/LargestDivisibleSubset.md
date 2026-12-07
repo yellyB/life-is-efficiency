@@ -2,7 +2,7 @@
 created: '2022-04-18'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def largestDivisibleSubset(self, nums: List[int]) -> List[int]:
         # sort를 안하면 문제가 [i-1]과 [i]는 조건을 만족했었는데 나중에 [i]랑 [i+n]했을 때 조건 만족안할수도

@@ -2,7 +2,7 @@
 created: '2021-11-12'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def reverseWords(self, s: str) -> str:
         def reverse(str):
@@ -21,7 +21,7 @@ class Solution:
         return ' '.join(answer)
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {string} s
  * @return {string}

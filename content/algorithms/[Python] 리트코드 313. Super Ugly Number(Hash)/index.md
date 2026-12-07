@@ -41,7 +41,7 @@ primes로 만들 수 있는 숫자 중에 2보다는 크면서 가장 작은 숫
 
 primes의 숫자들마다 ugly number와 곱해줄 숫자의 인덱스가 다르기 때문에 이것을 각각 관리해주어야 한다.
 
-```python
+```python title="Python"
 class Solution:
     def nthSuperUglyNumber(self, n: int, primes: List[int]) -> int:
         uglys = [1]  # 결과들을 저장할곳

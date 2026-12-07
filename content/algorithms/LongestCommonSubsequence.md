@@ -2,7 +2,7 @@
 created: '2022-06-01'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def longestCommonSubsequence(self, text1: str, text2: str) -> int:
         n, m = len(text1), len(text2)

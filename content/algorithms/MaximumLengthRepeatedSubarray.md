@@ -2,7 +2,7 @@
 created: '2023-01-10'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findLength(self, nums1: List[int], nums2: List[int]) -> int:
         m, n = len(nums1), len(nums2)

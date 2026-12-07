@@ -2,7 +2,7 @@
 created: '2021-10-20'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countBits(self, n: int) -> List[int]:
         answer = []

@@ -2,7 +2,7 @@
 created: '2021-11-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def validPath(self, n: int, edges: List[List[int]], start: int, end: int) -> bool:
         if start == end: return True

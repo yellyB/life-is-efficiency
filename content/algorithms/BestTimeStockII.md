@@ -2,7 +2,7 @@
 created: '2021-08-24'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxProfit(self, prices: List[int]) -> int:
         # 내일이 더 비싸? 오늘: 삼ㅇㅇ 팔ㄴㄴ

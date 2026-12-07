@@ -2,7 +2,7 @@
 created: '2022-03-03'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def allPathsSourceTarget(self, graph: List[List[int]]) -> List[List[int]]:
         def getPath(curr, currPath):

@@ -2,7 +2,7 @@
 created: '2021-10-24'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxProduct(self, nums: List[int]) -> int:
         length = len(nums)

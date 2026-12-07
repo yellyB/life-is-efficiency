@@ -66,7 +66,7 @@ word1와 word2의 알파벳을 전부 매치해서 검사해 두 알파벳이 �
 
 그래서 word2를 돌기전에 임시 리스트를 만들어 저장될 리스트와 비교할 리스트를 구분했다.
 
-```python
+```python title="Python"
 class Solution:
     def minDistance(self, word1: str, word2: str) -> int:
         def getMaxVal(idx):  # 인덱스 받아서 그 이전것들중 최고값 돌려줌

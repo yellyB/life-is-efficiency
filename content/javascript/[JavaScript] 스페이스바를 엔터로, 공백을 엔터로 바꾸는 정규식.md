@@ -5,7 +5,7 @@ created: '2021-10-18'
 
 공백을 엔터로 바꾸어서 한 줄로 되어있던 데이터를 여러 줄로 나타낼 것이다.
 
-```javascript
+```javascript title="JavaScript"
 const value = '123 456 789'
 
 const removeSpace = value.replace(/\s/g, '\n'); //공백을 엔터로 바꿈
@@ -22,7 +22,7 @@ console.log(removeSpace);
 
 이걸 응용해서 공백이 아니라 콤마로 구분되어 있는 데이터를 여러 줄로, 혹은 공백으로 구분되어 있는 데이터를 콤마로 바꿔줄 수도 있다.
 
-```javascript
+```javascript title="JavaScript"
 const comma = '123,456,789'
 
 const removeComma = comma.replace(',', '\n'); //콤마를 엔터로 바꿈

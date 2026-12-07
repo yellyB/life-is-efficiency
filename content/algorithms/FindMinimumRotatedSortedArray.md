@@ -2,7 +2,7 @@
 created: '2022-03-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findMin(self, nums: List[int]) -> int:
         s = 0

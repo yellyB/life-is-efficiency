@@ -2,7 +2,7 @@
 created: '2021-11-04'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maximalSquare(self, matrix: List[List[str]]) -> int:
         rowLen = len(matrix)

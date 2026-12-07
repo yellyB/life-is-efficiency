@@ -2,7 +2,7 @@
 created: '2022-04-27'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def sortSentence(self, s: str) -> str:
         answer = ''
@@ -16,7 +16,7 @@ class Solution:
         return ' '.join([i[1] for i in arr])
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {string} s
  * @return {string}

@@ -27,7 +27,7 @@ created: '2022-06-22'
 
 이 문제는 예외 처리도 생각해야 할 게 많고 코드 자체도 길어질 수 밖에 없어서 잘 생각하고 풀어야 하는 문제였다.
 
-```python
+```python title="Python"
 class Solution:
     def maximumMinutes(self, originGrid: List[List[int]]) -> int:
         MAX_VALUE = 1000000000

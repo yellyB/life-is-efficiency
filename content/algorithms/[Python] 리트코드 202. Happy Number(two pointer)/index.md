@@ -25,7 +25,7 @@ created: '2022-01-05'
 
 \==코드==
 
-```python
+```python title="Python"
 class Solution:
     def isHappy(self, n: int) -> bool:
         def getNextNum(n):

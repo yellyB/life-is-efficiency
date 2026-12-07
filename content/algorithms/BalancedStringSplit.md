@@ -2,7 +2,7 @@
 created: '2022-04-27'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def balancedStringSplit(self, s: str) -> int:
         lCnt = 0

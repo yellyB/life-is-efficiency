@@ -41,7 +41,7 @@ body의 하단에 스크립트를 사용하는 것은 완벽한 해결책은 아
 
 만약 script태그를 body의 최하단이 아닌 곳에서 사용하고 싶다면  defer나 async속성을 사용하면 된다.
 
-```html
+```html title="HTML"
 <script defer src="functions.js"></script>  // defer
 <script async src="functions.js"></script>  // async
 ```

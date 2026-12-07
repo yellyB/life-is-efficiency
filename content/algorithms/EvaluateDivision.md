@@ -2,7 +2,7 @@
 created: '2022-11-26'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def calcEquation(self, equations: List[List[str]], values: List[float], queries: List[List[str]]) -> List[float]:
         # numerator 분자

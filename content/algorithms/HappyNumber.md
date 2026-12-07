@@ -2,7 +2,7 @@
 created: '2022-01-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def isHappy(self, n: int) -> bool:
         def getNextNum(n):
@@ -25,7 +25,7 @@ class Solution:
     # two pointer 이용
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number} n
  * @return {boolean}

@@ -2,7 +2,7 @@
 created: '2022-08-26'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def numTeams(self, rating: List[int]) -> int:
         cnt = 0

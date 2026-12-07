@@ -39,7 +39,7 @@ effect가 함수를 반환하면 React는 그 함수를 정리가 필요한 때�
 
 이제 코드의 실제 사용 예시를 보자면
 
-```javascript
+```javascript title="JavaScript"
   const [inputValue, setInputValue] = useState<string>('');
 
   useEffect(() => {
@@ -53,7 +53,7 @@ effect가 함수를 반환하면 React는 그 함수를 정리가 필요한 때�
 
 useEffect내부에 return문을 사용하게 되면 컴포넌트가 언마운트 될 때 리턴문 안의 코드가 실행된다.
 
-```javascript
+```javascript title="JavaScript"
   const [inputValue, setInputValue] = useState<string>('');
 
   useEffect(() => {

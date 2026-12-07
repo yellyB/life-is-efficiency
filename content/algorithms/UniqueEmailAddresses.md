@@ -2,7 +2,7 @@
 created: '2022-08-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def numUniqueEmails(self, emails: List[str]) -> int:
         confirmed = set()
@@ -14,7 +14,7 @@ class Solution:
         return len(confirmed)
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {string[]} emails
  * @return {number}

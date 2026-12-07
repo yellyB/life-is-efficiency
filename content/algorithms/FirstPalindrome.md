@@ -2,7 +2,7 @@
 created: '2022-08-03'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def firstPalindrome(self, words: List[str]) -> str:
         def isPal(word):

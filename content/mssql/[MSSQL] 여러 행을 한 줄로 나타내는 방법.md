@@ -19,7 +19,7 @@ for xml path를 사용하면 결과가 xml태그로 나온다.
 
 substring이나 replace같은 방법도 있지만 STUFF를 사용해서 첫 번째 콤마만 제거해주었다.
 
-```sql
+```sql title="SQL"
 SELECT
   STUFF((
     SELECT ',' + name
@@ -35,7 +35,7 @@ SELECT
 
 coalesce는 null값을 체크할 때 쓰는 함수인데 여러 행을 한 줄로 나타낼 때 쓸 수도 있다.
 
-```sql
+```sql title="SQL"
 DECLARE @fruitsName VARCHAR(20)
 
 SELECT @fruitsName = COALESCE(@fruitsName + ',' ,'')+name FROM #temp WHERE 1=1

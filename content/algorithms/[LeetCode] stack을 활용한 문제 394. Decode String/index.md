@@ -19,7 +19,7 @@ created: '2022-04-08'
 
 주의해야 할 점은 숫자는 한자리 수 이상일 수 있기 때문에 이전의 숫자는 10을 곱해줘서 자릿수를 맞춰준다.
 
-```python
+```python title="Python"
 class Solution:
     def decodeString(self, s: str) -> str:
         num = 0

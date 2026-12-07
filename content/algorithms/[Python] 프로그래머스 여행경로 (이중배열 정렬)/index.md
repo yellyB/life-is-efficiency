@@ -21,7 +21,7 @@ created: '2021-11-26'
 
 티켓을 알파벳순으로 정렬한 후 순서대로 탐색해서 도착한 곳이 유효한 루트면(그 공항이 다음 출발지가 될 수 있다면) 해당 루트로 여행, 아니라면 다시 돌아와 그다음 티켓으로 여행한다.
 
-```python
+```python title="Python"
 def solution(tickets):
     # 1. 출발지로 1차 정렬, 도착지로 2차 정렬
     tickets.sort(key=lambda x: (x[0], x[1]))

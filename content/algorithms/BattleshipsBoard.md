@@ -2,7 +2,7 @@
 created: '2021-08-07'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countBattleships(self, board: List[List[str]]) -> int:
         cnt = 0

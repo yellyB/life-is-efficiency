@@ -2,7 +2,7 @@
 created: '2023-02-22'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def replaceDigits(self, s: str) -> str:
         res = list(s)

@@ -12,7 +12,7 @@ created: '2021-04-28'
 문자열과 정수 n을 입력받아서 n만큼 이동한 알파벳을 반환한다.
 아스키코드로 변환하는 내장 함수만 알고 있으면 아주 쉽게 풀 수 있다.
 
-```python
+```python title="Python"
 def solution(s, n):
     answer = ''
     for i in s:

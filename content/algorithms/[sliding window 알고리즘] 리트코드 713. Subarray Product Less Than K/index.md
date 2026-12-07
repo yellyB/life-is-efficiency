@@ -29,7 +29,7 @@ k를 넘었다면 k이하가 될 때까지 start를 감소 & 맨 앞에 곱해�
 
 현재 end까지 검사한 부분 배열이 k보다 작다는 것은 start이후에 어디를 시작 위치로 잡든 k보다 작을 것이기 때문이다.
 
-```python
+```python title="Python"
 class Solution:
     def numSubarrayProductLessThanK(self, nums: List[int], k: int) -> int:
         start = 0
@@ -54,7 +54,7 @@ class Solution:
 
 [Minimum Size Subarray Sum - LeetCode](https://leetcode.com/problems/minimum-size-subarray-sum/)
 
-```python
+```python title="Python"
 class Solution:
     def minSubArrayLen(self, target: int, nums: List[int]) -> int:
         start = 0

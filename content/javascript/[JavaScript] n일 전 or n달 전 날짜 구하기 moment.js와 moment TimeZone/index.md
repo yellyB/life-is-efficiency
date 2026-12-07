@@ -15,7 +15,7 @@ moment.js는 날짜 형식을 바꿀 때나 날짜 간 계산을 해야 할 때 
 
 그다음 작성하려는 타입 스크립트 파일에 import 해주고 한국어 설정도 해준다.
 
-```javascript
+```javascript title="JavaScript"
 import moment from 'moment';
 moment.locale('ko');
 ```
@@ -24,7 +24,7 @@ moment.locale('ko');
 
 나는 보통 날짜 형식을 지정할 때 많이 사용했다.
 
-```javascript
+```javascript title="JavaScript"
 moment().format('YYYYMMDD')
 moment().format('YYYY-MM-DD')
 moment().format('YYYY/MM/DD')
@@ -32,7 +32,7 @@ moment().format('YYYY/MM/DD')
 
 혹은 3개월 후의 날짜, 날짜 사이 일 수 계산에도 사용하였다.
 
-```python
+```python title="Python"
 moment().add(-3, 'M') //현재날짜 +3개월
 moment().subtract(1, 'days') //하루 전 날짜
 moment().subtract(3, 'month').format('YYYYMMDD') //현재날짜 -3개월을 지정된 형식으로
@@ -43,7 +43,7 @@ moment("20210402", "YYYYMMDD").fromNow(); //현재로부터 얼만큼 과거인�
 
 하단에 링크 해 둔 moment.js페이지에 예제들이 잘 나와있지만 귀찮은 사람들을 위해 여기에 올려놓겠다.
 
-```javascript
+```javascript title="JavaScript"
 //Format Dates
 moment().format('MMMM Do YYYY, h:mm:ss a'); // April 5th 2021, 4:03:34 pm
 moment().format('dddd');                    // Monday
@@ -97,13 +97,13 @@ npm으로 moment-timezone을 설치해준다.
 
 그리고 import 해준다.
 
-```javascript
+```javascript title="JavaScript"
 import moment from 'moment-timezone';
 ```
 
 DB 저장 시간보다 9시간 빠르게 가져오는 것이기 때문에 타임존을 9시간 느린 곳으로 설정해주었다.
 
-```javascript
+```javascript title="JavaScript"
 moment().tz('Atlantic/Azores').format('YYYY/MM/DD a hh:mm');
 ```
 

@@ -2,7 +2,7 @@
 created: '2022-03-20'
 ---
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} candidates
  * @param {number} target

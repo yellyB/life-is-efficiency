@@ -34,7 +34,7 @@ tost ui grid의 컬럼을 설정하는 팝업을 만들었다.
 
 SortColumnPopup.tsx
 
-```javascript
+```javascript title="JavaScript"
 import React from 'react';
 
 interface IColumn {
@@ -299,7 +299,7 @@ export default SortColumnsPopup;
 
 부모 컴포넌트에서 사용
 
-```javascript
+```javascript title="JavaScript"
   //컬럼정렬
   const [tableColumns, setTableColumns] = React.useState<any[]>(columns);
   const [openSortColumns, setOpenSortColumns] = React.useState<boolean>(false);
@@ -315,7 +315,7 @@ export default SortColumnsPopup;
   };
 ```
 
-```html
+```html title="HTML"
  <Button onClick={handleSortColumnsOnClick}>컬럼설정</Button>
 
  <SortColumnsPopup open={openSortColumns} onClose={handleSortColumnsOnClose} propsColumnList={tableColumns} />

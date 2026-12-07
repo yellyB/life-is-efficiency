@@ -2,7 +2,7 @@
 created: '2022-09-10'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def partitionArray(self, nums: List[int], k: int) -> int:
         nums.sort()

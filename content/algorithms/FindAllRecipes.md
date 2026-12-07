@@ -2,7 +2,7 @@
 created: '2022-06-18'
 ---
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {string[]} recipes
  * @param {string[][]} ingredients

@@ -27,7 +27,7 @@ created: '2022-02-01'
 
 &lt;background함수 만들어서 useEffect에서 실행>
 
-```javascript
+```javascript title="JavaScript"
   const background = () => {
     const canvas = document.getElementById("chart");
     if (canvas.getContext) {
@@ -55,7 +55,7 @@ created: '2022-02-01'
 
 이번엔 다시 차트를 그리는 draw()로 돌아와서 차트 라인에 색상을 준다.
 
-```javascript
+```javascript title="JavaScript"
       ctx.strokeStyle = "green";
       ctx.lineWidth = 5;
 ```
@@ -70,7 +70,7 @@ created: '2022-02-01'
 
 폰트도 선 스타일과 비슷하게 설정할 수 있다.
 
-```javascript
+```javascript title="JavaScript"
       ctx.font = "10px";
       ctx.fillStyle = "red";
 ```

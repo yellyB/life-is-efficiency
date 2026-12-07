@@ -2,7 +2,7 @@
 created: '2021-11-12'
 ---
 
-```python
+```python title="Python"
 # Definition for singly-linked list.
 # class ListNode:
 #     def __init__(self, val=0, next=None):
@@ -29,7 +29,7 @@ class Solution:
     #       같은 포인터를 가리키고 있어서 그런거 같긴한데 확실히 이해가 잘 안감
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * Definition for singly-linked list.
  * function ListNode(val, next) {

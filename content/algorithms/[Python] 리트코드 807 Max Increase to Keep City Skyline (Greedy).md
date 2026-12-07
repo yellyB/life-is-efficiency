@@ -35,7 +35,7 @@ grid = \[\[3,0,8,4\], \[2,4,5,7\], \[9,2,6,3\], \[0,3,1,0\]\] 일 때 답은 gri
 
 예를 들어 이렇게 name과 color를 1:1 매칭 시켜 알아서 새로운 배열을 만들어준다.
 
-```python
+```python title="Python"
 name = ['apple','banana','avocado']
 color = ['red','yellow','green']
 newList = list(zip(name, color))
@@ -44,7 +44,7 @@ print(newList)  # 결과 : [('apple', 'red'), ('banana', 'yellow'), ('avocado', 
 
 혹은 아래와 같이 딕셔너리로 사용할 수도 있다.
 
-```python
+```python title="Python"
 name = ['apple','banana','avocado']
 color = ['red','yellow','green']
 dict = {}
@@ -55,7 +55,7 @@ print(dict)  # 결과 : {'apple': 'red', 'banana': 'yellow', 'avocado': 'green'}
 
 이 문제에서는 리스트의 모든 요소를 가져오는 \*list와 같이 사용하여 이중 배열을 인덱스 별로 다시 묶어주는 방식으로 사용했다.
 
-```python
+```python title="Python"
 zipList = [[1,'a','가'],[2,'b','나'],[3,'c','다']]
 newList = list(zip(*zipList))
 print(newList)
@@ -66,7 +66,7 @@ print(newList)
 
 \==최종 코드==
 
-```python
+```python title="Python"
 class Solution:
     def maxIncreaseKeepingSkyline(self, grid: List[List[int]]) -> int:
         cnt = 0

@@ -2,7 +2,7 @@
 created: '2021-07-12'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def combinationSum(self, candidates: List[int], target: int) -> List[List[int]]:
         # target에서 선택한 숫자를 빼줌. 남은 숫자를 candidates로 만들 수 있는지 확인해야함
@@ -28,7 +28,7 @@ class Solution:
         return answer
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} candidates
  * @param {number} target

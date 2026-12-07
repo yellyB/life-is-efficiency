@@ -2,7 +2,7 @@
 created: '2021-12-03'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def letterCombinations(self, digits: str) -> List[str]:
         if digits == '': return []
@@ -22,7 +22,7 @@ class Solution:
         return combinations
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {string} digits
  * @return {string[]}

@@ -21,7 +21,7 @@ i와 \[i\] 값을 더해서 그 값이 maxIdx보다 크다면 갱신한다.
 
 마지막에 maxIdx가 제일 마지막 인덱스에 도달했는지 확인하면 된다.
 
-```python
+```python title="Python"
 class Solution:
     def canJump(self, nums: List[int]) -> bool:
         maxIdx = 0
@@ -68,7 +68,7 @@ nums = \[2,3,0,1,4\]라면 처음 위치에서 시작하니까 점프 가능한 
 
 \==코드==
 
-```python
+```python title="Python"
 class Solution:
     def canJump(self, nums: List[int]) -> bool:
         maxIdx = nums[0]  # 최대 점프 가능 인덱스

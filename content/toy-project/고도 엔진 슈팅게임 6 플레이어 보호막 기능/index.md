@@ -9,7 +9,7 @@ created: '2024-12-20'
 
 다음 코드를 `player.gd` 에 추가한다.
 
-```bash
+```bash title="Bash"
 signal shield_changed
 
 @export var max_shield = 100.0
@@ -32,7 +32,7 @@ func set_shield(value):
 
 이 때문에 **body\_entered** 시그널 함수도 수정이 필요하다.
 
-```bash
+```bash title="Bash"
 func _on_body_entered(body):
 	if body.is_in_group("rocks"):
 		shield -= body.size * 25  # 추가
@@ -51,7 +51,7 @@ func _on_body_entered(body):
 
 `enemy_bullet.gd` 에 변수를 추가하고 `_on_body_entered()` 에 대미지 구현 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 @export var damage = 15
 
 ...
@@ -68,7 +68,7 @@ func _on_body_entered(body: Node2D) -> void:
 
 `enemy.gd` 의 `_on_body_entered()` 에 다음 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 body.shield -= 50
 ```
 
@@ -78,7 +78,7 @@ body.shield -= 50
 
 `player.gd` 의 `set_lives()` 에 다음 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 shield = max_shield
 ```
 
@@ -86,7 +86,7 @@ shield = max_shield
 
 마지막으로, 보호막을 프레임마다 재생하는 코드가 필요하다. `_process()` 에 다음 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 shield += shield_regen * delta
 ```
 
@@ -112,7 +112,7 @@ ShieldBar는 **Texture**에 3가지 속성이 있다. **Under**, **Over**, **Pro
 
 다음 코드를 `hud.gd` 에 추가한다.
 
-```bash
+```bash title="Bash"
 @onready var shield_bar = $MarginContainer/HBoxContainer/ShieldBar
 
 var bar_textures = {

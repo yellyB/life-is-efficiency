@@ -11,7 +11,7 @@ package.json의 스크립트에 환경변수에 따라 빌드를 할 수 있게 
 
 그래서 .env.staging 파일을 추가하고 빌드 스크립트도 아래와 같이 추가하였다.
 
-```javascript
+```javascript title="JavaScript"
   "scripts": {
   	...
     "build:staging": "REACT_APP_ENV=staging react-scripts build",
@@ -43,7 +43,7 @@ craco로 웹팩을 한 겹 감싸서 웹팩 설정을 간접적으로 해줄 수
 
 env-cmd 패키지를 사용하여 빌드 환경에 따라 환경변수를 사용할 수 있도록 해주는 방법을 택했다.
 
-```javascript
+```javascript title="JavaScript"
   "scripts": {
     ...
     "build:staging": "env-cmd -f .env.staging react-scripts build",

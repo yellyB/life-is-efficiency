@@ -23,7 +23,7 @@ k가 num의 길이와 같은 경우는 최종적으로 num이 " "이 되기 때�
 
 또 마지막의 str->int->str 형 변환은 맨 앞에 0이 붙어있는 경우를 위한 처리이다.
 
-```python
+```python title="Python"
 class Solution:
     def removeKdigits(self, num: str, k: int) -> str:
         # k만큼 반복, num에서 현재 값이 뒤 값보다 크면 현재값 삭제

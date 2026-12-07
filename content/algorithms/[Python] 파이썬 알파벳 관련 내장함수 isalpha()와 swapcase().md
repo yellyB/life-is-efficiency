@@ -13,7 +13,7 @@ created: '2021-11-20'
 
 알고리즘을 풀 때 아스키코드 함수 ord()를 이용해 알파벳을 판별하고 소문자와 대문자를 전환할 수도 있지만 간편하게 내장 함수를 사용할 수도 있다.
 
-```python
+```python title="Python"
 class Solution:
     def letterCasePermutation(self, s: str) -> List[str]:
         answer = [s]

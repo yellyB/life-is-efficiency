@@ -2,7 +2,7 @@
 created: '2021-08-03'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def generate(self, numRows: int) -> List[List[int]]:
         rows = [[1] * (i + 1) for i in range(numRows)]  # 하나씩 늘어나면서 1로 들어가게 초기화해줌

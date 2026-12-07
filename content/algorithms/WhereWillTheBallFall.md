@@ -2,7 +2,7 @@
 created: '2022-11-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findBall(self, grid: List[List[int]]) -> List[int]:
         def dfs(i, j):

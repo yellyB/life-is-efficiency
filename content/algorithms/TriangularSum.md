@@ -2,7 +2,7 @@
 created: '2022-07-29'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def triangularSum(self, nums: List[int]) -> int:
         numList = nums[:]

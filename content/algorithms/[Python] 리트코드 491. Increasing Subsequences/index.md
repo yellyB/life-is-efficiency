@@ -33,7 +33,7 @@ created: '2022-01-03'
 
 남은 목록이 하나도 없거나 이미 체크한 숫자라면 이 과정을 생략한다.
 
-```python
+```python title="Python"
 class Solution:
     def findSubsequences(self, nums: List[int]) -> List[List[int]]:
         answer = []

@@ -2,7 +2,7 @@
 created: '2023-02-10'
 ---
 
-```python
+```python title="Python"
 # Definition for singly-linked list.
 # class ListNode:
 #     def __init__(self, x):

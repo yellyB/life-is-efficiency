@@ -2,7 +2,7 @@
 created: '2021-11-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def replaceElements(self, arr: List[int]) -> List[int]:
         if len(arr) == 1: return [-1]

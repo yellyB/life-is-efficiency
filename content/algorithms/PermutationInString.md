@@ -2,7 +2,7 @@
 created: '2021-11-15'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def checkInclusion(self, s1: str, s2: str) -> bool:
         len1 = len(s1)
@@ -32,7 +32,7 @@ class Solution:
 #    permutation을 구하라 했으니까 순서는 상관없고 떨어져있지만 않음 됨
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {string} s1
  * @param {string} s2

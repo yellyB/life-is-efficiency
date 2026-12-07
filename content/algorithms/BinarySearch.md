@@ -2,7 +2,7 @@
 created: '2021-11-08'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def search(self, nums: List[int], target: int) -> int:
         left = 0
@@ -22,7 +22,7 @@ class Solution:
     #                 다시 가운데 값을 구해서 비교.
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} nums
  * @param {number} target

@@ -35,7 +35,7 @@ i가 j보다 크거나 같아졌다면 남은 돌무더기가 없다는 뜻이�
 
 \==코드==
 
-```python
+```python title="Python"
 class Solution:
     def stoneGameVII(self, stones: List[int]) -> int:
         score = [[-1] * len(stones) for i in range(len(stones))]
@@ -56,7 +56,7 @@ class Solution:
 
 \*Alice와 Bob의 턴을 분리
 
-```python
+```python title="Python"
 class Solution:
     def stoneGameVII(self, stones: List[int]) -> int:
         def aliceTurn(sums, i, j, diff):

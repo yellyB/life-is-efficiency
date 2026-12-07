@@ -3,7 +3,7 @@ title: "[JavaScript] 비밀번호 유효성 검사 정규식(숫자, 영문, 특
 created: '2021-10-14'
 ---
 
-```javascript
+```javascript title="JavaScript"
  //숫자,영문,특수문자 3개 이상 사용했는지 체크
   const pwdValidationChk = (password: string) => {
     const regPwd = /^.*(?=.*\d)(?=.*\W)(?=.*[a-zA-Z])/;

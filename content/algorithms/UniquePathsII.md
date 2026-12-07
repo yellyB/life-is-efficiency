@@ -2,7 +2,7 @@
 created: '2021-11-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def uniquePathsWithObstacles(self, obstacleGrid: List[List[int]]) -> int:
         # 1. 맨위,맨왼 -> 1이면 갈수 있는 방법 없으므로 0을 저장.

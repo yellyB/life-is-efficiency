@@ -2,7 +2,7 @@
 created: '2021-06-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def avoidFlood(self, rains: List[int]) -> List[int]:
         result = []

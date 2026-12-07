@@ -33,7 +33,7 @@ SceneTree 가 일시정지되면 다음 3가지 일이 발생한다.
 
 그리고 다음 코드를 `Main.gd` 에 추가한다.
 
-```bash
+```bash title="Bash"
 func _input(event):
 	if event.is_action_pressed("pause"):
 		if not playing: return
@@ -106,7 +106,7 @@ Path2D 노드가 선택된 상태에서는 아래 이미지와 같은 설정 아
 
 **3\. 적 이동**
 
-```bash
+```bash title="Bash"
 @export var bullet_scene : PackedScene
 @export var speed = 150
 @export var rotation_speed = 120
@@ -144,19 +144,19 @@ func _physics_process(delta):
 
 `main.gd` 에 Enemy 씬을 참조할 수 있게 변수를 추가한다.
 
-```bash
+```bash title="Bash"
 @export var enemy_scene : PackedScene
 ```
 
 그리고 다음 코드를 `new_level()` 에 추가한다.
 
-```bash
+```bash title="Bash"
 $EmenyTimer.start(randf_range(5, 10))
 ```
 
 그리고 EnemyTimer에 timeout 시그널을 연결한 후 다음 코드를 작성한다.
 
-```bash
+```bash title="Bash"
 func _on_emeny_timer_timeout() -> void:
 	var enemy = enemy_scene.instantiate()
 	add_child(enemy)
@@ -184,7 +184,7 @@ EnemyBullet에 스크립트를 추가한다.
 
 EnemyBullet에서 body\_entered 시그널과 VisibleOnScreenNotifier2D의 screen\_exited 시그널을 연결하고 아래 코드를 작성한다.
 
-```bash
+```bash title="Bash"
 extends Area2D
 
 @export var speed = 1000
@@ -207,7 +207,7 @@ func _on_visible_on_screen_notifier_2d_screen_exited() -> void:
 
 `enemy.gd` 에 다음 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 @export var bullet_spread = 0.2
 
 ...
@@ -224,7 +224,7 @@ func shoot():
 
 이렇게 한 후 gunCoolDown 시그널에 `shoot()`을 추가해서 총알을 한 발씩 발사하게 할 수도 있지만, 추가로 총알이 한 번이 아닌 연발되도록 할 것이다.
 
-```bash
+```bash title="Bash"
 func shoot_pulse(n, delay):
 	for i in n:
 		shoot()
@@ -244,7 +244,7 @@ func _on_gun_cooldown_timeout():
 
 마지막은 body\_entered 시그널을 연결해서 작성한 시그널 함수이다.
 
-```bash
+```bash title="Bash"
 func explode():
 	speed = 0
 	$GunCooldown.stop()
@@ -269,7 +269,7 @@ func _on_body_entered(body: Node2D) -> void:
 
 먼저 `enemy.gd` 에 다음 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 func take_damage(amount):
 	health -= amount
 	$AnimationPlayer.play("flash")
@@ -283,7 +283,7 @@ func take_damage(amount):
 
 때문에 Bullet 씬에 area\_entered 시그널을 연결하여 다음 코드를 작성한다.
 
-```bash
+```bash title="Bash"
 func _on_area_entered(area: Area2D) -> void:
 	if area.is_in_group("enemies"):
 		area.take_damage(1)

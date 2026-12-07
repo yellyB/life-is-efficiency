@@ -2,7 +2,7 @@
 created: '2021-12-06'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxArea(self, height: List[int]) -> int:
         # 물 양은 높이(두쪽중 작은 값) X 가로(인덱스의 차이) 하면 됨

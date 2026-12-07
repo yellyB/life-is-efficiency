@@ -2,7 +2,7 @@
 created: '2021-10-15'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def repeatedNTimes(self, nums: List[int]) -> int:
         n = len(nums) // 2

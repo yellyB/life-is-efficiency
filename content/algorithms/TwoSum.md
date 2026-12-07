@@ -2,7 +2,7 @@
 created: '2021-08-24'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
         restDict = {}
@@ -16,7 +16,7 @@ class Solution:
         # nums돌면서 타겟에서 숫자를 빼서 그 나머지값이랑 인덱스 저장
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} nums
  * @param {number} target

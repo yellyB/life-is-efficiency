@@ -2,7 +2,7 @@
 created: '2022-04-10'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minDistance(self, word1: str, word2: str) -> int:
         m, n = len(word1), len(word2)

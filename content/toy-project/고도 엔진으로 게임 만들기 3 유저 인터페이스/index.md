@@ -73,7 +73,7 @@ created: '2024-09-18'
 
 `HUD`에 스크립트를 생성해 준 뒤 다음과 같이 작성한다.
 
-```bash
+```bash title="Bash"
 extends CanvasLayer
 
 func update_score(value):
@@ -91,7 +91,7 @@ func update_timer(value):
 
 \* 우측 \[노드\] 창 - \[시그널\] 탭 - timeout() 우클릭 후 연결하여 시그널 함수 자동 생성
 
-```bash
+```bash title="Bash"
 func _on_timer_timeout():
 	$Message.hide()
 ```
@@ -114,7 +114,7 @@ func _on_timer_timeout():
 
 그리고 `StartButton`에서 버튼이 눌렸을 때를 위해 `pressed` 시그널을 연결하여 자동으로 `_on_start_button_pressed()` 함수를 생성한 뒤 아래 코드를 작성해 준다.
 
-```bash
+```bash title="Bash"
 func _on_start_button_pressed():
 	$StartButton.hide()
 	$Message.hide()
@@ -125,7 +125,7 @@ func _on_start_button_pressed():
 
 게임 종료 시의 스크립트를 작성한다.
 
-```bash
+```bash title="Bash"
 func show_message(text):
 	$Message.text = text
 	$Message.show()
@@ -161,7 +161,7 @@ Main &lt;-> HUD 사이의 이벤트를 설정할 것이다.
 
 GameOver 시 실행될 함수를 만들어보자.
 
-```bash
+```bash title="Bash"
 func game_over():
 	playing = false
 	$GameTimer.stop()
@@ -178,7 +178,7 @@ func game_over():
 
 `Main` 하위에 만들어두었던 `GameTimer` 노드를 선택하고 `timeout` 시그널을 연결한다.
 
-```bash
+```bash title="Bash"
 func _on_game_timer_timeout():
 	time_left -= 1
 	$HUD.update_timer(time_left)
@@ -190,7 +190,7 @@ func _on_game_timer_timeout():
 
 이번엔 `Player` 에서 `pickup`과 `hurt` 시그널을 연결한다.
 
-```bash
+```bash title="Bash"
 func _on_player_pickup():
 	score += 1
 	$HUD.update_score(score)
@@ -205,14 +205,14 @@ func _on_player_hurt():
 
 테스트용 코드는 지우고 `HUD` 인스턴스에서 `start_game` 시그널은 연결한다.
 
-```bash
+```bash title="Bash"
 func _on_hud_start_game():
 	new_game()
 ```
 
 `new_game()` 에는 다음 두줄을 추가해 준다.
 
-```bash
+```bash title="Bash"
 	$HUD.update_score(score)
 	$HUD.update_timer(time_left)
 ```

@@ -2,7 +2,7 @@
 created: '2023-04-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxWidthRamp(self, nums: List[int]) -> int:
         idxs = []

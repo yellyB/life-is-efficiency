@@ -2,7 +2,7 @@
 created: '2021-08-09'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def deckRevealedIncreasing(self, deck: List[int]) -> List[int]:
         # 첨에 answer를 전부 0(=빈칸)으로 넣음

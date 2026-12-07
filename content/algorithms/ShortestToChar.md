@@ -2,7 +2,7 @@
 created: '2021-10-23'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def shortestToChar(self, s: str, c: str) -> List[int]:
         p1 = s.index(c)  # 제일 먼저 만나는 c

@@ -2,7 +2,7 @@
 created: '2022-09-14'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findMinDifference(self, timePoints: List[str]) -> int:
         # HH:mm 형식을 분단위로 변환

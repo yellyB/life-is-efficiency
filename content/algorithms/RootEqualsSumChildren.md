@@ -2,7 +2,7 @@
 created: '2023-01-28'
 ---
 
-```python
+```python title="Python"
 # Definition for a binary tree node.
 # class TreeNode:
 #     def __init__(self, val=0, left=None, right=None):

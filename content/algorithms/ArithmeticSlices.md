@@ -2,7 +2,7 @@
 created: '2021-10-27'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def numberOfArithmeticSlices(self, nums: List[int]) -> int:
         minStart = len(nums) - 2  # 이 인덱스까지만 확인하면 됨(subarray길이가 최소 3이어야해서)

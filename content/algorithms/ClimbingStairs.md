@@ -2,7 +2,7 @@
 created: '2021-10-20'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def climbStairs(self, n: int) -> int:
         steps=[1,1]

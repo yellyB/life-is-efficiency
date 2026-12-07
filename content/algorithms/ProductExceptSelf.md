@@ -2,7 +2,7 @@
 created: '2022-04-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def productExceptSelf(self, nums: List[int]) -> List[int]:
         n = len(nums)

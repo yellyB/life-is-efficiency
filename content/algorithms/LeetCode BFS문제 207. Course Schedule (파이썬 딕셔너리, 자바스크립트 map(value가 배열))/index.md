@@ -39,7 +39,7 @@ BFS함수 바깥에 checked 배열을 만들고 해당 key값의 모든 value를
 
 &lt;python>
 
-```python
+```python title="Python"
 class Solution:
     def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
         # cycle이 있으면 무조건 F이다.
@@ -72,7 +72,7 @@ class Solution:
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 var canFinish = function(numCourses, prerequisites) {
     const bfs=(key, visited)=>{
         if(visited.includes(key)) return false;  // 지금 검사중인 목록에 있으면 cycle임.

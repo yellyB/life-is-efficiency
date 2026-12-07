@@ -2,7 +2,7 @@
 created: '2022-06-03'
 ---
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[][]} matrix
  */

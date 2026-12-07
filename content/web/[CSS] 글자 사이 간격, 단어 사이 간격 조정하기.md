@@ -3,7 +3,7 @@ title: "[CSS] 글자 사이 간격, 단어 사이 간격 조정하기"
 created: '2022-11-30'
 ---
 
-```css
+```css title="CSS"
  .word1 {
     letter-spacing: 2px; /* 글자 간 간격 넓게 */
   }

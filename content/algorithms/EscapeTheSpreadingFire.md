@@ -2,7 +2,7 @@
 created: '2022-06-21'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maximumMinutes(self, originGrid: List[List[int]]) -> int:
         MAX_VALUE = 1000000000

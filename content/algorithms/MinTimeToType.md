@@ -2,7 +2,7 @@
 created: '2022-10-07'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minTimeToType(self, word: str) -> int:
         res = 0

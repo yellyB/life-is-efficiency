@@ -19,7 +19,7 @@ s와 t의 모든 문자가 똑같은데(예시에는 나와있지 않지만 s와
 
 &lt;Python>
 
-```python
+```python title="Python"
 class Solution:
     def findTheDifference(self, s: str, t: str) -> str:
         ascS = 0
@@ -32,7 +32,7 @@ class Solution:
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {string} s
  * @param {string} t

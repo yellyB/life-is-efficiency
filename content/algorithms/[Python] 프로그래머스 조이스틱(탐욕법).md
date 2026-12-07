@@ -25,7 +25,7 @@ name으로 JAZ가 주어지면 AAA에서 JAZ로 알파벳을 변환시키는 탐
 나는 처음에 문자열을 list에 저장할 때 A에서 해당 알파벳으로 바꾸는데 필요한 조작 횟수를 미리 계산하여 더해줬다.
 그러면 이제 X축으로 이동하는 횟수만 구하면 되기 때문에 편하다.
 
-```python
+```python title="Python"
 def gotoRight(list, startIdx):
     i = startIdx
     cnt = 0

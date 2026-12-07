@@ -2,7 +2,7 @@
 created: '2021-11-12'
 ---
 
-```python
+```python title="Python"
 # Definition for singly-linked list.
 # class ListNode:
 #     def __init__(self, val=0, next=None):
@@ -31,7 +31,7 @@ class Solution:
     # fast가 끝에 다다랐다면 절반인 slow는 중간을 가리키고 있을 것
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * Definition for singly-linked list.
  * function ListNode(val, next) {

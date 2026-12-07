@@ -2,7 +2,7 @@
 created: '2021-06-21'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def singleNumber(self, nums: List[int]) -> int:
         ans = 0
@@ -13,7 +13,7 @@ class Solution:
     # c++로도 품
 ```
 
-```cpp
+```cpp title="C++"
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {

@@ -51,7 +51,7 @@ i가 덱의 길이를 넘어갔다면 다시 처음으로 돌아가서 반복한
 
 \==코드==
 
-```python
+```python title="Python"
 class Solution:
     def deckRevealedIncreasing(self, deck: List[int]) -> List[int]:
         length = len(deck)

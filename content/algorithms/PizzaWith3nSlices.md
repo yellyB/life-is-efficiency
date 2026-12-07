@@ -2,7 +2,7 @@
 created: '2022-04-15'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxSizeSlices(self, slices: List[int]) -> int:
         lens = len(slices)  # 여기서 ÷3하면 총 몇개 선택할수 있는지 나옴

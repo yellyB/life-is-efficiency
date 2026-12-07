@@ -2,7 +2,7 @@
 created: '2023-01-12'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxSatisfied(self, customers: List[int], grumpy: List[int], minutes: int) -> int:
         satisfied = 0

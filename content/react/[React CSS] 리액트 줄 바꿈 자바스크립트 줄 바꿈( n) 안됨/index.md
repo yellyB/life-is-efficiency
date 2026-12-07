@@ -9,7 +9,7 @@ created: '2022-11-16'
 
 문자열 자체에 정규식 개행문자를 추가했지만 JSX 안에서 보여줄 때, 줄바꿈이 먹히지 않는다.
 
-```javascript
+```javascript title="JavaScript"
 const str = '줄바꿈\n테스트';
 ```
 
@@ -25,7 +25,7 @@ JSX안에서는 개행문자 \\n 이 먹히지 않아서 일어나는 문제이�
 
 이럴때는 CSS에서 아래처럼 설정해준다.
 
-```css
+```css title="CSS"
 white-space: pre-line;
 ```
 
@@ -35,7 +35,7 @@ white-space: pre-line;
 
 \* 참고로 여기서 줄바꿈 뿐 아니라 들여쓰기도 필요하다면 아래 옵션으로 설정해준다.
 
-```css
+```css title="CSS"
 white-space: pre-wrap;
 ```
 

@@ -2,7 +2,7 @@
 created: '2022-08-04'
 ---
 
-```python
+```python title="Python"
 class FreqStack:
 
     def __init__(self):

@@ -2,7 +2,7 @@
 created: '2023-02-07'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def decodeMessage(self, key: str, message: str) -> str:
         dict = {' ':' '}

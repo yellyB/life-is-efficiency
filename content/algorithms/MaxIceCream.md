@@ -2,7 +2,7 @@
 created: '2021-08-25'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxIceCream(self, costs: List[int], coins: int) -> int:
         costs.sort()

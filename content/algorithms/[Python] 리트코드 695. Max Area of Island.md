@@ -20,7 +20,7 @@ created: '2021-10-18'
 \- 방문한 적 있으면 pass
 \- 처음 방문이면 섬 면적 +1 하고  다 확인했으면 최종 땅 면적에 저장
 
-```python
+```python title="Python"
 class Solution:
     def maxAreaOfIsland(self, grid: List[List[int]]) -> int:
         totalLandCnt = [0]  # 각 섬의 땅 갯수들

@@ -2,7 +2,7 @@
 created: '2021-11-18'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def orangesRotting(self, grid: List[List[int]]) -> int:
         # grid를 전부 돌면서 썩.오 있으면 걔의 사방을 다 썩힘.

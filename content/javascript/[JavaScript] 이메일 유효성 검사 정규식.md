@@ -3,7 +3,7 @@ title: "[JavaScript] 이메일 유효성 검사 정규식"
 created: '2021-10-14'
 ---
 
-```javascript
+```javascript title="JavaScript"
   static CheckEmail(email: string) {
     const regExp = /^[0-9a-zA-Z]([-_.]?[0-9a-zA-Z])*@[a-zA-Z]([-_.]?[a-zA-Z])*.[a-zA-Z]{2,3}$/i;
     if (regExp.test(email)) {
@@ -32,7 +32,7 @@ bomotogmail.com                false
 
 bomoto@gmail                     false
 
-```javascript
+```javascript title="JavaScript"
   static CheckEmail(email: string) {
     const regExp = /^.*@[a-zA-Z]([-_.]?[a-zA-Z])*.[a-zA-Z]{2,3}$/i;
     if (regExp.test(email)) {

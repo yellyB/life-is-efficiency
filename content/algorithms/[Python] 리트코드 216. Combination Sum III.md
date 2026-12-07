@@ -51,7 +51,7 @@ dp함수 getNextElement에서 현재까지 고른 숫자 배열, 타겟 숫자, 
 
 \==코드==
 
-```python
+```python title="Python"
 class Solution:
     def combinationSum3(self, k: int, n: int) -> List[List[int]]:
         targetLen = k

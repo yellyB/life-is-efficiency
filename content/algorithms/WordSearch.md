@@ -2,7 +2,7 @@
 created: '2021-12-06'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def exist(self, board: List[List[str]], word: str) -> bool:
         for i in range(len(board)):
@@ -30,7 +30,7 @@ class Solution:
         return False
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {character[][]} board
  * @param {string} word

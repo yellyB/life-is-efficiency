@@ -2,7 +2,7 @@
 created: '2023-04-07'
 ---
 
-```python
+```python title="Python"
 
 var MyCalendarTwo = function() {
     this.calendar = [];

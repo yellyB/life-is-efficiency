@@ -2,7 +2,7 @@
 created: '2022-03-09'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def diagonalSum(self, mat: List[List[int]]) -> int:
         sums = 0

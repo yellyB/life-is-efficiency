@@ -3,7 +3,7 @@ title: "bebal 에러: \"loose\" warning for @babel/plugin-proposal-private-prope
 created: '2022-10-12'
 ---
 
-```javascript
+```javascript title="JavaScript"
 ["@babel/plugin-proposal-private-methods", { "loose": true }]
 ```
 
@@ -21,7 +21,7 @@ created: '2022-10-12'
 
 이렇게 하면
 
-```javascript
+```javascript title="JavaScript"
 {
   ...,
   "plugins": [
@@ -51,7 +51,7 @@ WeakSet이 뭔지 몰라서 또 이걸 찾아봤더니
 
 내가 코드 수정을 하면서 리액트 스토어에
 
-```javascript
+```javascript title="JavaScript"
         this.orderData.bankAccount && this.orderData.bankAccount.id !== 0
           ? {
               ...response.data,
@@ -66,7 +66,7 @@ WeakSet이 뭔지 몰라서 또 이걸 찾아봤더니
 
 위 코드를
 
-```javascript
+```javascript title="JavaScript"
         const data = response.data;
         if (this.orderData.bankAccount && this.orderData.bankAccount.id !== 0) {
           data.bankAccount = { ...this.orderData.bankAccount };

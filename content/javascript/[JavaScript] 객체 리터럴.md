@@ -19,7 +19,7 @@ created: '2021-12-26'
 
 \* 이미 존재하는 프로퍼티 키를 중복 선언하면 기존 프로퍼티를 덮어쓴다.
 
-```javascript
+```javascript title="JavaScript"
 var foo = {
     name: 'Lee',
     name: 'Kim'
@@ -38,7 +38,7 @@ console.log(foo.name);  // Kim
 
 \- 객체에 존재하지 않는 프로퍼티에 접근하면 ReferenceError가 아닌 undefined를 반환
 
-```javascript
+```javascript title="JavaScript"
 var person = {
     name: 'Lee'
 };

@@ -19,7 +19,7 @@ created: '2022-03-25'
 
 &lt;python>
 
-```python
+```python title="Python"
 class Solution:
     def largestPerimeter(self, nums: List[int]) -> int:
         sort = sorted(nums, reverse = True)
@@ -49,7 +49,7 @@ b는 a의 바로 다음 수부터 체크하고 c는 현재 가능한 변들 중 
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 var triangleNumber = function(nums) {
     let cnt = 0;
     const len = nums.length;

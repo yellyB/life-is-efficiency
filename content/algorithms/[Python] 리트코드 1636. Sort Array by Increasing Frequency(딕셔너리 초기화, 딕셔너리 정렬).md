@@ -18,7 +18,7 @@ created: '2021-10-19'
 3.  딕셔너리를 value 기준으로 정렬해서 정렬한 순서대로 하나씩 꺼낸다.
 4.  키값을 밸류(횟수)만큼 반복한다.
 
-```python
+```python title="Python"
 class Solution:
     def frequencySort(self, nums: List[int]) -> List[int]:
         answer = []

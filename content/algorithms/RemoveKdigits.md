@@ -2,7 +2,7 @@
 created: '2021-08-27'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def removeKdigits(self, num: str, k: int) -> str:
         # k만큼 반복, num에서 현재 값이 뒤 값보다 크면 현재값 삭제

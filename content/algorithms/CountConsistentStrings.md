@@ -2,7 +2,7 @@
 created: '2021-10-14'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countConsistentStrings(self, allowed: str, words: List[str]) -> int:
         notIn = 0

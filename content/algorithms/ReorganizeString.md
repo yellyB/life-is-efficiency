@@ -2,7 +2,7 @@
 created: '2022-03-14'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def reorganizeString(self, s: str) -> str:
         answer = [''] * len(s)

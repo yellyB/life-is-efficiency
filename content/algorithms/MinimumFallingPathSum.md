@@ -2,7 +2,7 @@
 created: '2021-11-01'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minFallingPathSum(self, matrix: List[List[int]]) -> int:
         colLen = len(matrix[0])

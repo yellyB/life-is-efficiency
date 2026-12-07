@@ -2,7 +2,7 @@
 created: '2022-05-30'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def snakesAndLadders(self, board: List[List[int]]) -> int:
         # 칸 번호 받아서 좌표를 리턴해주는 함수

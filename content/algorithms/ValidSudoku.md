@@ -2,7 +2,7 @@
 created: '2021-11-21'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def isValidSudoku(self, board: List[List[str]]) -> bool:
         return (self.is_row_valid(board) and

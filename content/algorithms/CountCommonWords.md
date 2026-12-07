@@ -2,7 +2,7 @@
 created: '2021-12-07'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countWords(self, words1: List[str], words2: List[str]) -> int:
         freq1 = collections.defaultdict(int)

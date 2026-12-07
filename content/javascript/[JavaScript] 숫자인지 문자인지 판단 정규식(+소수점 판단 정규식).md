@@ -5,7 +5,7 @@ created: '2021-10-14'
 
 1\. 입력된 데이터가 숫자인지 문자인지 판단
 
-```javascript
+```javascript title="JavaScript"
   static IsNumber = (value: any) => {
     const reg = /^[0-9\s]*$/;
     if (reg.test(value)) {
@@ -18,7 +18,7 @@ created: '2021-10-14'
 
 2\. 입력된 데이터가 숫자(소수점 포함)인지 문자인지 판단
 
-```javascript
+```javascript title="JavaScript"
   static IsNumber = (value: any) => {
     const reg = /^-?\d*(\.\d*)?$/;
     if (reg.test(value)) {

@@ -2,7 +2,7 @@
 created: '2023-01-09'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def numberOfSubarrays(self, nums: List[int], k: int) -> int:
         res = cnt = 0

@@ -2,7 +2,7 @@
 created: '2021-07-03'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def pow(self, n):
         result = 1

@@ -2,7 +2,7 @@
 created: '2022-07-17'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxNumberOfBalloons(self, text: str) -> int:
         wDict = defaultdict(int)

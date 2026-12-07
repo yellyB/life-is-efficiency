@@ -2,7 +2,7 @@
 created: '2023-02-21'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countPoints(self, rings: str) -> int:
         res = 0

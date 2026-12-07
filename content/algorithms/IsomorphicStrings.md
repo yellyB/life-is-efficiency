@@ -2,7 +2,7 @@
 created: '2023-01-27'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def isIsomorphic(self, s: str, t: str) -> bool:
         match = {}  # key는 s의 알파벳, value는 t 의 알파벳/ 이걸로 짝을 지을거임

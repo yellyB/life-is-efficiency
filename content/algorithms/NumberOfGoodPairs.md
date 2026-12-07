@@ -2,7 +2,7 @@
 created: '2021-07-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def numIdenticalPairs(self, nums: List[int]) -> int:
         cnt = 0

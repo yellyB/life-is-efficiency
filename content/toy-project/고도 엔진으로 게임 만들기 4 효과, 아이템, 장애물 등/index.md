@@ -25,7 +25,7 @@ created: '2024-09-20'
 
 coin 의 pickup 함수에 코드를 추가해보자.
 
-```bash
+```bash title="Bash"
 func pickup():
 	$CollisionShape2D.set_deferred("disabled", true)  # disabled 처리
 	var tween = create_tween().set_parallel().set_trans(Tween.TRANS_QUAD)  # 트윈 오브젝트 생성
@@ -100,7 +100,7 @@ timeout 시그널을 연결해서 시간이 종료되면 화면에서 사라지�
 
 동전이 pickup 되었을 때 queue\_free()를 해주던것과 동일하다.
 
-```bash
+```bash title="Bash"
 func _on_lifetime_timeout():
 	queue_free()
 ```
@@ -113,7 +113,7 @@ func _on_lifetime_timeout():
 
 `Coin`씬을 연결할때와 마찬가지로 `main.gd` 상단에 파워업씬 변수를 추가해준다.
 
-```bash
+```bash title="Bash"
 @export var powerup_scene : PackedScene
 ```
 
@@ -123,7 +123,7 @@ func _on_lifetime_timeout():
 
 다음으로 `timeout` 시그널을 연결하고 코드를 작성한다.
 
-```bash
+```bash title="Bash"
 func _on_powerup_timer_timeout():
 	var powerup = powerup_scene.instantiate()
 	add_child(powerup)
@@ -140,7 +140,7 @@ func _on_powerup_timer_timeout():
 
 (다음 레벨로 넘어가는 코드에 포함시켰으므로 아이템은 2레벨부터 나타난다.)
 
-```bash
+```bash title="Bash"
 func _process(delta):
 	if playing and get_tree().get_nodes_in_group("coins").size() == 0:
 		level += 1
@@ -158,7 +158,7 @@ func _process(delta):
 
 `player.gd` 에서 `_on_area_entered()` 함수를 다음과 같이 수정한다.
 
-```bash
+```bash title="Bash"
 func _on_area_entered(area):
 	if area.is_in_group("coins"):
 		area.pickup()
@@ -180,7 +180,7 @@ pickup의 경우의 수가 coin, powerup 두가지로 변경되었기 때문에 
 
 \[기존 코드\]
 
-```bash
+```bash title="Bash"
 func _on_player_pickup():
 	$CoinSound.play()
 	score += 1
@@ -189,7 +189,7 @@ func _on_player_pickup():
 
 \[수정 코드\]
 
-```bash
+```bash title="Bash"
 func _on_player_pickup(type):
 	match type:
 		"coin":
@@ -220,7 +220,7 @@ func _on_player_pickup(type):
 
 그리고 timeout 시그널을 연결하고 동전 애니메이션이 프레임 0부터 시작되도록 코드를 추가해준다.
 
-```bash
+```bash title="Bash"
 func _ready():
 	$Timer.start(randf_range(3, 8))
 
@@ -255,7 +255,7 @@ func _on_timer_timeout():
 
 `Coin` 씬에 `area_entered` 시그널을 연결하고 다음 코드를 작성한다.
 
-```bash
+```bash title="Bash"
 func _on_area_entered(area):
 	if area.is_in_group("obstacles"):
 		position = Vector2(randi_range(0, screensize.x), randi_range(0, screensize.y))
@@ -265,7 +265,7 @@ powerup 아이템도 추가해줬기 때문에 해당 씬에도 동일한 작업
 
 이제 `Main`에 장애물을 각 레벨마다 +1개씩 랜덤한 위치에 등장시킬 것이다.
 
-```bash
+```bash title="Bash"
 @export var cactus_scene : PackedScene
 ```
 
@@ -273,7 +273,7 @@ powerup 아이템도 추가해줬기 때문에 해당 씬에도 동일한 작업
 
 그리고 `_process()` 함수 안에 `spawn_coins()` 다음에 장애물을 생성하는 함수가 실행되도록 하자.
 
-```bash
+```bash title="Bash"
 func spawn_cactus():
 	var cactus = cactus_scene.instantiate()
 	add_child(cactus)
@@ -285,7 +285,7 @@ func spawn_cactus():
 
 `game_over()` 함수에서 다음 코드를 추가하자.
 
-```bash
+```bash title="Bash"
 func game_over():
 	...
 	get_tree().call_group("obstacles", "queue_free") # 추가

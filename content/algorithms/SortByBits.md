@@ -2,7 +2,7 @@
 created: '2021-08-09'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def sortByBits(self, arr: List[int]) -> List[int]:
         cntList = []

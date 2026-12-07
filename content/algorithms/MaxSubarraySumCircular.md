@@ -2,7 +2,7 @@
 created: '2021-10-22'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxSubarraySumCircular(self, nums: List[int]) -> int:
         total = sum(nums)

@@ -2,7 +2,7 @@
 created: '2022-06-15'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def rearrangeArray(self, nums: List[int]) -> List[int]:
         res = [0] * len(nums)

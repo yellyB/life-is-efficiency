@@ -2,7 +2,7 @@
 created: '2022-06-04'
 ---
 
-```python
+```python title="Python"
 import numpy as np
 
 class Solution:

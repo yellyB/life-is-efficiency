@@ -2,7 +2,7 @@
 created: '2021-09-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def truncateSentence(self, s: str, k: int) -> str:
         answer = ''

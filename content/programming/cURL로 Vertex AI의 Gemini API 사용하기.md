@@ -22,7 +22,7 @@ generateContent 메서드는 텍스트 생성, 다중 턴(chat) 대화, 멀티�
 
 아래 예시는 단순히 텍스트 프롬프트를 보내고 텍스트 응답을 받는 경우이다.
 
-```bash
+```bash title="Bash"
 curl -X POST \
   -H "Authorization: Bearer $(gcloud auth print-access-token)" \
   -H "Content-Type: application/json" \
@@ -46,7 +46,7 @@ jq -r ".candidates[].content.parts[].text" response.json
 
 Gemini API는 스트리밍 응답을 제공한다. 전체 응답이 도착할 때까지 기다리지 않고, 도착하는 조각부터 바로 처리할 수 있다.
 
-```bash
+```bash title="Bash"
 curl -X POST \
   -H "Authorization: Bearer $(gcloud auth print-access-token)" \
   -H "Content-Type: application/json" \
@@ -66,7 +66,7 @@ jq -r ".[] | .candidates[] | .content.parts[].text" response.json
 
 모델은 프롬프트와 함께 전달된 파라미터에 따라 다른 결과를 생성한다. `temperature`, `top_p`, `top_k` 등을 조정하면 다양한 결과를 얻을 수 있다.
 
-```bash
+```bash title="Bash"
 curl -X POST \
   -H "Authorization: Bearer $(gcloud auth print-access-token)" \
   -H "Content-Type: application/json" \
@@ -101,7 +101,7 @@ Gemini API는 다중 턴 대화를 지원한다. 대화 히스토리를 JSON 형
 
 쉽게 말하면, 채팅을 흉내 내서 마지막 말에 들어갈 답변을 모델이 생성하게 만드는 것이다.
 
-```bash
+```bash title="Bash"
 curl -X POST \
   -H "Authorization: Bearer $(gcloud auth print-access-token)" \
   -H "Content-Type: application/json" \
@@ -138,7 +138,7 @@ jq -r ".candidates[].content.parts[].text" response.json
 
 tools에 가상의 함수 목록을 선언해 두면, 모델이 필요시 알아서 선택하여 호출 형태로 응답한다.
 
-```bash
+```bash title="Bash"
 curl -X POST \
   -H "Authorization: Bearer $(gcloud auth print-access-token)" \
   -H "Content-Type: application/json" \
@@ -176,7 +176,7 @@ Gemini 2.0 Flash는 텍스트뿐만 아니라 이미지, 동영상을 입력으�
 
 이미지를 base64 인코딩하여 `inline_data`로 전달한다.
 
-```bash
+```bash title="Bash"
 curl -X POST \
   ...
   -d "{
@@ -199,7 +199,7 @@ curl -X POST \
 
 Google Cloud Storage에 저장된 이미지를 URI로 전달할 수 있다.
 
-```bash
+```bash title="Bash"
 curl -X POST \
   ...
   -d '{
@@ -223,7 +223,7 @@ curl -X POST \
 
 Cloud Storage URI를 통해 동영상을 입력으로 전달할 수 있다.
 
-```bash
+```bash title="Bash"
 curl -X POST \
   ...
   -d '{
@@ -248,7 +248,7 @@ curl -X POST \
 
 \* *`response_schema`**를 지정하면, 모델의 답변 형식을 강제로 맞출 수 있다.*
 
-```bash
+```bash title="Bash"
 curl -X POST \
   ...
   -d '{
@@ -269,7 +269,7 @@ Gemini 2.0부터는 구글 검색을 툴로 사용할 수 있다. 모델이 필�
 
 \* `*google_search*` *툴을 활성화하면 모델이 스스로 검색을 사용한다.*
 
-```bash
+```bash title="Bash"
 curl -X POST \
   ...
   -d '{
@@ -287,7 +287,7 @@ Gemini API는 Python 코드를 직접 실행할 수 있는 기능을 지원한�
 
 \* *tools**에* `*code_execution*`*을 포함하면 파이썬 코드 실행 권한이 주어진다.*
 
-```bash
+```bash title="Bash"
 curl -X POST \
   ...
   -d '{

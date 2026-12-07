@@ -33,7 +33,7 @@ i는 pivot보다 큰 값을 가리키도록 arr \[i\]가 pivot보다 작으면 �
 
 마지막으로 pivot은 \[0\]의 값이었으니 j와 swap 해주면 pivot이 올바른 위치에 자리하게 된다.
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} nums
  * @param {number} k

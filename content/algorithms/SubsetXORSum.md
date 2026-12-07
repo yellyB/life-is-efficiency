@@ -2,7 +2,7 @@
 created: '2022-07-31'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def subsetXORSum(self, nums: List[int]) -> int:
         def func(res, arr):

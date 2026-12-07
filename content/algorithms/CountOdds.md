@@ -2,7 +2,7 @@
 created: '2022-02-27'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countOdds(self, low: int, high: int) -> int:
         answer = 0

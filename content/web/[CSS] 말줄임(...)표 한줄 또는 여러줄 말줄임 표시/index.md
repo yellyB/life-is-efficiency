@@ -11,7 +11,7 @@ created: '2023-03-30'
 
 말줄임표를 적용해야 하는 텍스트가 한 줄인 경우는 아래처럼 css를 작성한다.
 
-```css
+```css title="CSS"
 div {
   width: 200px;  /* 오버되면 말줄임 적용할 최대 넓이 */
   white-space: nowrap;
@@ -28,7 +28,7 @@ div {
 
 말줄임표를 적용해야 하는 텍스트가 한 줄인 이상인 경우는 아래처럼 css를 작성한다.
 
-```css
+```css title="CSS"
 div {
   width: 200px;
   overflow: hidden;

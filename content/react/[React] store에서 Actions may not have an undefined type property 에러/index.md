@@ -11,14 +11,14 @@ created: '2022-04-20'
 
 &lt;actionTypes.tsx>
 
-```javascript
+```javascript title="JavaScript"
 (...)
 export const DELETE_EMAIL = "DELETE_EMAIL";
 ```
 
 &lt;actions.tsx>
 
-```javascript
+```javascript title="JavaScript"
 (...)
 export const deleteEmail = (data) => ({
   type: types.DELETE_EMAIL,
@@ -28,7 +28,7 @@ export const deleteEmail = (data) => ({
 
 &lt;reducer.tsx>
 
-```javascript
+```javascript title="JavaScript"
 const emailReducer = (state = email, action) => {
   switch (action.type) {
     (...)
@@ -41,7 +41,7 @@ const emailReducer = (state = email, action) => {
 
 위처럼 스토어 쪽에 전혀 문제가 없었는데
 
-```javascript
+```javascript title="JavaScript"
 dispatch(actions.deleteEmail(email));  // 에러
 
 dispatch({ type: "DELETE_EMAIL", data:email });  // 에러안남

@@ -2,7 +2,7 @@
 created: '2022-03-08'
 ---
 
-```javascript
+```javascript title="JavaScript"
 /**
  * Definition for a binary tree node.
  * function TreeNode(val, left, right) {

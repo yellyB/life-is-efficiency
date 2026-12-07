@@ -2,7 +2,7 @@
 created: '2021-11-20'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def searchMatrix(self, matrix: List[List[int]], target: int) -> bool:
         rowLen = len(matrix)
@@ -20,7 +20,7 @@ class Solution:
         return False
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[][]} matrix
  * @param {number} target

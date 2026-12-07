@@ -2,7 +2,7 @@
 created: '2022-03-22'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def generateParenthesis(self, n: int) -> List[str]:
         # left와 right는 괄호의 왼, 오 추가되어야할 남은 개수 뜻함

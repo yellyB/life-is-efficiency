@@ -2,7 +2,7 @@
 created: '2022-01-12'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def lengthOfLIS(self, nums: List[int]) -> int:
         dp = [1]*(len (nums))

@@ -2,7 +2,7 @@
 created: '2023-02-18'
 ---
 
-```python
+```python title="Python"
 class MyHashSet:
 
     def __init__(self):
@@ -31,7 +31,7 @@ class MyHashSet:
 # param_3 = obj.contains(key)
 ```
 
-```javascript
+```javascript title="JavaScript"
 var MyHashSet = function() {
     this.hash = [];
 };

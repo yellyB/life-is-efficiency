@@ -15,7 +15,7 @@ created: '2021-06-10'
 
 그리고 예시로 나온 output의 부분집합들의 순서를 참고해서 문제를 풀었다.
 
-```python
+```python title="Python"
 class Solution:
     def subsets(self, nums: List[int]) -> List[List[int]]:
         answer = [[]]

@@ -2,7 +2,7 @@
 created: '2022-07-16'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findDuplicate(self, paths: List[str]) -> List[List[str]]:
         pathsDict = defaultdict(list)

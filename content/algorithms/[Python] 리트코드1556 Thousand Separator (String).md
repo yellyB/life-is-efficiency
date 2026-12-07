@@ -13,7 +13,7 @@ created: '2021-07-01'
 
 \==코드==
 
-```python
+```python title="Python"
 class Solution:
     def thousandSeparator(self, n: int) -> str:
         n = str(n)

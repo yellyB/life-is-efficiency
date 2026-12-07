@@ -2,7 +2,7 @@
 created: '2021-10-16'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def stoneGameVII(self, stones: List[int]) -> int:
         score = {}

@@ -40,7 +40,7 @@ created: '2024-10-29'
 
 이때 `@onready` 데코레이터를 사용하면 `_ready()`함수 실행과 동시에 변숫값이 설정되게 할 수 있다.
 
-```bash
+```bash title="Bash"
 extends CanvasLayer
 
 signal start_game
@@ -57,7 +57,7 @@ signal start_game
 
 점수, 목숨이 변경되는 순간 main에서 호출할 함수 작성:
 
-```bash
+```bash title="Bash"
 func show_message(text):
 	message.text = text
 	message.show()
@@ -73,7 +73,7 @@ func update_lives(value):
 
 게임 종료 함수:
 
-```bash
+```bash title="Bash"
 func game_over():
 	show_message("Game Over")
 	await $Timer.timeout
@@ -82,7 +82,7 @@ func game_over():
 
 StartButton의 pressed 시그널과 Timer의 timeout 시그널 연결:
 
-```bash
+```bash title="Bash"
 func _on_start_button_pressed():
 	start_button.hide()
 	start_game.emit()
@@ -98,7 +98,7 @@ func _on_timer_timeout():
 
 main.gd에 다음 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 var level = 0
 var score = 0
 var playing = false
@@ -106,7 +106,7 @@ var playing = false
 
 게임 시작 처리를 해 줄 아래 함수를 추가한다.
 
-```bash
+```bash title="Bash"
 func new_game():
 	get_tree().call_group("rocks", "queue_free")  # 이전 게임의 바위가 남아있을 수 있어 제거
 	level = 0
@@ -119,7 +119,7 @@ func new_game():
 
 또, 바위가 파괴될 때 점수를 업데이트 해주기 위해 다음 코드를 `_on_rock_exploded()`에 추가한다.
 
-```bash
+```bash title="Bash"
 score += 10 * size
 ```
 
@@ -127,7 +127,7 @@ score += 10 * size
 
 레벨 업 함수에서 바위를 스폰해주게 되었으니 `_ready()` 함수에 있던 `spawn_rock()` 부분은 제거한다.
 
-```bash
+```bash title="Bash"
 func new_level():
 	level += 1
 	$HUD.show_message("Wave %s" % level)
@@ -139,7 +139,7 @@ func new_level():
 
 아래 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 func _process(delta):
 	if not playing: return
 	if get_tree().get_nodes_in_group("rocks").size() == 0:
@@ -162,7 +162,7 @@ func _process(delta):
 
 마지막으로 게임 오버 함수를 작성한다.
 
-```bash
+```bash title="Bash"
 func game_over():
 	playing = false
 	$HUD.game_over()
@@ -172,7 +172,7 @@ func game_over():
 
 player.gd에 다음과 같이 시그널, 변수, 함수를 새로 추가한다.
 
-```bash
+```bash title="Bash"
 signal lives_changed
 signal dead
 
@@ -194,7 +194,7 @@ lives 변수에 setter를 추가했는데, 이는 lives 값이 변경될때마�
 
 아래 함수를 추가한다.
 
-```bash
+```bash title="Bash"
 func reset():
 	reset_pos = true
 	$Sprite2D.show()
@@ -204,7 +204,7 @@ func reset():
 
 그리고 이 함수를 호출 하도록 main.gd의 `new_game()` 함수에 아래처럼 reset하는 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 func new_game():
 	...
 	$Player.reset()  # 추가!
@@ -214,7 +214,7 @@ func new_game():
 
 플레이어 위치를 가운데로 재조정하기 위해 `_integrate_forces()` 함수에 다음 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 	if reset_pos:
 		physics_state.transform.origin = screensize / 2
 		reset_pos = false
@@ -236,7 +236,7 @@ Player에 Timer 노드를 추가하고 InvulnerabilityTimer로 이름을 변경�
 
 그리고 스크립트의 change\_state() 함수에 다음과 같이 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 func change_state(new_state):
 	match new_state:
 		INIT:
@@ -263,7 +263,7 @@ Sprite의 modulate.a 는 알파 채널(투명도)를 설정한다.
 
 타이머가 돌고 난 뒤 다시 normal 상태로 바꿔주어야 한다. timeout 시그널을 연결해서 다음 코드를 작성한다.
 
-```bash
+```bash title="Bash"
 func _on_invulnerability_timer_timeout():
 	change_state(ALIVE)
 ```
@@ -284,7 +284,7 @@ Player씬에서 Player 노드를 선택한 뒤 \[인스펙터\]창의 **Solver -
 
 다음과 같이 코드를 작성한다.
 
-```bash
+```bash title="Bash"
 func explode():
 	$Explosion.show()
 	$Explosion/AnimationPlayer.play("explosion")

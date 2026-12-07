@@ -2,7 +2,7 @@
 created: '2021-12-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minDistance(self, word1: str, word2: str) -> int:
         def getMaxVal(idx):  # 인덱스 받아서 그 이전것들중 최고값 돌려줌

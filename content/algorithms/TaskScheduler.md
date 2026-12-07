@@ -2,7 +2,7 @@
 created: '2022-08-01'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def leastInterval(self, tasks: List[str], n: int) -> int:
         maxCharCnt = 0

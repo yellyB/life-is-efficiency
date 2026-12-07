@@ -2,7 +2,7 @@
 created: '2022-01-10'
 ---
 
-```python
+```python title="Python"
 from functools import lru_cache
 
 class Solution:

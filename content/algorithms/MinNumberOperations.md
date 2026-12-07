@@ -2,7 +2,7 @@
 created: '2022-04-19'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minNumberOperations(self, target: List[int]) -> int:
         cnt = 1  # 타겟은 무조건 1이상이니까 0->1은 미리 계산

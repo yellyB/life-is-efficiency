@@ -2,7 +2,7 @@
 created: '2021-11-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countNegatives(self, grid: List[List[int]]) -> int:
         cnt = 0

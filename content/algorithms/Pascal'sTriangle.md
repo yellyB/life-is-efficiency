@@ -2,7 +2,7 @@
 created: '2022-01-08'
 ---
 
-```typescript
+```typescript title="TypeScript"
 function generate(numRows: number): number[][] {
     const answer = [[1]]
 

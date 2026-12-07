@@ -2,7 +2,7 @@
 created: '2021-08-21'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def lemonadeChange(self, bills: List[int]) -> bool:
         pocket = []

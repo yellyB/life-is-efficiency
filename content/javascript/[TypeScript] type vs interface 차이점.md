@@ -17,7 +17,7 @@ TypeScript에서 type과 interface는 둘 다 타입을 정의하는 데 사용�
 
 • 동일한 이름의 인터페이스를 여러 번 선언하면 속성이 합쳐짐 (Declaration Merging)
 
-```typescript
+```typescript title="TypeScript"
 interface User {
   name: string
 }
@@ -48,7 +48,7 @@ const user: User = { name: "Alice", age: 25 }
 
 ❓유니온, 튜플, 리터럴 타입?? 👀
 
-```typescript
+```typescript title="TypeScript"
 // 유니온 타입: 여러 타입 중 하나
 type MyType = string | number
 
@@ -66,7 +66,7 @@ type Direction = "up" | "down" | "left" | "right"
 
 함수 타입을 정의할 때 type이 더 간결하다.
 
-```typescript
+```typescript title="TypeScript"
 // interface 방식
 interface Greet {
   (name: string): string

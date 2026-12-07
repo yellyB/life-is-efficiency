@@ -2,7 +2,7 @@
 created: '2021-12-07'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def singleNumber(self, nums: List[int]) -> int:
         freq = collections.defaultdict(int)

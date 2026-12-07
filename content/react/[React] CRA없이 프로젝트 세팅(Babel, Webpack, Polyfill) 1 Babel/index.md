@@ -29,13 +29,13 @@ Babel을 사용하여 ES6 사양의 코드를 ES5로 트랜스파일링 해도 �
 
 &lt;package.json생성>
 
-```bash
+```bash title="Bash"
 npm init -y
 ```
 
 &lt;babel-core, babel-cli설치>
 
-```bash
+```bash title="Bash"
 npm install --save-dev @babel/core @babel/cli
 ```
 
@@ -49,7 +49,7 @@ package.json 디펜던시에 잘 추가가 되었다.
 
 Babel을 사용하기 위해 Babel플러그인을 모아둔 Babel 프리셋을 설치해준다.
 
-```bash
+```bash title="Bash"
 npm install --save-dev @babel/preset-env
 ```
 
@@ -87,7 +87,7 @@ ES5사양의 코드로 트랜스파일링 하려면 명령어를 사용해주어
 
 클래스 필드를 지원하는 플러그인을 설치한다.
 
-```bash
+```bash title="Bash"
 npm install --save-dev @babel/plugin-proposal-class-properties
 ```
 

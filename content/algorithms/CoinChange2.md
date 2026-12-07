@@ -2,7 +2,7 @@
 created: '2022-01-12'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def change(self, amount: int, coins: List[int]) -> int:
         # bottom up

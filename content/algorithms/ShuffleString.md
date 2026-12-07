@@ -2,7 +2,7 @@
 created: '2021-07-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def restoreString(self, s: str, indices: List[int]) -> str:
         # indices에서 i의 위치를 찾음

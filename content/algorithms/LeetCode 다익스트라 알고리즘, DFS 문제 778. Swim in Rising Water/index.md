@@ -39,7 +39,7 @@ stack은 검사할 값이 저장되어 있는데 (i, j, k)로 구성되어 있�
 
 &lt;Python>
 
-```python
+```python title="Python"
 class Solution:
     def swimInWater(self, grid: List[List[int]]) -> int:
         n = len(grid)
@@ -81,7 +81,7 @@ DFS에서는 grid\[row\]\[col\]의 값이 현재의 time보다 크다면 함수�
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[][]} grid
  * @return {number}

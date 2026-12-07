@@ -2,7 +2,7 @@
 created: '2022-03-26'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findContentChildren(self, g: List[int], s: List[int]) -> int:
         g.sort()

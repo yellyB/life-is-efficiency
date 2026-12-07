@@ -2,7 +2,7 @@
 created: '2021-08-25'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findNumbers(self, nums: List[int]) -> int:
         cnt = 0

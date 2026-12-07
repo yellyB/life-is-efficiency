@@ -7,7 +7,7 @@ created: '2022-12-09'
 
 document.visibilityState를 이용하면 간단하게 구현할 수 있다.
 
-```javascript
+```javascript title="JavaScript"
 const onVisible = async function () {
   if (document.visibilityState) {
     // 페이지(탭) 활성화 시 동작

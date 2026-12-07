@@ -9,7 +9,7 @@ created: '2021-11-09'
 
 ![](./1.png)
 
-```python
+```python title="Python"
 import collections
 
 def solution(genres, plays):
@@ -87,7 +87,7 @@ items의 키값(장르)은 playsListDict에서도 키값이니 해당 장르에 
 
 여기서 고유번호인 idx를 answer에 추가해주면 된다.
 
-```python
+```python title="Python"
 import collections
 
 def solution(genres, plays):

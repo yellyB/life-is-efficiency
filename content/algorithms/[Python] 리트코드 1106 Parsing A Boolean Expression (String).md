@@ -47,7 +47,7 @@ strList\[idx1:idx2\]는 괄호 안의 값을 나타낸다.
 
 \==코드==
 
-```python
+```python title="Python"
 class Solution:
     def parseBoolExpr(self, expression: str) -> bool:
         isClose = []  # 열린 괄호의 idx

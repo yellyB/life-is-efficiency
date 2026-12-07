@@ -41,7 +41,7 @@ created: '2021-10-01'
 
 \==코드==
 
-```python
+```python title="Python"
 def solution(numbers, target):
     answer = 0
     overVal = (sum(numbers) - target)//2  # 잉여 값 구하기. 이 값을 만들 경우의 수를 구해야함

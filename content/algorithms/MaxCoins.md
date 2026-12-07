@@ -2,7 +2,7 @@
 created: '2022-09-12'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxCoins(self, piles: List[int]) -> int:
         res = 0

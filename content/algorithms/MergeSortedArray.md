@@ -2,7 +2,7 @@
 created: '2021-11-09'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def merge(self, nums1: List[int], m: int, nums2: List[int], n: int) -> None:
         """

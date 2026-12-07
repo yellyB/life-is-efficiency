@@ -7,7 +7,7 @@ sql의 테이블을 조작하는 명령어 DDL 중에서 컬럼을 수정하는 
 
 자주 사용하는게 아니라 항상 헷갈려서 정리해둔다.
 
-```sql
+```sql title="SQL"
 --컬럼 추가
 ALTER TABLE [table_name] ADD [column_name] INT
 

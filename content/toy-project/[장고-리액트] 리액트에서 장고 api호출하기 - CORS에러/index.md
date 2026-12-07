@@ -9,7 +9,7 @@ created: '2022-01-17'
 
 다행히도 파이썬에서는 아주 쉽게 이 문제를 해결할 수 있다.
 
-```shell
+```shell title="Shell"
 pip install django-cors-headers
 ```
 

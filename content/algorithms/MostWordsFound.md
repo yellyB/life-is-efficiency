@@ -2,7 +2,7 @@
 created: '2022-01-16'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def mostWordsFound(self, sentences: List[str]) -> int:
         maxCnt = 0

@@ -2,7 +2,7 @@
 created: '2022-04-08'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def decodeString(self, s: str) -> str:
         num = 0

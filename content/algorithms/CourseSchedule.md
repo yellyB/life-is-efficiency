@@ -2,7 +2,7 @@
 created: '2022-05-24'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
         # cycle이 있으면 무조건 F이다.
@@ -36,7 +36,7 @@ class Solution:
         return True
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number} numCourses
  * @param {number[][]} prerequisites

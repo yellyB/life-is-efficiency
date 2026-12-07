@@ -2,7 +2,7 @@
 created: '2022-06-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def transpose(self, matrix: List[List[int]]) -> List[List[int]]:
         answer = [[] for _ in range(len(matrix[0]))]

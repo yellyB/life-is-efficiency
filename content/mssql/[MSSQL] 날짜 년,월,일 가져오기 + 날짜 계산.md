@@ -5,7 +5,7 @@ created: '2021-10-26'
 
 년, 월, 일 가져오기
 
-```sql
+```sql title="SQL"
 SELECT year(getdate())	--년도 2021
 SELECT month(getdate())	-- 월 10
 SELECT day(getdate())	--일 26
@@ -13,7 +13,7 @@ SELECT day(getdate())	--일 26
 
 날짜 계산
 
-```sql
+```sql title="SQL"
 SELECT DATEADD(ss, 1, getDate())	--1초 뒤
 
 SELECT DATEADD(mi, 1, getDate())	--1분 뒤

@@ -2,7 +2,7 @@
 created: '2022-04-01'
 ---
 
-```javascript
+```javascript title="JavaScript"
 /**
  * Definition for singly-linked list.
  * function ListNode(val, next) {

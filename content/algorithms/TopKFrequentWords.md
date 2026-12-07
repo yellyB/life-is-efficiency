@@ -2,7 +2,7 @@
 created: '2021-12-03'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def topKFrequent(self, words: List[str], k: int) -> List[str]:
         freq = collections.defaultdict(int)

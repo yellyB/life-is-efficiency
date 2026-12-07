@@ -2,7 +2,7 @@
 created: '2021-07-06'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countMatches(self, items: List[List[str]], ruleKey: str, ruleValue: str) -> int:
         keyIdx = {"type":0, "color":1, "name":2}

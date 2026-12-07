@@ -2,7 +2,7 @@
 created: '2022-04-07'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def sortColors(self, nums: List[int]) -> None:
         """
@@ -25,7 +25,7 @@ class Solution:
                 nums[len(nums)-1-i], nums[blue] = nums[blue], nums[len(nums)-1-i]
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} nums
  * @return {void} Do not return anything, modify nums in-place instead.

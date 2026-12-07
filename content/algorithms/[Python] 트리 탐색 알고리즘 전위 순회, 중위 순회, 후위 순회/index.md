@@ -17,7 +17,7 @@ created: '2021-11-19'
 2.  왼쪽 서브 트리를 전위 순회한다.
 3.  오른쪽 서브 트리를 전위 순회한다.
 
-```python
+```python title="Python"
     def preorderTraversal(self, root: Optional[TreeNode]) -> List[int]:
         result = []
         stack = [root]
@@ -36,7 +36,7 @@ created: '2021-11-19'
 2.  노드를 방문한다.
 3.  오른쪽 서브 트리를 중위 순회한다.
 
-```python
+```python title="Python"
     def inorderTraversal(self, root: TreeNode) -> List[int]:
         stack,result = [],[]
         node = root
@@ -56,7 +56,7 @@ created: '2021-11-19'
 2.  오른쪽 서브 트리를 후위 순회한다.
 3.  노드를 방문한다.
 
-```python
+```python title="Python"
     def postorderTraversal(self, root: Optional[TreeNode]) -> List[int]:
         result = []
         stack = [root]

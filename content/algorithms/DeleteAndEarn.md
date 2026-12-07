@@ -2,7 +2,7 @@
 created: '2021-10-20'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def deleteAndEarn(self, nums: List[int]) -> int:
         numsSum = [0] * (max(nums) + 1)

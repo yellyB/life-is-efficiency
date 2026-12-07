@@ -17,7 +17,7 @@ Rock의 자식으로 `CollisionShape2D`를 추가한다. 히트박스는 생성�
 
 `Rock` 에 스크립트를 붙여서 다음 코드를 작성한다.
 
-```bash
+```bash title="Bash"
 extends RigidBody2D
 
 var screensize = Vector2.ZERO
@@ -89,7 +89,7 @@ func _integrate_forces(physics_state):
 
 다시 `Main` 스크립트로 돌아와서 바위를 생성하는 함수를 작성한다.
 
-```bash
+```bash title="Bash"
 extends Node
 
 @export var rock_scene : PackedScene
@@ -118,7 +118,7 @@ func spawn_rock(size, pos=null, vel=null):  # 깨진 바위는 pos, vel 값을 �
 
 다음은 `spawn_rock()` 을 실행해줄 `_ready()` 함수를 작성한다.
 
-```bash
+```bash title="Bash"
 func _ready():
 	screensize = get_viewport().get_visible_rect().size
 	for i in 3:
@@ -139,7 +139,7 @@ for 문에서는 size 3인 바위를 생성하도록 했다.
 
 &lt;참고: bullet.gd의 \_on\_body\_entered()>
 
-```bash
+```bash title="Bash"
 func _on_body_entered(body):
 	# todo: 추후 만들어질 바위 씬을 위한 코드
 	if body.is_in_group("rocks"):
@@ -213,7 +213,7 @@ Frame은 가장 마지막인 63으로 수정하고 열쇠 아이콘을 다시 �
 
 그리고 스크립트의 `start()`함수 부분에 다음을 추가한다.
 
-```bash
+```bash title="Bash"
 $Explosion.scale = Vector2.ONE * 0.75 * size  # 폭발 크기를 바위 크기에 맞춰 조정
 ```
 
@@ -221,7 +221,7 @@ $Explosion.scale = Vector2.ONE * 0.75 * size  # 폭발 크기를 바위 크기�
 
 bullet 의 `_on_body_entered()` 함수의 `body.explode()` 부분을 실행하기 위해 Rock에서 `explode()` 함수를 작성해준다.
 
-```bash
+```bash title="Bash"
 func explode():
 	$CollisionShape2D.set_deferred("disabled", true)  # CollisionShape2D 노드의 충돌 감지를 비활성화
 	$Sprite2D.hide()
@@ -255,7 +255,7 @@ exploded.emit() 부분은 우선 시그널을 보내는 코드만 작성했고, 
 
 `spawn_rock()` 함수에 다음 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 	...
 	# 바위 파편
 	rock.exploded.connect(self._on_rock_exploded)
@@ -263,7 +263,7 @@ exploded.emit() 부분은 우선 시그널을 보내는 코드만 작성했고, 
 
 그 후 방금 작성한 `_on_rock_exploded()` 시그널 함수를 작성해준다.
 
-```bash
+```bash title="Bash"
 func _on_rock_exploded(size, radius, pos, vel):
 	if size <= 1:
 		return

@@ -2,7 +2,7 @@
 created: '2022-10-14'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def isNStraightHand(self, hand: List[int], groupSize: int) -> bool:
         # 그룹은 1씩 차이

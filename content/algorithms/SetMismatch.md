@@ -2,7 +2,7 @@
 created: '2022-06-06'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findErrorNums(self, nums: List[int]) -> List[int]:
         sets = set([])

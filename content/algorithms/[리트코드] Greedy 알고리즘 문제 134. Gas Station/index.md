@@ -33,7 +33,7 @@ created: '2022-03-28'
   - cost와 gas를 따져서 가장 적게 이득 보는 station을 찾음.
   - 그곳을 가장 마지막에 들러야 함
 
-```python
+```python title="Python"
 class Solution:
     def canCompleteCircuit(self, gas: List[int], cost: List[int]) -> int:
         minCurr = gas[0]-cost[0]  # 이익이 젤 작은 누적 값 저장

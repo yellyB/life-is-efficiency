@@ -9,7 +9,7 @@ created: '2022-02-15'
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 var reverseString = function (s) {
   let l = 0,
     r = s.length - 1;
@@ -25,7 +25,7 @@ var reverseString = function (s) {
 
 &lt;Python>
 
-```python
+```python title="Python"
 class Solution:
     def reverseString(self, s: List[str]) -> None:
         l, r = 0, len(s)-1
@@ -49,7 +49,7 @@ ex. "this is an apple" -> "this is an apple"
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 var reverseWords = function (s) {
   let answer = "";
   let word = "";
@@ -69,7 +69,7 @@ var reverseWords = function (s) {
 
 &lt;Python>
 
-```python
+```python title="Python"
 class Solution:
     def reverseWords(self, s: str) -> str:
         def reverse(str):
@@ -114,7 +114,7 @@ class Solution:
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 var middleNode = function (head) {
   let slow = head;
   let fast = head;
@@ -128,7 +128,7 @@ var middleNode = function (head) {
 
 &lt;Python>
 
-```python
+```python title="Python"
 class Solution:
     def middleNode(self, head: Optional[ListNode]) -> Optional[ListNode]:
         arr = [head]
@@ -153,7 +153,7 @@ fast는 slow노드보다 두배 빨리 탐색해서 fast가 끝에 다다랐을 
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 var removeNthFromEnd = function (head, n) {
   let slow = head;
   let fast = head;
@@ -173,7 +173,7 @@ var removeNthFromEnd = function (head, n) {
 
 &lt;Python>
 
-```python
+```python title="Python"
 class Solution:
     def removeNthFromEnd(self, head: Optional[ListNode], n: int) -> Optional[ListNode]:
         fast = slow = head

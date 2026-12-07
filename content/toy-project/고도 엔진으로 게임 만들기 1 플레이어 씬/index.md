@@ -101,7 +101,7 @@ AnimatedSprite2D에는 SpriteFrames 이라는 리소스가 필요하다.
 
 스크립트 파일에서 변수 앞에 @export 어노테이션을 붙이면 \[인스펙터\] 창에 속성이 추가되고 다른 기본 속성처럼 조절할 수 있게 된다.
 
-```bash
+```bash title="Bash"
 extends Area2D
 
 @export var speed = 350
@@ -119,7 +119,7 @@ extends Area2D
 
 또 clamp()라는 함수로 플레이어의 위치를 화면 밖으로 벗어나지 못하게 해 줄 수도 있다.
 
-```bash
+```bash title="Bash"
 func _process(delta):
 	#1. 키보드 입력, 2. 방향으로 이동. 3. 애니메이션 재생
 	velocity = Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
@@ -148,7 +148,7 @@ func _process(delta):
 
 좌우 뒤집기는 \[인스펙터\]의 flip\_h에서 직접 토글 해볼 수도 있다.
 
-```bash
+```bash title="Bash"
 	# 어떤 애니메이션 보여줄 지 결
 	if velocity.length() > 0:
 		$AnimatedSprite2D.animation = "run"
@@ -171,7 +171,7 @@ set\_process() 함수로 고도에 프레임 호출 시작/중지를 알릴 수 
 
 인자로 true/false 를 전달해 시작과 종료를 할 수 있도록 코드를 작성한다.
 
-```bash
+```bash title="Bash"
 func start():
 	set_process(true)
 	position = screensize / 2
@@ -190,7 +190,7 @@ func die():
 
 스크립트의 윗부분에 시그널을 추가해 준다.
 
-```csharp
+```csharp title="C#"
 signal pickup ## 동전에 닿았을 때 보낼 시그널
 signal hurt ## 장애물에 닿았을 때 보낼 시그널
 ```
@@ -207,7 +207,7 @@ signal hurt ## 장애물에 닿았을 때 보낼 시그널
 
 이러면 스크립트 하단에 \_on\_area\_entered()가 자동으로 추가된다.
 
-```bash
+```bash title="Bash"
 func _on_area_entered(area):
 	if area.is_in_group("coins"):
 		area.pickup()

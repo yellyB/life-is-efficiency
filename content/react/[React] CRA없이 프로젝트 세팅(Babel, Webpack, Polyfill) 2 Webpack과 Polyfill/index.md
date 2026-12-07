@@ -13,7 +13,7 @@ Babel세팅에 이어서 Webpack과 Polyfill을 세팅해주자.
 
 아래 명령어를 사용하여 웹팩을 설치해준다.
 
-```bash
+```bash title="Bash"
 npm install --save-dev webpack webpack-cli
 ```
 
@@ -27,7 +27,7 @@ npm install --save-dev webpack webpack-cli
 
 웹팩이 모듈을 번들링 할 때 Babel을 사용하여 ES6이상의 코드를 ES5로 트랜스파일링하도록 babel-loader를 설치해준다.
 
-```bash
+```bash title="Bash"
 npm install --save-dev babel-loader
 ```
 
@@ -43,7 +43,7 @@ Webpack이 실행될 때 설정 파일을 참조할 수 있도록 설정 파일�
 
 &lt;webpack.config.js>
 
-```javascript
+```javascript title="JavaScript"
 const path = require("path");
 
 module.exports = {
@@ -82,7 +82,7 @@ module.exports = {
 
 이제 루트 디렉터리에 index.html 파일을 만들고 bundle파일을 불러와서 실행하면 된다.
 
-```html
+```html title="HTML"
 <!DOCTYPE html>
 <html>
   <body>
@@ -99,7 +99,7 @@ module.exports = {
 
 ES5에 대체할 기능이 없는 Promise 같은 코드를 실행할 수 있도록 해주기 위해 Polyfill을 설치해준다.
 
-```bash
+```bash title="Bash"
 npm install @babel/polyfill
 ```
 

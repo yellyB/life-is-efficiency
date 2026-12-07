@@ -2,7 +2,7 @@
 created: '2021-07-11'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def permute(self, nums: List[int]) -> List[List[int]]:
         answer = []

@@ -31,7 +31,7 @@ plant 하는 날짜는 각 씨앗들끼리 겹칠 수 없기 때문에 plant 하
 
 -> bloomDay에는 현재 씨앗까지 누적된 plantDay와 현재 씨앗의 growTime을 더해서 이 값을 이전의 bloomDay와 비교하여 max값을 경신해준다.
 
-```python
+```python title="Python"
 class Solution:
     def earliestFullBloom(self, plantTime: List[int], growTime: List[int]) -> int:
         pair = []

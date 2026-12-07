@@ -2,7 +2,7 @@
 created: '2021-10-14'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countKDifference(self, nums: List[int], k: int) -> int:
         answer = 0

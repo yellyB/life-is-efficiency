@@ -80,7 +80,7 @@ Vite + Rollup 환경의 빌드 흐름은 다음과 같다.
 2.  Rollup이 번들링
 3.  build.target 값에 맞춰 빌드 문법이 결정
 
-```python
+```python title="Python"
 // vite.config.ts
 import { defineConfig } from 'vite';
 
@@ -96,7 +96,7 @@ export default defineConfig({
 
 \* 다운레벨링?
 
-```typescript
+```typescript title="TypeScript"
 // 원본 (ES2015 문법)
 const add = (a: number, b: number) => a + b;
 
@@ -143,7 +143,7 @@ Vite가 esbuild로 TypeScript 문법을 제거만 할 뿐, 타입 정보를 전�
 
 > npm i -D vite-plugin-checker
 
-```typescript
+```typescript title="TypeScript"
 // vite.config.ts
 import checker from 'vite-plugin-checker';
 

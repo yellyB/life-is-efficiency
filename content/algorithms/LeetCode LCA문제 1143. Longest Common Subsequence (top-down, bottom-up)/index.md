@@ -15,7 +15,7 @@ created: '2022-06-01'
 
 &lt;top-down>
 
-```python
+```python title="Python"
 class Solution:
     def longestCommonSubsequence(self, text1: str, text2: str) -> int:
         memo = {}
@@ -36,7 +36,7 @@ class Solution:
 
 &lt;bottom-up>
 
-```python
+```python title="Python"
 class Solution:
     def longestCommonSubsequence(self, text1: str, text2: str) -> int:
         n, m = len(text1), len(text2)

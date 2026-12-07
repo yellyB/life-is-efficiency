@@ -2,7 +2,7 @@
 created: '2021-07-04'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maximumWealth(self, accounts: List[List[int]]) -> int:
         maxSum = 0

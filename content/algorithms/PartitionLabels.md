@@ -2,7 +2,7 @@
 created: '2021-12-31'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def partitionLabels(self, s: str) -> List[int]:
         lastIdx = {}

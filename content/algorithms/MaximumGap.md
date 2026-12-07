@@ -2,7 +2,7 @@
 created: '2022-03-26'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maximumGap(self, nums: List[int]) -> int:
         maxGap = 0

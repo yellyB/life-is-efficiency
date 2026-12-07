@@ -2,7 +2,7 @@
 created: '2022-10-10'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def pancakeSort(self, arr: List[int]) -> List[int]:
         '''

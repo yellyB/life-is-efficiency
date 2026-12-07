@@ -19,7 +19,7 @@ created: '2021-04-17'
 
 50개의 log를 보고 비밀번호를 찾는 문제이다.
 
-```python
+```python title="Python"
 f = open("keylog.txt", 'r')
 lines = f.readlines()
 

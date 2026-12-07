@@ -2,7 +2,7 @@
 created: '2021-11-20'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def hammingWeight(self, n: int) -> int:
         ans = 0
@@ -14,7 +14,7 @@ class Solution:
     # c++로도 함
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number} n - a positive integer
  * @return {number}
@@ -29,7 +29,7 @@ var hammingWeight = function(n) {
 };
 ```
 
-```cpp
+```cpp title="C++"
 class Solution {
 public:
     int hammingWeight(uint32_t n) {

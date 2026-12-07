@@ -2,7 +2,7 @@
 created: '2021-10-13'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def longestCommonPrefix(self, strs: List[str]) -> str:
         prefix=''

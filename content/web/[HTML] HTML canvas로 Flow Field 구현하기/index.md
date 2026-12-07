@@ -35,7 +35,7 @@ cellSize가 20이면 가로세로 20픽셀인 정사각형의 그리드가 그�
 
 가로 세로로 변화로운 움직임을 위해 row와 col에 sin, cos함수를 이용해서 flowField에 angle이라는 값을 하나하나 넣어준다.
 
-```javascript
+```javascript title="JavaScript"
 // FlowField의 그리드 설정
   generateFlowField() {
     this.rows = Math.floor(this.canvas.height / this.cellSize);
@@ -71,7 +71,7 @@ cellSize가 20이면 가로세로 20픽셀인 정사각형의 그리드가 그�
 
 1~3 과정을 반복한다. 그럼 선이 그려질 궤적 값이 결정된다.
 
-```javascript
+```javascript title="JavaScript"
     let currRowIndex = Math.floor(this.pos.y / this.cellSize);
     let currColIndex = Math.floor(this.pos.x / this.cellSize);
 
@@ -87,7 +87,7 @@ cellSize가 20이면 가로세로 20픽셀인 정사각형의 그리드가 그�
 
 draw() 메서드로 궤적 정보 대로 선을 그려준다.
 
-```javascript
+```javascript title="JavaScript"
   draw(ctx) {
     ctx.beginPath();
     ctx.moveTo(this.trajectories[0].x, this.trajectories[0].y);

@@ -65,7 +65,7 @@ created: '2024-09-14'
 
 1편에서 마지막에 시그널을 만들면서 플레이어가 동전에 닿았을 때의 시그널을 `pickup`으로 만들었는데, 지금 스크립트에 시그널을 써주자.
 
-```bash
+```bash title="Bash"
 extends Area2D
 
 var screensize = Vector2.ZERO
@@ -141,7 +141,7 @@ func pickup():
 
 `Main` 노드에 \[새 스크립트\]로 스크립트를 추가해 다음과 같이 코드를 작성한다.
 
-```bash
+```bash title="Bash"
 extends Node
 
 @export var coin_scene : PackedScene
@@ -168,7 +168,7 @@ var playing = false
 
 다음과 같은 코드를 스크립트에 이어서 작성해준다.
 
-```bash
+```bash title="Bash"
 func _ready():
 	screensize = get_viewport().get_visible_rect().size
 	$Player.screensize = screensize
@@ -179,7 +179,7 @@ func _ready():
 
 새 게임을 시작할 수 있게 모든 변수를 초기화 해주는 `new_game()` 함수를 작성한다.
 
-```bash
+```bash title="Bash"
 func new_game():
 	playing = true
 	level = 1
@@ -199,7 +199,7 @@ func new_game():
 
 이번엔 (3)의 `new_game()` 마지막에 추가한 `spawn_coins()` 함수를 작성해주자.
 
-```bash
+```bash title="Bash"
 func spawn_coins():
 	for i in level + 4:
 		var coin = coin_scene.instantiate()
@@ -248,7 +248,7 @@ func spawn_coins():
 
 남은 코인이 없다면 다음 레벨로 올라간다.
 
-```bash
+```bash title="Bash"
 func _process(delta):
 	if playing and get_tree().get_nodes_in_group("coins").size() == 0:
 		level += 1

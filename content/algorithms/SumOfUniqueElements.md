@@ -2,7 +2,7 @@
 created: '2021-10-07'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def sumOfUnique(self, nums: List[int]) -> int:
         inNums = []  # 나왔던 숫자 저장

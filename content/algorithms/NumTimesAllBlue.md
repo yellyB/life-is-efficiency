@@ -2,7 +2,7 @@
 created: '2021-11-07'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def numTimesAllBlue(self, light: List[int]) -> int:
         maxBulb = 0

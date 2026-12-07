@@ -2,7 +2,7 @@
 created: '2023-01-18'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def makeConnected(self, n: int, connections: List[List[int]]) -> int:
         def dfs(i):

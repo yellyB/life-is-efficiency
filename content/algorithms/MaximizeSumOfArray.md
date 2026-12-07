@@ -2,7 +2,7 @@
 created: '2021-08-11'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def largestSumAfterKNegations(self, nums: List[int], k: int) -> int:
         # 음수 파트, 양수 파트 나눠서 진행할거임

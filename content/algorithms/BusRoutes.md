@@ -2,7 +2,7 @@
 created: '2022-05-28'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def numBusesToDestination(self, routes: List[List[int]], source: int, target: int) -> int:
         # 1. 버스별로 지나가는 정류장 저장

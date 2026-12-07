@@ -2,7 +2,7 @@
 created: '2022-01-03'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findAndReplacePattern(self, words: List[str], pattern: str) -> List[str]:
         # 문자를 문자형태숫자로 바꿔서 패턴 저장

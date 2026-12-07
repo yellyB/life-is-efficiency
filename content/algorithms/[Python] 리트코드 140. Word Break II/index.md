@@ -9,7 +9,7 @@ created: '2022-01-10'
 
 ![](./1.png)
 
-```python
+```python title="Python"
 class Solution:
     def wordBreak(self, s: str, wordDict: List[str]) -> List[str]:
         def isInDict(start, words):

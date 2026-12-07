@@ -2,7 +2,7 @@
 created: '2021-11-15'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def matrixReshape(self, mat: List[List[int]], r: int, c: int) -> List[List[int]]:
         # 행,열 안맞으면 원래꺼 리턴
@@ -18,7 +18,7 @@ class Solution:
         return newMat
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[][]} mat
  * @param {number} r

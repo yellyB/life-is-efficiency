@@ -2,7 +2,7 @@
 created: '2022-03-04'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def arraySign(self, nums: List[int]) -> int:
         flag = 1

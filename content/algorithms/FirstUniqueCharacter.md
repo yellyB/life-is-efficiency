@@ -2,7 +2,7 @@
 created: '2021-07-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def firstUniqChar(self, s: str) -> int:
         for i in range(len(s)):

@@ -2,7 +2,7 @@
 created: '2021-09-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def canJump(self, nums: List[int]) -> bool:
         maxIdx = 0

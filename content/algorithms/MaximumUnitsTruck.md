@@ -2,7 +2,7 @@
 created: '2021-10-15'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maximumUnits(self, boxTypes: List[List[int]], truckSize: int) -> int:
         cnt = 0

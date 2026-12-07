@@ -2,7 +2,7 @@
 created: '2022-08-16'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minFlipsMonoIncr(self, s: str) -> int:
         # flip이 필요한 순간: 0나오다 1나오다 다시 0이 나오는 순간

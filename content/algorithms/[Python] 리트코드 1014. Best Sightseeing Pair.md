@@ -25,7 +25,7 @@ values의 임의의 위치를 i라고 할 때 values\[ : i+1\]중 values\[i\] + 
        => \[j\]-j가 갱신될 때에만 \[i\]+i와의 계산 값을 갱신해주자
             \* 그래야 \[i\]+i가 이 턴 전에서의 최대 값일 테니까
 
-```python
+```python title="Python"
 class Solution:
     def maxScoreSightseeingPair(self, values: List[int]) -> int:
         vali = values[0]

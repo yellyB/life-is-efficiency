@@ -36,7 +36,7 @@ created: '2021-12-26'
 
 함수 이름은 함수 몸체 내부에서만 유효하다.
 
-```javascript
+```javascript title="JavaScript"
 function foo() { console.log('foo'); }
 foo();
 ```

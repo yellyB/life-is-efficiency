@@ -2,7 +2,7 @@
 created: '2022-03-04'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def largestPerimeter(self, nums: List[int]) -> int:
         sort = sorted(nums, reverse = True)

@@ -2,7 +2,7 @@
 created: '2023-01-20'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def removeStones(self, stones: List[List[int]]) -> int:
         def dfs(idx, cnts):

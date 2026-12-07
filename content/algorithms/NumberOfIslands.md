@@ -2,7 +2,7 @@
 created: '2021-11-05'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def numIslands(self, grid: List[List[str]]) -> int:
         rowLen = len(grid)
@@ -29,7 +29,7 @@ class Solution:
         return cnt
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {character[][]} grid
  * @return {number}

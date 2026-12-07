@@ -2,7 +2,7 @@
 created: '2021-09-10'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def canCross(self, stones: List[int]) -> bool:
         canJumpIdxs = {}  # n번째 돌에서 뛸 수 있는 인덱스들 저장

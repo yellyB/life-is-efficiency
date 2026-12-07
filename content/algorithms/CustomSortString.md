@@ -2,7 +2,7 @@
 created: '2022-03-13'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def customSortString(self, order: str, s: str) -> str:
         ordered = []

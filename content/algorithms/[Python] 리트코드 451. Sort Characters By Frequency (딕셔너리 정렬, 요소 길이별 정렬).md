@@ -43,7 +43,7 @@ sorted(str, key=len)  이 코드로 요소들을 길이별로 정렬할 수 있�
 
 \==코드==
 
-```python
+```python title="Python"
 class Solution:
     def frequencySort(self, str: str) -> str:
         sList = list(str)

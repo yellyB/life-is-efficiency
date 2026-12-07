@@ -2,7 +2,7 @@
 created: '2022-09-13'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minimumSum(self, oldNum: int) -> int:
         # 결과가 min이려면 일단 1. 두개로 쪼개서 더해야하고  2. 큰수 2개는 일의자리, 작은수 2개는 십의자리 와야함

@@ -2,7 +2,7 @@
 created: '2021-11-07'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def dailyTemperatures(self, temperatures: List[int]) -> List[int]:
         # 오늘 온도가 어제보다 크면 저장 안할거니까

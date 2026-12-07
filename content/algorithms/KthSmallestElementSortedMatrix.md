@@ -2,7 +2,7 @@
 created: '2022-09-08'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def kthSmallest(self, matrix: List[List[int]], k: int) -> int:
         # 각 배열이 오름차순이라 바이너리 서치 사용 가능

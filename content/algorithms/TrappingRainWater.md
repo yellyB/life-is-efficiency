@@ -2,7 +2,7 @@
 created: '2021-10-28'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def trap(self, height: List[int]) -> int:
         if len(height) <= 2: return 0

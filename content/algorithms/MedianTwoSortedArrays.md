@@ -2,7 +2,7 @@
 created: '2021-12-03'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findMedianSortedArrays(self, nums1: List[int], nums2: List[int]) -> float:
         nums1.extend(nums2)

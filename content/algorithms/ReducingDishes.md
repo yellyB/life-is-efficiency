@@ -2,7 +2,7 @@
 created: '2021-06-19'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxSatisfaction(self, satisfaction: List[int]) -> int:
         # 5,3,0,-1,-2,-3 일 때
@@ -29,7 +29,7 @@ class Solution:
         return max(result)
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} satisfaction
  * @return {number}

@@ -2,7 +2,7 @@
 created: '2022-02-28'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def searchRange(self, nums: List[int], target: int) -> List[int]:
         def binarySearch(nums, x):

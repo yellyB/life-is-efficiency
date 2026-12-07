@@ -11,13 +11,13 @@ screen wrap 기능을 넣을 것이다.
 
 스크립트 상단에 다음 코드를 추가하고
 
-```bash
+```bash title="Bash"
 var screensize = Vector2.ZERO
 ```
 
 `_ready()` 에 다음 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 screensize = get_viewport_rect().size  # 화면 크기
 ```
 
@@ -25,7 +25,7 @@ screensize = get_viewport_rect().size  # 화면 크기
 
 다음과 같은 코드로 플레이어를 이동시키면 된다고 생각할 수 있지만
 
-```bash
+```bash title="Bash"
 func _physics_process(delta):
 	...
 	if position.x > screensize.x:
@@ -59,7 +59,7 @@ RigidBody2D는 position을 자주 변경해서는 안된다는 것이고, 직접
 
 이를 통해 아래 코드로 wrap-around(휘감기) 효과를 구현할 수 있다.
 
-```bash
+```bash title="Bash"
 func _integrate_forces(physics_state):
 	var xform = physics_state.transform
 
@@ -102,7 +102,7 @@ func _integrate_forces(physics_state):
 
 스크립트를 추가해서 다음 코드를 작성한다.
 
-```bash
+```bash title="Bash"
 extends Area2D
 
 @export var speed = 1000
@@ -141,7 +141,7 @@ Player 의 자식으로 Marker2D 노드를 추가하고 `Muzzle` 로 이름을 �
 
 `Player` 스크립트 상단에 다음 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 @export var bullet_scene : PackedScene
 @export var fire_rate = 0.25
 
@@ -154,13 +154,13 @@ var can_shoot = true
 
 총알 발사 쿨타임 구현을 위해 `_ready()`에 다음 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 $GunColldown.wait_time = fire_rate
 ```
 
 총알 생성을 위한 함수를 추가한다.
 
-```bash
+```bash title="Bash"
 func shoot():
 	if state == INVULERABLE: return
 
@@ -178,7 +178,7 @@ func shoot():
 
 `shoot()` 함수 호출을 위해 `get_input()`에 다음 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 func get_input():
 	...
 	if Input.is_action_pressed("shoot") and can_shoot:
@@ -187,7 +187,7 @@ func get_input():
 
 마지막으로 총을 쏠 수 있게 `GunCooldown`의 **timeout** 시그널을 연결해 준다.
 
-```bash
+```bash title="Bash"
 func _on_gun_colldown_timeout():
 	can_shoot = true
 ```

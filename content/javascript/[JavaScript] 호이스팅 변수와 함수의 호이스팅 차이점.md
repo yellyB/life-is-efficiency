@@ -7,7 +7,7 @@ created: '2021-12-14'
 
 호이스팅은 코드를 실행하기 전 선언한 변수가 해당 스코프 최상단으로 끌어올려져 실행되는 것을 말한다.
 
-```javascript
+```javascript title="JavaScript"
   function getData() {
     console.log(greeting);
     var greeting = 'hi';
@@ -19,7 +19,7 @@ created: '2021-12-14'
 
 greeting변수가 console.log 아래에 선언되어있기 때문에 에러가 날 것이라 예상할 수 있지만 var로 선언한 greeting이 최상단으로 끌어올려져
 
-```javascript
+```javascript title="JavaScript"
     var greeting;
     console.log(greeting);  // undefined
     greeting = 'hi';
@@ -33,7 +33,7 @@ greeting변수가 console.log 아래에 선언되어있기 때문에 에러가 �
 
 그렇다면 함수 선언의 경우엔 어떨까?
 
-```javascript
+```javascript title="JavaScript"
   console.log(func);
   function func() {}
 ```
@@ -50,7 +50,7 @@ greeting변수가 console.log 아래에 선언되어있기 때문에 에러가 �
 
 [JavaScript 익명 함수, 화살표 함수에 대해(함수 선언식과 함수 표현식)](https://bomoto.tistory.com/84)
 
-```javascript
+```javascript title="JavaScript"
   function func1() {}  // 함수 선언식
   var func2 = function () {};  // 함수 표현식 (익명함수)
   var func3 = function func4() {};  // 함수 표현식 (기명함수)

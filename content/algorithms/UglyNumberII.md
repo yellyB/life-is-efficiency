@@ -2,7 +2,7 @@
 created: '2021-10-29'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def nthUglyNumber(self, n: int) -> int:
         fac2, fac3, fac5 = 0, 0, 0

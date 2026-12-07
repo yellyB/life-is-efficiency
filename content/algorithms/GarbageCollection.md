@@ -2,7 +2,7 @@
 created: '2023-02-12'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def garbageCollection(self, garbage: List[str], travel: List[int]) -> int:
         def calculate(garbageType, value):

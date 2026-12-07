@@ -2,7 +2,7 @@
 created: '2022-08-17'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minCost(self, colors: str, neededTime: List[int]) -> int:
         ans = 0

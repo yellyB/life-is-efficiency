@@ -2,7 +2,7 @@
 created: '2022-07-25'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def checkArithmeticSubarrays(self, nums: List[int], l: List[int], r: List[int]) -> List[bool]:
         def isArithmetic(arr):

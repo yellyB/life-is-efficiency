@@ -2,7 +2,7 @@
 created: '2022-03-16'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def numSubarrayProductLessThanK(self, nums: List[int], k: int) -> int:
         start = 0

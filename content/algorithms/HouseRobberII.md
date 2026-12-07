@@ -2,7 +2,7 @@
 created: '2021-10-20'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def rob(self, nums: List[int]) -> int:
 
@@ -17,7 +17,7 @@ class Solution:
         return max(doRob(nums[0:length - 1]), doRob(nums[1:length]))
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} nums
  * @return {number}

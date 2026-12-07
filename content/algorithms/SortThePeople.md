@@ -2,7 +2,7 @@
 created: '2023-02-20'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def sortPeople(self, names: List[str], heights: List[int]) -> List[str]:
         pair = []

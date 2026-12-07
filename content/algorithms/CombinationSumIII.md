@@ -2,7 +2,7 @@
 created: '2021-08-27'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def combinationSum3(self, k: int, n: int) -> List[List[int]]:
         targetLen = k  # 3

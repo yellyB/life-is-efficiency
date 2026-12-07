@@ -3,7 +3,7 @@ title: "[CSS] css로 마우스 클릭 이벤트 막기"
 created: '2023-01-27'
 ---
 
-```css
+```css title="CSS"
   tr > td:nth-child(2) {
     pointer-events: none;  // 이벤트 막음
     span {

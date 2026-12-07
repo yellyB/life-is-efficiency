@@ -2,7 +2,7 @@
 created: '2023-02-23'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def deleteGreatestValue(self, grid: List[List[int]]) -> int:
         res = 0

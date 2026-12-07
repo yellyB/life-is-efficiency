@@ -2,7 +2,7 @@
 created: '2022-05-27'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def nearestExit(self, maze: List[List[str]], entrance: List[int]) -> int:
         # 다익스트라

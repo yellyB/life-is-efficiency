@@ -2,7 +2,7 @@
 created: '2021-10-14'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def finalValueAfterOperations(self, operations: List[str]) -> int:
         answer = 0

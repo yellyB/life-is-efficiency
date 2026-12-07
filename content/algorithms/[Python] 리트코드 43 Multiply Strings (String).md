@@ -24,7 +24,7 @@ num1이 백의자리면 pow(3)=100, num2가 십의자리면 pow(2)=10이라서 1
 
 \==코드==
 
-```python
+```python title="Python"
 class Solution:
     def pow(self, n):
         result = 1

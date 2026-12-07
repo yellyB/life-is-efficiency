@@ -13,7 +13,7 @@ NCPC(Nordic Collegiate Programming Contest)문제
 
 처음에는 이중 반복문을 사용해서 리스트의 \[i+1\]을 \[i\]의 길이만큼 슬라이싱 해서 두 가지가 동일하다면 접두어로 판단하여 false를 리턴하는 방식을 사용했다.
 
-```python
+```python title="Python"
 def solution(phone_book):
     answer = True
     phone_book.sort()
@@ -34,7 +34,7 @@ def solution(phone_book):
 
 그리고 리스트 len-1만큼 반복문을 실행하고 find()를 사용해 \[i+1\] 요소에 \[i\]의 위치가 0이라면 접두어로 판단하여 false를 리턴하였다.
 
-```python
+```python title="Python"
 def solution(phone_book):
     answer = True
     phone_book.sort()

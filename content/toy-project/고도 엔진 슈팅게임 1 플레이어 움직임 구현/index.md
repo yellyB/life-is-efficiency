@@ -101,7 +101,7 @@ CollisionShape2D 에서 Shape에서 히트박스를 생성해 플레이어 이�
 
 `Player` 에 스크립트를 추가해서 다음 코드를 작성한다.
 
-```bash
+```bash title="Bash"
 extends RigidBody2D
 
 enum {INIT, ALIVE, INVULERABLE, DEAD}
@@ -129,7 +129,7 @@ func change_state(new_state):
 
 다음 코드를 상단에 추가한다.
 
-```bash
+```bash title="Bash"
 @export var engine_power = 500
 @export var spin_power = 8000
 
@@ -153,7 +153,7 @@ rotation\_dir은 우주선이 돌고있는 방향을 나타내며 torque값(회�
 
 다음으로 입력을 감지해서 우주선을 이동시키는 코드를 작성한다.
 
-```bash
+```bash title="Bash"
 func _process(delta):
 	get_input()
 

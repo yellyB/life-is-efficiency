@@ -2,7 +2,7 @@
 created: '2021-11-21'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def reverseBits(self, n: int) -> int:
         ans = 0
@@ -23,7 +23,7 @@ class Solution:
     # 그니까 이건 슬라이드퍼즐같은거임
 ```
 
-```cpp
+```cpp title="C++"
 class Solution {
 public:
     uint32_t reverseBits(uint32_t n) {

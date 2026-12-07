@@ -2,7 +2,7 @@
 created: '2022-03-29'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minSwapsCouples(self, row: List[int]) -> int:
         # 내 짝의 조건:   1. 짝<홀, 2. 두개 1만 차이나야함

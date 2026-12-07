@@ -2,7 +2,7 @@
 created: '2021-12-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countSubstrings(self, s: str) -> int:
         def isPalindromic(word):

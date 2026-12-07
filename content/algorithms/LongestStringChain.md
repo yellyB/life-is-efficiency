@@ -2,7 +2,7 @@
 created: '2021-07-19'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def longestStrChain(self, words: List[str]) -> int:
         strDict = {}  # str : wordChain몇개?

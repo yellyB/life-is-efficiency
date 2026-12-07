@@ -2,7 +2,7 @@
 created: '2023-02-03'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findRedundantConnection(self, edges: List[List[int]]) -> List[int]:
         UF = list(range(len(edges)))

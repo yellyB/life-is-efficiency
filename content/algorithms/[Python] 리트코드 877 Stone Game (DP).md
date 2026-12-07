@@ -19,7 +19,7 @@ piles의 첫 번째를 piles\[i\]라고 하고 끝을 piles\[j\]라고 할 때 p
 
 1\. dp함수 하나로 처리
 
-```python
+```python title="Python"
 class Solution:
     def stoneGame(self, piles: List[int]) -> bool:
         result = {}
@@ -47,7 +47,7 @@ piles의 length는 500까지 있을 수 있기 때문에 i와 j값이 들어왔�
 
 2\. Alex와 Lee의 차례를 구분하여 함수 생성
 
-```python
+```python title="Python"
 class Solution:
     def stoneGame(self, piles: List[int]) -> bool:
         tempResult = {}

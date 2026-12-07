@@ -2,7 +2,7 @@
 created: '2022-03-30'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def topKFrequent(self, nums: List[int], k: int) -> List[int]:
         freq = {}
@@ -19,7 +19,7 @@ class Solution:
         return answer
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} nums
  * @param {number} k

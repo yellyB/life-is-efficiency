@@ -29,7 +29,7 @@ words의 문자열을 취해서 점수를 계산할지 말지 선택할 때에 �
 
 4\. 2에서 성공했다면 (words\[idx\]를 점수에 계산하는 것 / words\[idx+1\]을 점수에 계산하는 것) 둘 중 어느 게 이득인지 계산한다.
 
-```python
+```python title="Python"
 class Solution:
     def maxScoreWords(self, words: List[str], letters: List[str], score: List[int]) -> int:
         def dfs(idx, counter):

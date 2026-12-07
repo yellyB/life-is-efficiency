@@ -2,7 +2,7 @@
 created: '2021-11-09'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def sortedSquares(self, nums: List[int]) -> List[int]:
         left, right = 0, len(nums) - 1
@@ -21,7 +21,7 @@ class Solution:
         # 맨 앞, 맨 뒤 중 절대값이 젤 큰 수가 있을거임
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} nums
  * @return {number[]}

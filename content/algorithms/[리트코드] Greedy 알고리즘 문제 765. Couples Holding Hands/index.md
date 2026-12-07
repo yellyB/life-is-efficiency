@@ -29,7 +29,7 @@ created: '2022-03-29'
 
 내 옆의 요소는 이제 더 이상 확인할 일이 없기 때문에 굳이 나의 맞는 짝으로 바꿔줄 필요가 없기 때문이다.
 
-```python
+```python title="Python"
 class Solution:
     def minSwapsCouples(self, row: List[int]) -> int:
         # 올바른 짝 찾아주는 함수

@@ -2,7 +2,7 @@
 created: '2021-10-13'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def isPalindrome(self, x: int) -> bool:
         string = str (x)

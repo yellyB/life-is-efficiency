@@ -2,7 +2,7 @@
 created: '2021-11-16'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
         if len(s) != len(t): return False
@@ -20,7 +20,7 @@ class Solution:
         # 두 리스트가 다르다면 false
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {string} s
  * @param {string} t

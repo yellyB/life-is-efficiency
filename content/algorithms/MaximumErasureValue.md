@@ -2,7 +2,7 @@
 created: '2022-07-17'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maximumUniqueSubarray(self, nums: List[int]) -> int:
         # 슬라이딩 윈도우.

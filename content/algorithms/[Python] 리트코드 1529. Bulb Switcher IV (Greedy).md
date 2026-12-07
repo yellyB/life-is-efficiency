@@ -35,7 +35,7 @@ target과 같은 상태가 되었으니 종료한다.
 
 그러니 값이 반전될 때마다 리스트를 전부 업데이트할 필요 없이 현재 인덱스 뒤의 값이 무엇인지만 알고 있으면 된다.
 
-```python
+```python title="Python"
 class Solution:
     def minFlips(self, target: str) -> int:
         flipCnt = 0

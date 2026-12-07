@@ -2,7 +2,7 @@
 created: '2021-10-18'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxAreaOfIsland(self, grid: List[List[int]]) -> int:
         totalLandCnt = [0]  # 각 섬의 땅 갯수들
@@ -45,7 +45,7 @@ class Solution:
 # 처음 방문이면 카운트 +1 하고  다 확인했으면 최종 땅 면적에 저장
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[][]} grid
  * @return {number}

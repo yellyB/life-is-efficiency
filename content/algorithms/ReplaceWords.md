@@ -2,7 +2,7 @@
 created: '2021-12-01'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def replaceWords(self, dictionary: List[str], sentence: str) -> str:
 

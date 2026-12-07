@@ -13,7 +13,7 @@ created: '2022-02-07'
 
 [Nodemailer :: Nodemailer](https://nodemailer.com/about/)
 
-```javascript
+```javascript title="JavaScript"
   const nodemailer = require('nodemailer');
 
   const sendMail = async () => {

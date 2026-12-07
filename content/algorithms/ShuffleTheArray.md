@@ -2,7 +2,7 @@
 created: '2021-06-08'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def shuffle(self, nums: List[int], n: int) -> List[int]:
         answer = []

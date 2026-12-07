@@ -2,7 +2,7 @@
 created: '2021-08-20'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def findDisappearedNumbers(self, nums: List[int]) -> List[int]:
         length = len(nums)

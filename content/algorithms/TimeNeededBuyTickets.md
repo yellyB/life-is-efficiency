@@ -2,7 +2,7 @@
 created: '2021-12-07'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def timeRequiredToBuy(self, tickets: List[int], k: int) -> int:
         kthTicketCnt = tickets[k]  # k번째 사람이 사려는 티켓 수

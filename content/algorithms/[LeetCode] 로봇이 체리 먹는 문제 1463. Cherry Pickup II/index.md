@@ -69,7 +69,7 @@ bottom-up방식을 선택했는데 여기에는 로봇이 하나인 경우처럼
 
 로봇 1과 로봇 2의 시작 위치에는 어차피 같은 값이 저장되어 있으니 아무 곳이나 선택하면 된다.
 
-```python
+```python title="Python"
 class Solution:
     def cherryPickup(self, grid: List[List[int]]) -> int:
         m = len(grid)

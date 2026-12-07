@@ -2,7 +2,7 @@
 created: '2021-10-27'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxProfit(self, prices: List[int]) -> int:
         buy, buy1 = -prices[0], -prices[0]  # buy -> 맨 처음에는 일단 사야지 뭘 파니까 비용을 먼저 지불하기 때문에 무조건 마이너스다.

@@ -2,7 +2,7 @@
 created: '2021-12-03'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def pushDominoes(self, dominoes: str) -> str:
         def updateDominoes(start, end):

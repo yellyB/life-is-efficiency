@@ -2,7 +2,7 @@
 created: '2023-01-04'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def divisorSubstrings(self, num: int, k: int) -> int:
         cnt = 0

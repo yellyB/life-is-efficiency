@@ -33,7 +33,7 @@ i가 증가할 때마다 이 누적곱에 i를 곱해주고 answer에는 누적�
 
 앞부분과 뒷부분을 나눠서 계산해도 되지만 효율성을 위해 하나의 반복문으로 앞부분과 뒷부분을 계산하였다.
 
-```python
+```python title="Python"
 class Solution:
     def productExceptSelf(self, nums: List[int]) -> List[int]:
         n = len(nums)

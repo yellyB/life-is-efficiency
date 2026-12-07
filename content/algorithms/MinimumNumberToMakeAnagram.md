@@ -2,7 +2,7 @@
 created: '2021-12-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minSteps(self, s: str, t: str) -> int:
         freqT = [0] * 26

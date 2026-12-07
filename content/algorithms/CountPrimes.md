@@ -2,7 +2,7 @@
 created: '2021-07-08'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countPrimes(self, n: int) -> int:
         prime = [True] * n  # 일단 소수로 간주하고 전부 true저장

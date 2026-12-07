@@ -2,7 +2,7 @@
 created: '2021-11-26'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def regionsBySlashes(self, grid: List[str]) -> int:
         rowLen = len(grid)

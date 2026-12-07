@@ -2,7 +2,7 @@
 created: '2021-08-24'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxIncreaseKeepingSkyline(self, grid: List[List[int]]) -> int:
         cnt = 0

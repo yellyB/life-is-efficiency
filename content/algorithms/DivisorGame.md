@@ -2,7 +2,7 @@
 created: '2021-06-18'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def divisorGame(self, n: int) -> bool:
         result = [False] #헷갈리지않게 리스트를 1~n까지 구성하려고 0번째는 아무데이터나 넣음

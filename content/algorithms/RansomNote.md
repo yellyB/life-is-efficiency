@@ -2,7 +2,7 @@
 created: '2021-11-16'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def canConstruct(self, ransomNote: str, magazine: str) -> bool:
         checked = []

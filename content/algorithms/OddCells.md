@@ -2,7 +2,7 @@
 created: '2021-10-23'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def oddCells(self, m: int, n: int, indices: List[List[int]]) -> int:
         matrix = [[False] * n for i in range(m)]

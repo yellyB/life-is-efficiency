@@ -2,7 +2,7 @@
 created: '2021-12-21'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def mincostTickets(self, days: List[int], costs: List[int]) -> int:
         costOfDays = {0:0}  # 날짜:가격

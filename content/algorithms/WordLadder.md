@@ -2,7 +2,7 @@
 created: '2022-04-04'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def ladderLength(self, beginWord: str, endWord: str, wordList: List[str]) -> int:
         L = len(beginWord)
@@ -47,7 +47,7 @@ class Solution:
         # visited 만들어서 검사한애는 더 검사안하도록.
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {string} beginWord
  * @param {string} endWord

@@ -2,7 +2,7 @@
 created: '2023-01-30'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def smallestEquivalentString(self, s1: str, s2: str, baseStr: str) -> str:
         UF = {}  # key: 노드, value: 대표

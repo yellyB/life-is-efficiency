@@ -2,7 +2,7 @@
 created: '2021-08-23'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minFlips(self, target: str) -> int:
         flipCnt = 0

@@ -2,7 +2,7 @@
 created: '2021-11-01'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minimumTotal(self, triangle: List[List[int]]) -> int:
         for i in range(1, len(triangle)):

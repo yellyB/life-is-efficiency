@@ -13,7 +13,7 @@ Player에 AudioStreamPlayer 노드를 2개 추가하고 각각 LaserSound, Engin
 
 먼저 사격 사운드를 위해 `shoot()`에 다음 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 $LaserSound.play()
 ```
 
@@ -23,7 +23,7 @@ $LaserSound.play()
 
 `get_input()`에 EngineSound를 조건부로 재생하고 멈추는 코드를 추가한다.
 
-```bash
+```bash title="Bash"
 if Input.is_action_pressed("thrust"):
     thrust = transform.x * engine_power
     # 이후 코드를 추가한다.
@@ -35,7 +35,7 @@ else:
 
 플레이어 사망 시 엔진 사운드가 재생 중이라면 죽고 나서도 사운드가 계속 재생되고 있다. 때문에 `change_state()`의 DEAD 상태에도 사운드 멈춤을 추가한다.
 
-```bash
+```bash title="Bash"
 DEAD:
     $CollisionShape2D.set_deferred("disabled", true)
     $Sprite2D.hide()
@@ -120,7 +120,7 @@ CPUParticles2D 노드를 추가하고 Exhaust 로 이름을 바꾸겠다.
 
 player.gd 의 `get_input()` 함수에서 다음과 같이 emitting 옵션을 설정해 준다.
 
-```python
+```python title="Python"
 func get_input():
 	$Exhaust.emitting = false  # 추가
 	thrust = Vector2.ZERO

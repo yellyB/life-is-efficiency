@@ -2,7 +2,7 @@
 created: '2022-09-08'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def arrayRankTransform(self, arr: List[int]) -> List[int]:
         dic = {}

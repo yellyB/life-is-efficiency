@@ -2,7 +2,7 @@
 created: '2021-07-04'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def getMinSwaps(self, num: str, k: int) -> int:
         numList = list(num)

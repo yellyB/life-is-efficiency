@@ -2,7 +2,7 @@
 created: '2022-06-18'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def merge(self, intervals: List[List[int]]) -> List[List[int]]:
         intervals.sort(key=lambda x:x[0])  # 1. [0]으로 정렬하고

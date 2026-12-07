@@ -2,7 +2,7 @@
 created: '2021-10-15'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def diStringMatch(self, s: str) -> List[int]:
         answer = []

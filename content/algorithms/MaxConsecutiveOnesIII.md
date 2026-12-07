@@ -2,7 +2,7 @@
 created: '2023-01-13'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def longestOnes(self, nums: List[int], k: int) -> int:
         maxLen = 0

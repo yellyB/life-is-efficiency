@@ -2,7 +2,7 @@
 created: '2021-10-15'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def uniqueMorseRepresentations(self, words: List[str]) -> int:
         # 이중 for문으로 글자 하나에 대응하는 모스 부호를 찾아서 합침(단어를=>모스부호)

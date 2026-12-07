@@ -2,7 +2,7 @@
 created: '2021-07-09'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def parseBoolExpr(self, expression: str) -> bool:
         operatorList = ['!', '&', '|']

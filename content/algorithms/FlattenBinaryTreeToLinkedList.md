@@ -2,7 +2,7 @@
 created: '2022-04-06'
 ---
 
-```python
+```python title="Python"
 # Definition for a binary tree node.
 # class TreeNode:
 #     def __init__(self, val=0, left=None, right=None):
@@ -33,7 +33,7 @@ class Solution:
             root = root.right  # 5. 모든거 right에 붙였으니 다음 right 를 탐색 ㄱㄱ
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * Definition for a binary tree node.
  * function TreeNode(val, left, right) {

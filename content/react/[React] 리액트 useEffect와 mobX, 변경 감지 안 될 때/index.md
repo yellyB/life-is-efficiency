@@ -21,7 +21,7 @@ created: '2021-03-30'
 
 store.tsx
 
-```javascript
+```javascript title="JavaScript"
  //메인메뉴
   @observable mainMenus: IMainMenus[] = [];
 
@@ -31,7 +31,7 @@ store.tsx
 
 FavIcon.tsx
 
-```javascript
+```javascript title="JavaScript"
 const { favMenus } = store;
 
 //true, false값에 따라 노란별 아이콘, 회색별 아이콘 구분
@@ -63,7 +63,7 @@ useEffect를 사용할 때 favMenus가 변경되면 이벤트가 일어나도록
 
 FavIcon.tsx
 
-```javascript
+```javascript title="JavaScript"
  React.useEffect(() => {
     setIsFavorite(_.some(favMenus, ['subMenuCode', subMenuCode]));
   }, [favMenus.length]);

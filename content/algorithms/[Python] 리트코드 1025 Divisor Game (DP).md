@@ -19,7 +19,7 @@ n-x를 한 숫자가 다음 턴의 새로운 n이 된다.
 
 result 리스트를 만들어서 result\[1\]~result\[n\]까지 Alice가 이길 수 있다면 True를 저장할 것이다.
 
-```python
+```python title="Python"
 class Solution:
     def divisorGame(self, n: int) -> bool:
         result = [False] #헷갈리지않게 리스트를 1~n까지 구성하려고 0번째는 아무데이터나 넣음

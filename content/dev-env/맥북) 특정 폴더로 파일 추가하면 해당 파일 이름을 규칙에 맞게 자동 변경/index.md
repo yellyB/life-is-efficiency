@@ -65,7 +65,7 @@ created: '2025-05-08'
 
 아래는 **파일 이름을 현재 날짜로 변경**하는 스크립트이다.
 
-```bash
+```bash title="Bash"
 on run {input, parameters}
   -- 오늘 날짜 가져오기 (형식: yymmdd)
   set currentDate to do shell script "date +'%y%m%d'"

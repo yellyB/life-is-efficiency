@@ -51,7 +51,7 @@ ex2)
 
 그리고 매 회마다 plus값을 nums에 저장해주고 max(nums)를 return 해준다.
 
-```python
+```python title="Python"
 class Solution:
     def getMaxLen(self, nums: List[int]) -> int:
         plus = 0

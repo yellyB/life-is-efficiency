@@ -2,7 +2,7 @@
 created: '2022-03-04'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def canMakeArithmeticProgression(self, arr: List[int]) -> bool:
         arr.sort()

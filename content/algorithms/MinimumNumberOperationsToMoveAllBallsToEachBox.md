@@ -2,7 +2,7 @@
 created: '2022-06-10'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minOperations(self, boxes: str) -> List[int]:
         n = len(boxes)

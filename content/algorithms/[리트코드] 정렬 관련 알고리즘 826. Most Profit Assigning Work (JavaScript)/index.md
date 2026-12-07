@@ -35,7 +35,7 @@ difficulty와 profit은 서로 관련 있는 데이터이기 때문에 정렬할
 
 정답에 추가해준 후 다음 노동자를 확인해준다.
 
-```javascript
+```javascript title="JavaScript"
 var maxProfitAssignment = function(difficulty, profit, worker) {
     let total = 0;
     const diffAndPro = [];

@@ -2,7 +2,7 @@
 created: '2021-07-11'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def wordPattern(self, pattern: str, s: str) -> bool:
         splitToSpace = s.split(' ')  # 단어를 쪼개서 리스트에

@@ -35,7 +35,7 @@ created: '2021-12-31'
 
 가장 마지막에 나오는 알파벳까지 포함해서 묶어 잘라야 하기 때문이다.
 
-```python
+```python title="Python"
 class Solution:
     def partitionLabels(self, s: str) -> List[int]:
         lastIdx = {}

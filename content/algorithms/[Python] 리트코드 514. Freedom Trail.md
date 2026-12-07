@@ -67,7 +67,7 @@ key가 마지막까지 돌았을 때 이 데이터에 저장된 최솟값을 반
 
 - 딕셔너리에 이미 저장된 값이 있다면 더 작은 값 저장
 
-```python
+```python title="Python"
 class Solution:
     def findRotateSteps(self, ring: str, key: str) -> int:
         lastIdxs = {0:0}  # (마지막선택위치 : 걸린 거리) 초기값 지정

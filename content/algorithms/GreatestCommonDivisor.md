@@ -2,7 +2,7 @@
 created: '2021-07-13'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def gcdOfStrings(self, str1: str, str2: str) -> str:
         def gcd(str1, str2):

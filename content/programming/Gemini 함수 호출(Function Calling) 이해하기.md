@@ -29,7 +29,7 @@ LLM은 원래 자유로운 텍스트를 생성한다. 하지만 JSON 등 구조�
 
 #### 1\. 함수 정의하기
 
-```python
+```python title="Python"
 # 제품 정보 조회
 get_product_info = FunctionDeclaration(
     name="get_product_info",
@@ -68,7 +68,7 @@ place_order = FunctionDeclaration(
 
 #### 2\. 도구 설정 및 채팅 초기화
 
-```python
+```python title="Python"
 # 도구 설정
 retail_tool = Tool(
     function_declarations=[
@@ -92,7 +92,7 @@ chat = client.chats.create(
 
 &lt;재고 확인하기 예제>
 
-```python
+```python title="Python"
 prompt = """
 Do you have the Pixel 9 in stock?
 """
@@ -103,7 +103,7 @@ response.function_calls[0]
 
 \-> response:
 
-```python
+```python title="Python"
 FunctionCall(
   args={
     'product_name': 'Pixel 9'
@@ -114,7 +114,7 @@ FunctionCall(
 
 이제 API 요청의 응답을 전달하여 최종 사용자를 위한 응답을 생성할 수 있다
 
-```python
+```python title="Python"
 response = chat.send_message(
     Part.from_function_response(
         name="get_product_info",
@@ -128,7 +128,7 @@ display(Markdown(response.text))
 
 → response:
 
-```python
+```python title="Python"
 Yes, we have the Pixel 9 in stock.
 ```
 
@@ -142,7 +142,7 @@ Yes, we have the Pixel 9 in stock.
 
 &lt;휴대폰 구매 가능 매장 문의 예제>
 
-```python
+```python title="Python"
 prompt = """
 What about the Pixel 9 Pro XL? Is there a store in
 Mountain View, CA that I can visit to try one out?
@@ -154,7 +154,7 @@ response.function_calls
 
 → response:
 
-```python
+```python title="Python"
 [FunctionCall(
    args={
      'product_name': 'Pixel 9 Pro XL'
@@ -171,7 +171,7 @@ response.function_calls
 
 사용자를 위한 응답 생성
 
-```python
+```python title="Python"
 response = chat.send_message(
     [
         Part.from_function_response(
@@ -193,7 +193,7 @@ display(Markdown(response.text))
 
 → response:
 
-```python
+```python title="Python"
 Yes, the Pixel 9 Pro XL is in stock. The store location in Mountain View, CA is 2000 N Shoreline Blvd.
 ```
 
@@ -207,7 +207,7 @@ Yes, the Pixel 9 Pro XL is in stock. The store location in Mountain View, CA is 
 
 #### 1\. 함수 구현
 
-```python
+```python title="Python"
 def get_location(
     amenity: str | None = None,
     street: str | None = None,
@@ -239,7 +239,7 @@ def get_location(
 
 #### 2\. 자연어 주소 → GPS 좌표 변환
 
-```python
+```python title="Python"
 prompt = """
 I want to get the coordinates for the following address:
 1600 Amphitheatre Pkwy, Mountain View, CA 94043

@@ -27,7 +27,7 @@ candidates에서 target숫자를 만들 수 있는 조합을 구하는 문제이
 
 \==코드==
 
-```python
+```python title="Python"
 class Solution:
     def combinationSum(self, candidates: List[int], target: int) -> List[List[int]]:
         answer = []

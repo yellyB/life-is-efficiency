@@ -2,7 +2,7 @@
 created: '2021-12-31'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def nthSuperUglyNumber(self, n: int, primes: List[int]) -> int:
         uglys = [1]  # 결과들을 저장할곳

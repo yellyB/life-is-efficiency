@@ -22,7 +22,7 @@ player6  3        1900
 
 브론즈일 경우 플레이 시간이 1000시간 이상이라면 티어를 \[심해\]로 가져오자.
 
-```sql
+```sql title="SQL"
 SELECT
 	userId AS 아이디, play_time AS 플레이시간,
 	CASE
@@ -48,7 +48,7 @@ player6    1900        심해
 
 표시할 데이터가 다른 테이블에 저장되어 있어서 그 값대로 select 해야 하는 경우라면 조인을 이용하면 된다.
 
-```sql
+```sql title="SQL"
 SELECT
 	u.userId AS 아이디, u.play_time AS 플레이시간,
 	CASE

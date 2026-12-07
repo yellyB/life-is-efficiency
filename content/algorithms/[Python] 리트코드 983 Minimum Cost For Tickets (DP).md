@@ -27,7 +27,7 @@ days에 365일 중에 어떤 날짜에 여행할지 저장되어있다.
 
 둘 중 더 적은 비용을 택해서 costOfDays에 저장하고 이 과정을 계속 반복한다.
 
-```python
+```python title="Python"
 class Solution:
     def mincostTickets(self, days: List[int], costs: List[int]) -> int:
         costOfDays = {0:0}  # 날짜:가격
@@ -56,7 +56,7 @@ class Solution:
 
 \==최종 코드==
 
-```python
+```python title="Python"
 class Solution:
     def mincostTickets(self, days: List[int], costs: List[int]) -> int:
         costOfDays = {0:0}  # 날짜:가격

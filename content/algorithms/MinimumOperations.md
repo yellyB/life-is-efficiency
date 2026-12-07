@@ -2,7 +2,7 @@
 created: '2022-09-11'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def minimumOperations(self, nums: List[int]) -> int:
         nums.sort()

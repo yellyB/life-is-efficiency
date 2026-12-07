@@ -2,7 +2,7 @@
 created: '2021-07-06'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxProductDifference(self, nums: List[int]) -> int:
         nums.sort(reverse=True)

@@ -2,7 +2,7 @@
 created: '2021-11-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def sumZero(self, n: int) -> List[int]:
         arr = []

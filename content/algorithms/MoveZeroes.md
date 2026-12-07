@@ -2,7 +2,7 @@
 created: '2021-11-10'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def moveZeroes(self, nums: List[int]) -> None:
         """
@@ -23,7 +23,7 @@ class Solution:
         # pointer에는 제일 처음 나오는 0을, i에는 그 0묶음 다음의 첫 양수를 가리키고 있어야함
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} nums
  * @return {void} Do not return anything, modify nums in-place instead.

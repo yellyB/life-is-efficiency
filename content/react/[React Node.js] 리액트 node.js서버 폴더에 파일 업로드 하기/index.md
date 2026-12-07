@@ -21,7 +21,7 @@ created: '2021-09-30'
 
 파일을 선택하면 그 정보를 state에 저장해준다.
 
-```javascript
+```javascript title="JavaScript"
  const [selectedFile, setSelectedFile] = React.useState<any>(null);  //업로드할 파일 정보
  const handleFileChange = (event: any) => {
     setSelectedFile(event.target.files[0]);
@@ -41,7 +41,7 @@ created: '2021-09-30'
 
 \- Axios를 사용해 api의 주소로 파일 정보가 담긴 formData를 보내준다.
 
-```javascript
+```javascript title="JavaScript"
 
  const [selectedFile, setSelectedFile] = React.useState<any>(null);  //업로드할 파일 정보
  const handleFileChange = (event: any) => {
@@ -82,7 +82,7 @@ multer라는 패키지를 사용할 것이기 때문에 설치를 해준다.
 
 upload.single은 파일을 하나 전송할 때 사용하고 파일을 여러 개 업로드하려면 다른 기능을 사용해야 한다.
 
-```javascript
+```javascript title="JavaScript"
 import express = require('express');
 require('dotenv').config();
 
@@ -104,7 +104,7 @@ export default router;
 
 아래처럼 설정하면 업로드했던 파일명 그대로 폴더에 저장된다.
 
-```javascript
+```javascript title="JavaScript"
 import express = require('express');
 require('dotenv').config();
 

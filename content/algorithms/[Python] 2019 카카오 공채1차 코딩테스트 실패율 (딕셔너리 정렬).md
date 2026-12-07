@@ -28,7 +28,7 @@ count()로 해당 스테이지에 머물러있는 유저 수를 구한다.
 
 \==코드==
 
-```python
+```python title="Python"
 def solution(N, stages):
     answer = []
     failRateDict = {}  # 스테이지:실패율
@@ -49,7 +49,7 @@ def solution(N, stages):
 
 \* 딕셔너리 정렬 방법 :
 
-```python
+```python title="Python"
 dict = {0: 'chicken', 1: 'apple', 2: 'bear', 3: 'fire'}
 a = sorted(dict.items(), key=lambda x: x[1], reverse=False)
 b = sorted(dict, key=lambda x: dict[x], reverse=False)

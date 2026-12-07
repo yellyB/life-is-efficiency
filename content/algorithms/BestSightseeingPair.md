@@ -2,7 +2,7 @@
 created: '2021-10-25'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxScoreSightseeingPair(self, values: List[int]) -> int:
         vali = values[0]

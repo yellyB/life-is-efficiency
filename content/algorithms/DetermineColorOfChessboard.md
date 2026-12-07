@@ -2,7 +2,7 @@
 created: '2021-12-02'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def squareIsWhite(self, coordinates: str) -> bool:
         answer = False

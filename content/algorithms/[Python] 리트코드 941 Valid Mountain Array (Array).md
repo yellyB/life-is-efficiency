@@ -9,7 +9,7 @@ created: '2021-06-05'
 
 등산하는 것처럼 배열의 정점까지 숫자가 계속 증가했다가 이후에 계속 감소하는 경우에 True를, 이외의 경우엔 False를 반환한다.
 
-```python
+```python title="Python"
 class Solution:
     def validMountainArray(self, arr: List[int]) -> bool:
         maxNum = max(arr)
@@ -43,7 +43,7 @@ class Solution:
 
 리트코드에 올라온 풀이를 보고 알고리즘을 짜 보았다.
 
-```python
+```python title="Python"
 class Solution:
     def validMountainArray(self, arr) -> bool:
         i = 0

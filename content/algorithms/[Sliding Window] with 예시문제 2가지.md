@@ -15,7 +15,7 @@ two pointer알고리즘과 비슷한 알고리즘이다.
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 var lengthOfLongestSubstring = function (s) {
   let max = 0;
   let l = 0;
@@ -33,7 +33,7 @@ var lengthOfLongestSubstring = function (s) {
 
 &lt;Python>
 
-```python
+```python title="Python"
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
         length = len(s)
@@ -67,7 +67,7 @@ class Solution:
 
 &lt;JavaScript>
 
-```javascript
+```javascript title="JavaScript"
 var checkInclusion = function (s1, s2) {
   const len = s1.length;
   const arr1 = Array(26).fill(0);
@@ -92,7 +92,7 @@ var checkInclusion = function (s1, s2) {
 
 &lt;Python>
 
-```python
+```python title="Python"
 class Solution:
     def checkInclusion(self, s1: str, s2: str) -> bool:
         len1 = len(s1)

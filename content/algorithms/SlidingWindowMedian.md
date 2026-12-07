@@ -2,7 +2,7 @@
 created: '2022-06-09'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def medianSlidingWindow(self, nums: List[int], k: int) -> List[float]:
         res = []

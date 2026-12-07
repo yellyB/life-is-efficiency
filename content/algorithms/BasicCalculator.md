@@ -2,7 +2,7 @@
 created: '2022-07-16'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def calculate(self, s: str) -> int:
         def calculater(calList):

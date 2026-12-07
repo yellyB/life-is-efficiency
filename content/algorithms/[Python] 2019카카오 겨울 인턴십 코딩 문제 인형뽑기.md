@@ -21,7 +21,7 @@ created: '2021-04-28'
 
 \* basket\[-2\] => 바로 전에 뽑은 인형
 
-```python
+```python title="Python"
 def solution(board, moves):
     answer = 0
     basket = []

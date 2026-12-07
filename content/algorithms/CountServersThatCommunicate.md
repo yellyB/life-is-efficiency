@@ -2,7 +2,7 @@
 created: '2023-01-17'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def countServers(self, grid: List[List[int]]) -> int:
         cnt = 0

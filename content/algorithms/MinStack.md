@@ -2,7 +2,7 @@
 created: '2022-04-10'
 ---
 
-```javascript
+```javascript title="JavaScript"
 
 var MinStack = function() {
     this.stack = [];

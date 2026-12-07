@@ -2,7 +2,7 @@
 created: '2022-05-12'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def heightChecker(self, heights: List[int]) -> int:
         cnt = 0
@@ -12,7 +12,7 @@ class Solution:
         return cnt
 ```
 
-```javascript
+```javascript title="JavaScript"
 /**
  * @param {number[]} heights
  * @return {number}

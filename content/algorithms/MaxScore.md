@@ -2,7 +2,7 @@
 created: '2021-08-26'
 ---
 
-```python
+```python title="Python"
 class Solution:
     def maxScore(self, cardPoints: List[int], k: int) -> int:
         # 0에서 len-k번째 합을 총합에서 빼고 오른쪽으로 한 칸씩 이동해서 계속 함
