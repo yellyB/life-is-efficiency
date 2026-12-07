@@ -23,6 +23,17 @@
 </article>
 
 <style>
+	article {
+		max-width: 720px;
+		margin: 0 auto;
+	}
+
+	article > div:first-child p {
+		margin: 0 0 2em;
+		color: #6b7280;
+		font-size: 0.9em;
+	}
+
 	:global(.code-block) {
 		margin: 1em 0;
 	}

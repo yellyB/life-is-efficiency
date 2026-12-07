@@ -38,19 +38,76 @@
 </section>
 
 <style>
+	h1 {
+		text-align: center;
+	}
+
 	nav {
 		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
 		gap: 8px;
-		margin: 12px 0;
+		margin: 16px 0 28px;
 	}
+
+	button {
+		padding: 4px 14px;
+		border: 1px solid #d1d5db;
+		border-radius: 999px;
+		background: #fff;
+		color: #4b5563;
+		font: inherit;
+		font-size: 0.9em;
+		cursor: pointer;
+	}
+
+	button:hover {
+		border-color: #9ca3af;
+	}
+
 	button.active {
-		font-weight: bold;
+		border-color: #1f2937;
+		background: #1f2937;
+		color: #fff;
+		font-weight: 600;
 	}
+
+	ul {
+		max-width: 720px;
+		margin: 0 auto;
+		padding: 0;
+		list-style: none;
+	}
+
+	li {
+		display: flex;
+		align-items: baseline;
+		gap: 8px;
+		padding: 10px 0;
+		border-bottom: 1px solid #f0f1f3;
+	}
+
+	li a {
+		color: inherit;
+		text-decoration: none;
+	}
+
+	li a:hover {
+		color: #2563eb;
+		text-decoration: underline;
+	}
+
 	.tag {
-		color: #888;
+		flex: none;
+		color: #9ca3af;
+		font-size: 0.85em;
 	}
+
 	.date {
-		color: #888;
-		margin-left: 8px;
+		flex: none;
+		margin-left: auto;
+		color: #9ca3af;
+		font-size: 0.85em;
+		font-variant-numeric: tabular-nums;
 	}
 </style>
