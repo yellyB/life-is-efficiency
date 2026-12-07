@@ -40,12 +40,55 @@ function resolveRelativeAssets() {
 	};
 }
 
+const CODE_TITLE = /title=(?:"([^"]*)"|'([^']*)')/;
+
+function codeBlockTitle() {
+	const visit = (parent: Root | Element) => {
+		parent.children.forEach((child, index) => {
+			if (child.type !== 'element') return;
+			if (child.tagName !== 'pre') return visit(child);
+
+			const code = child.children.find(
+				(node): node is Element => node.type === 'element' && node.tagName === 'code'
+			);
+			if (!code) return;
+
+			const meta = String(code.data?.meta ?? code.properties.metastring ?? '');
+			const match = CODE_TITLE.exec(meta);
+			if (!match) return;
+
+			const title = match[1] ?? match[2];
+			const rest = meta.replace(CODE_TITLE, '').trim();
+			if (code.data) code.data.meta = rest;
+			if (typeof code.properties.metastring === 'string') code.properties.metastring = rest;
+
+			parent.children[index] = {
+				type: 'element',
+				tagName: 'div',
+				properties: { className: ['code-block'] },
+				children: [
+					{
+						type: 'element',
+						tagName: 'div',
+						properties: { className: ['code-title'] },
+						children: [{ type: 'text', value: title }]
+					},
+					child
+				]
+			};
+		});
+	};
+
+	return (tree: Root) => visit(tree);
+}
+
 const processor = unified()
 	.use(remarkParse)
 	.use(remarkGfm, { singleTilde: false })
 	.use(remarkCjkFriendly)
 	.use(remarkCjkFriendlyGfmStrikethrough, { singleTilde: false })
 	.use(remarkRehype, { allowDangerousHtml: true })
+	.use(codeBlockTitle)
 	.use(rehypeRaw)
 	.use(resolveRelativeAssets)
 	.use(rehypePrism, { ignoreMissing: true })
