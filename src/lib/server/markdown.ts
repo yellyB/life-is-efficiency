@@ -42,6 +42,52 @@ function resolveRelativeAssets() {
 
 const CODE_TITLE = /title=(?:"([^"]*)"|'([^']*)')/;
 
+const LANGUAGE_TITLES: Record<string, string> = {
+	python: 'Python',
+	py: 'Python',
+	javascript: 'JavaScript',
+	js: 'JavaScript',
+	typescript: 'TypeScript',
+	ts: 'TypeScript',
+	jsx: 'JSX',
+	tsx: 'TSX',
+	bash: 'Bash',
+	shell: 'Shell',
+	sh: 'Shell',
+	zsh: 'Zsh',
+	sql: 'SQL',
+	css: 'CSS',
+	scss: 'SCSS',
+	html: 'HTML',
+	xml: 'XML',
+	json: 'JSON',
+	yaml: 'YAML',
+	yml: 'YAML',
+	markdown: 'Markdown',
+	md: 'Markdown',
+	cpp: 'C++',
+	c: 'C',
+	csharp: 'C#',
+	java: 'Java',
+	kotlin: 'Kotlin',
+	swift: 'Swift',
+	dart: 'Dart',
+	go: 'Go',
+	rust: 'Rust',
+	php: 'PHP',
+	dockerfile: 'Dockerfile',
+	gdscript: 'GDScript',
+	diff: 'Diff'
+};
+
+function codeLanguage(code: Element) {
+	const classNames = Array.isArray(code.properties.className) ? code.properties.className : [];
+	const found = classNames.find(
+		(name): name is string => typeof name === 'string' && name.startsWith('language-')
+	);
+	return found?.slice('language-'.length).toLowerCase();
+}
+
 function codeBlockTitle() {
 	const visit = (parent: Root | Element) => {
 		parent.children.forEach((child, index) => {
@@ -55,12 +101,18 @@ function codeBlockTitle() {
 
 			const meta = String(code.data?.meta ?? code.properties.metastring ?? '');
 			const match = CODE_TITLE.exec(meta);
-			if (!match) return;
 
-			const title = match[1] ?? match[2];
-			const rest = meta.replace(CODE_TITLE, '').trim();
-			if (code.data) code.data.meta = rest;
-			if (typeof code.properties.metastring === 'string') code.properties.metastring = rest;
+			let title: string | undefined;
+			if (match) {
+				title = match[1] ?? match[2];
+				const rest = meta.replace(CODE_TITLE, '').trim();
+				if (code.data) code.data.meta = rest;
+				if (typeof code.properties.metastring === 'string') code.properties.metastring = rest;
+			} else {
+				const language = codeLanguage(code);
+				title = language ? LANGUAGE_TITLES[language] : undefined;
+			}
+			if (title === undefined) return;
 
 			parent.children[index] = {
 				type: 'element',
