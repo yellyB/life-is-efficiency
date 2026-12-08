@@ -1,3 +1,7 @@
+---
+created: '2026-12-08'
+---
+
 https://www.hackerrank.com/contests/mock-interviews-software-engineer-coding/challenges/string-difference-1-4/problem?isFullScreen=true
 
 **문제 요약**
