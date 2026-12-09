@@ -1,5 +1,6 @@
 ---
 created: '2022-03-16'
+updated: '2026-12-09'
 ---
 
 https://leetcode.com/problems/minimum-size-subarray-sum/description/
