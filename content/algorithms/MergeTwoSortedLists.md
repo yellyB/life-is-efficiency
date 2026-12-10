@@ -1,5 +1,6 @@
 ---
 created: '2021-11-16'
+updated: '2026-12-10'
 ---
 https://leetcode.com/problems/merge-two-sorted-lists/description/
 
