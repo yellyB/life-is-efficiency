@@ -1,5 +1,6 @@
 ---
 created: '2021-08-25'
+updated: '2026-12-11'
 ---
 121. Best Time to Buy and Sell Stock
 
