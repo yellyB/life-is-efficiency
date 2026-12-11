@@ -1,5 +1,6 @@
 ---
 created: '2021-11-20'
+updated: '2026-12-11'
 ---
 
 226. Invert Binary Tree
