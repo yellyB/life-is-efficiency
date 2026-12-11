@@ -1,6 +1,14 @@
 ---
 created: '2021-08-25'
 ---
+121. Best Time to Buy and Sell Stock
+
+https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/
+
+**문제 요약**
+주식을 딱 한번 사고 팔 수 있다. 최대가 되는 이익 금액을 찾아라.
+
+
 
 ```python title="Python"
 class Solution:
@@ -16,4 +24,24 @@ class Solution:
             if price < tempMinPrice:
                 tempMinPrice = price
         return profit
+```
+
+```python title="Python"
+/**
+ * @param {number[]} prices
+ * @return {number}
+ */
+var maxProfit = function(prices) {
+    /**
+    i+x 에서 i 를 뺀게 가장 큰 케이스를 알아내면 된다.
+     */
+     let minCost = Infinity;
+     let maxProfit = 0;
+     for (const price of prices) {
+        minCost = Math.min(minCost, price);
+        const expectingProfit = price - minCost;
+        maxProfit = Math.max(maxProfit, expectingProfit);
+     }
+     return maxProfit;
+};
 ```
