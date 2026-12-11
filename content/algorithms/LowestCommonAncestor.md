@@ -1,5 +1,6 @@
 ---
 created: '2021-11-21'
+updated: '2026-12-11'
 ---
 
 235. Lowest Common Ancestor of a Binary Search Tree
