@@ -1,6 +1,7 @@
 <script lang="ts">
 	import 'prismjs/themes/prism.css';
 	import { categoryLabel, postHref, sortCategories, type PostMeta } from '$lib/content.js';
+	import { listFilter } from '$lib/filter.svelte.js';
 
 	let { data } = $props();
 	const posts: PostMeta[] = data.posts;
@@ -8,28 +9,37 @@
 		...new Set(posts.flatMap((post) => (post.category ? [post.category] : [])))
 	]);
 
-	let filter = $state<string | null>('all');
-
-	const filtered = $derived(filter === 'all' ? posts : posts.filter((p) => p.category === filter));
+	const filtered = $derived(
+		listFilter.value === 'all' ? posts : posts.filter((p) => p.category === listFilter.value)
+	);
 </script>
 
 <section>
 	<h1>인생은 효율성</h1>
 
 	<nav>
-		<button class:active={filter === 'all'} onclick={() => (filter = 'all')}>전체</button>
+		<button class:active={listFilter.value === 'all'} onclick={() => (listFilter.value = 'all')}
+			>전체</button
+		>
 		{#each categories as category}
-			<button class:active={filter === category} onclick={() => (filter = category)}>
+			<button
+				class:active={listFilter.value === category}
+				onclick={() => (listFilter.value = category)}
+			>
 				{categoryLabel(category)}
 			</button>
 		{/each}
-		<button class:active={filter === null} onclick={() => (filter = null)}>카테고리 없음</button>
+		<button class:active={listFilter.value === null} onclick={() => (listFilter.value = null)}
+			>카테고리 없음</button
+		>
 	</nav>
 
 	<ul>
 		{#each filtered as post}
 			<li>
-				{#if filter === 'all' && post.category}<span class="tag">[{categoryLabel(post.category)}]</span>{/if}
+				{#if listFilter.value === 'all' && post.category}<span class="tag"
+						>[{categoryLabel(post.category)}]</span
+					>{/if}
 				<a href={postHref(post)}>{post.title}</a>
 				<span class="date">{post.updated}</span>
 			</li>
