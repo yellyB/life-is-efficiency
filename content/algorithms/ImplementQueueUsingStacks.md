@@ -1,5 +1,6 @@
 ---
 created: '2021-11-16'
+updated: '2026-12-13'
 ---
 
 232. Implement Queue using Stacks
